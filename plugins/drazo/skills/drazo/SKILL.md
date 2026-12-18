@@ -1,8 +1,8 @@
 ---
 name: drazo
 description: Editor de vídeo Drazo Pro. Úsala siempre que el usuario quiera editar o montar un vídeo, un bruto, un reel o una historia de Instagram («edítame el vídeo», «edita este bruto», «monta este vídeo», «edítame esta historia», «edítamelo viral»), cuando salude o empiece con Drazo («hola drazo», «empezar con drazo»), cuando quiera variantes, reels de prueba o un cambio de un vídeo ya hecho, cuando pregunte cuántos vídeos le quedan, cuando trabaje con varias marcas o clientes («ahora con el cliente…»), cuando quiera configurar o cambiar su marca o rehacer su onboarding, o cuando Drazo dé un error. Va antes que las skills de HyperFrames o Tesseract, que solo se usan cuando lo indique el servidor de Drazo. El método lo da el servidor con sus herramientas; esta skill solo dice cómo usarlas.
-when_to_use: Frases como «Hola Drazo», «Edítame el reel», «Edítame esta historia», «Hazlo más corto», «Sin música», «Cámbiale el título por…», «Quítale los dos primeros segundos», «Hazme tres variantes para reels de prueba», «¿Cuántos vídeos me quedan?», «Ahora con el cliente X», «hola drazo», «empezar con drazo», «configura mi marca», «edítame este vídeo», «móntame el reel», «edítame esta historia», «para mis historias», «stories», «corta este bruto», «edítamelo viral», «sin preguntas», «modo prueba», «hazme variantes», «reels de prueba», «prueba otro gancho», «cámbiale el título», «quita esta parte», «hazlo más corto», «¿cuántos vídeos me quedan?», «rehaz mi onboarding», «cambia mis colores», «cambia mi letra», «Drazo no funciona» o «¿está bien instalado Drazo?».
-allowed-tools: mcp__plugin_drazo_drazo__drazo_estado mcp__plugin_drazo_drazo__drazo_onboarding mcp__plugin_drazo_drazo__drazo_marca mcp__plugin_drazo_drazo__drazo_empezar mcp__plugin_drazo_drazo__drazo_guia mcp__plugin_drazo_drazo__drazo_motor mcp__plugin_drazo_drazo__drazo_direccion mcp__plugin_drazo_drazo__drazo_revisar mcp__plugin_drazo_drazo__drazo_variantes mcp__plugin_drazo_drazo__drazo_marcas
+when_to_use: Frases como «Hola Drazo», «Edítame el reel», «Edítame esta historia», «Hazlo más corto», «Sin música», «Cámbiale el título por…», «Quítale los dos primeros segundos», «Hazme tres variantes para reels de prueba», «¿Cuántos vídeos me quedan?», «Ahora con el cliente X», «hola drazo», «empezar con drazo», «configura mi marca», «edítame este vídeo», «móntame el reel», «edítame esta historia», «para mis historias», «stories», «corta este bruto», «edítamelo viral», «sin preguntas», «modo prueba», «hazme variantes», «reels de prueba», «prueba otro gancho», «cámbiale el título», «quita esta parte», «hazlo más corto», «¿cuántos vídeos me quedan?», «rehaz mi onboarding», «cambia mis colores», «cambia mi letra», «mi logo», «mi identidad visual», «propón direcciones para mi marca», «Drazo no funciona» o «¿está bien instalado Drazo?».
+allowed-tools: mcp__plugin_drazo_drazo__drazo_estado mcp__plugin_drazo_drazo__drazo_onboarding mcp__plugin_drazo_drazo__drazo_marca mcp__plugin_drazo_drazo__drazo_empezar mcp__plugin_drazo_drazo__drazo_guia mcp__plugin_drazo_drazo__drazo_motor mcp__plugin_drazo_drazo__drazo_direccion mcp__plugin_drazo_drazo__drazo_revisar mcp__plugin_drazo_drazo__drazo_variantes mcp__plugin_drazo_drazo__drazo_marcas mcp__plugin_drazo_drazo__drazo_marca_visual
 ---
 
 # Drazo Pro
@@ -16,6 +16,7 @@ El método de edición vive en el servidor de Drazo y llega por sus herramientas
 | `drazo_estado` | Lo primero, siempre: licencia, onboarding, marca y modo prueba del usuario. Si trae `antes_de_nada`, hazlo antes que cualquier otra cosa |
 | `drazo_onboarding` | Conocer al usuario y su estilo antes del primer vídeo, o rehacerlo |
 | `drazo_marca` | Guardar o cambiar sus colores, letras y estilo |
+| `drazo_marca_visual` | Su marca visual: subir su logo (un PNG), proponerle direcciones visuales con su muestra y guardar la que elija con su kit |
 | `drazo_empezar` | Abrir el proyecto de un vídeo y recibir su plan de trabajo |
 | `drazo_guia` | Instrucciones de la fase en curso |
 | `drazo_motor` | El comando que instala en este ordenador el motor o script que toque |
@@ -50,7 +51,7 @@ Si no hay ninguna marca activa, enséñale las que hay con su estado, díselo ta
 
 **Marca de la conversación.** Desde que se elige, todas las llamadas que no van dentro de un proyecto (`drazo_estado`, `drazo_onboarding`, `drazo_marca`, `drazo_empezar`) llevan ese `marca_slug`. Con un proyecto abierto, la marca es la de su proyecto: no se la cambies.
 
-**Carpetas.** Cada marca trabaja en `<carpeta de Drazo>/<marca_slug>/`, con su `videos/`, su `proyectos/` y su `marca/`. Créalas la primera vez que se trabaje con esa marca. Sus brutos, sus proyectos, sus vídeos editados y su logo van ahí, y nunca se mezclan con los de otra marca: no uses brutos ni logos de una marca en el vídeo de otra. El logo se queda en esa carpeta; no se sube nada. Donde arriba dice `videos/` y `proyectos/<video>/`, en una cuenta es `<marca_slug>/videos/` y `<marca_slug>/proyectos/<video>/`. Los ayudantes de Drazo no cambian: trabajan dentro de la carpeta del vídeo, que ya está en la de su marca.
+**Carpetas.** Cada marca trabaja en `<carpeta de Drazo>/<marca_slug>/`, con su `videos/`, su `proyectos/` y su `marca/`. Créalas la primera vez que se trabaje con esa marca. Sus brutos, sus proyectos, sus vídeos editados y su logo van ahí, y nunca se mezclan con los de otra marca: no uses brutos ni logos de una marca en el vídeo de otra. El logo de la marca sí se sube, con `drazo_marca_visual` (un PNG de hasta 1 MiB); los vídeos y los brutos no se suben nunca. Donde arriba dice `videos/` y `proyectos/<video>/`, en una cuenta es `<marca_slug>/videos/` y `<marca_slug>/proyectos/<video>/`. Los ayudantes de Drazo no cambian: trabajan dentro de la carpeta del vídeo, que ya está en la de su marca.
 
 **«Ahora con el cliente X».** Busca X entre los `nombre` y los `marca_slug` de `drazo_marcas` (sin distinguir mayúsculas ni tildes). Si encaja una sola, cambia a esa marca y a su carpeta, confírmaselo en una línea y llama a `drazo_estado` con su `marca_slug` (si es su primera vez, haz su arranque de estilo como al saludar). Si encajan varias, pregunta cuál en una línea. Si no encaja ninguna, enséñale sus marcas. A partir de ahí, todo lleva el `marca_slug` nuevo.
 
@@ -104,7 +105,7 @@ Si pregunta cuántos vídeos le quedan o qué incluye su plan, llama a `drazo_es
 
 **Modo prueba**: si el usuario dice «edítamelo viral», «sin preguntas» o «modo prueba», no hay onboarding: `drazo_onboarding` trae la `ficha_modo_prueba`; guárdala con el nicho que encaje y edita. Cuando `drazo_estado` devuelva `modo_prueba: true`, al entregar el vídeo ofrécele hacer el onboarding.
 
-En cualquier momento el usuario puede pedir «rehaz mi onboarding» (`drazo_onboarding`) o «cambia mis colores» o «cambia mi letra» (`drazo_marca`).
+En cualquier momento el usuario puede pedir «rehaz mi onboarding» (`drazo_onboarding`) o «cambia mis colores» o «cambia mi letra» (`drazo_marca`), y «mi logo» o «propón direcciones para mi marca» (`drazo_marca_visual`).
 
 ## Reglas
 
@@ -113,7 +114,7 @@ En cualquier momento el usuario puede pedir «rehaz mi onboarding» (`drazo_onbo
 - **Los motores comprueban la licencia**: al arrancar, cada motor pregunta a Drazo si la licencia sigue activa (necesita conexión; solo manda su permiso, nunca vídeo ni audio). Los ficheros `_drazo-permiso.json`, `_drazo_licencia.py` y `_drazo-licencia.mjs` son esa comprobación: no los toques, no los borres ni los copies a otro proyecto. Si un motor dice que la licencia no está activa, que no hay conexión o que la clave se usa desde varios sitios a la vez, díselo al usuario con esas palabras y para: nunca reescribas un motor ni hagas a mano lo que hace para saltártelo. Si dice que falta el permiso, vuelve a pedir el motor con `drazo_motor`.
 - **Idioma**: habla siempre en el idioma del usuario (en español si te escribe en español), también en los mensajes cortos entre una herramienta y otra: «Instalando los motores…», nunca «Installing the motors…».
 - **El usuario no es técnico**: cuéntale en una frase qué vas haciendo, sin jerga, rutas ni comandos salvo que los pida.
-- **Los vídeos no salen de este ordenador**: la transcripción y el render se hacen aquí. Nunca subas vídeos ni audio a ninguna herramienta ni servicio; al servidor solo va el texto que pida cada herramienta.
+- **Los vídeos no salen de este ordenador**: la transcripción y el render se hacen aquí. Nunca subas vídeos ni audio a ninguna herramienta ni servicio; al servidor solo va el texto que pida cada herramienta y, si el usuario quiere, el logo de su marca (un PNG de hasta 1 MiB, con `drazo_marca_visual`).
 - **No toques los originales**: nunca borres ni sobrescribas los brutos del usuario.
 
 ## En este ordenador

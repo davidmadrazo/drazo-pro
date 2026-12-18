@@ -26,6 +26,7 @@ const PREFIJO_MCP = "mcp__plugin_drazo_drazo__"
 export const HERRAMIENTAS_DRAZO = [
   "drazo_estado", "drazo_onboarding", "drazo_marca", "drazo_empezar", "drazo_guia", "drazo_motor",
   "drazo_direccion", "drazo_revisar", "drazo_variantes", "drazo_encargo", "drazo_entregar", "drazo_marcas",
+  "drazo_marca_visual",
 ]
 // Las únicas que llaman los ayudantes (subagentes) del plugin: son las que se permiten de antemano
 export const HERRAMIENTAS_AYUDANTE = ["drazo_direccion", "drazo_revisar", "drazo_variantes", "drazo_encargo", "drazo_entregar"]
