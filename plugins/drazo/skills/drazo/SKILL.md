@@ -95,6 +95,8 @@ Cuando el vídeo aprobado ya está en `videos/` (un reel o una historia), llama 
 | `acabado` | el acabado de la imagen |
 | `montaje` | el montaje en conjunto |
 
+Si vuelves a entregar el mismo vídeo tras un cambio, manda solo los pasos que siguen en el montaje: lo que el usuario ya dio por bueno (`aprobado`) no baja a `aplicado` y lo que quitó (`deshecho`) no lo mandes como `aplicado` salvo que lo haya vuelto a pedir. Funciona también con el proyecto ya cerrado.
+
 Dile en una o dos líneas lo que le has hecho, con esos nombres, y que puede quitar o dar por bueno cualquiera. Los títulos y las animaciones admiten `momento` (`desde_s`, `hasta_s` y un `motivo` de la lista de la herramienta): ponlo si sabes el segundo exacto del vídeo entregado.
 
 **Quitar o dar por bueno un paso** es solo conversación:
