@@ -78,7 +78,7 @@ Di algo como: «Ahora conecto Drazo con tu Claude, guardo tu clave y preparo est
 
 `$PWD` es la carpeta de esta conversación: la que el usuario eligió para Drazo.
 
-El paso `registrar` deja además permitidas en los ajustes del usuario las herramientas de Drazo (`permissions.allow`, sin tocar sus otras reglas, con copia de seguridad). El plugin (0.7.0) trae dos ayudantes internos, `drazo-director` y `drazo-revisor`, que Claude lanza solo cuando hace falta: no hay nada que configurar.
+El paso `registrar` deja además permitidas en los ajustes del usuario las herramientas de Drazo (`permissions.allow`, sin tocar sus otras reglas, con copia de seguridad). El plugin (0.8.0) trae dos ayudantes internos, `drazo-director` y `drazo-revisor`, que Claude lanza solo cuando hace falta: no hay nada que configurar.
 
 Comprobación: `-> [registrar] ok: registrado y descargado`, y en esta carpeta, `videos` y `CLAUDE.md`. Si los ajustes no son JSON válido, el instalador no los toca: díselo al usuario y ofrécele el soporte.
 
@@ -99,7 +99,7 @@ Díselo así: «¡Listo! Cierra la app de Claude del todo (en Mac, Cmd+Q; en Win
 
 ## Para actualizar Drazo
 
-Si el usuario pide actualizar Drazo, o Drazo dice que está desactualizado, sin preguntar: vuelve a descargar el instalador (paso 2, que trae el de siempre al día) y repite solo el paso 5 sin la clave (esto deja puesta la versión nueva del plugin y su identificador de instalación, que `registrar` genera si falta y conserva si ya existe; Windows: `INSTALAR -Si -Pasos registrar -Carpeta "$PWD"`; macOS: `INSTALAR --si --pasos registrar --carpeta "$PWD"`). Después pídele que cierre la app de Claude del todo (en Mac, Cmd+Q) y la vuelva a abrir.
+Si el usuario pide actualizar Drazo, o Drazo dice que está desactualizado, sin preguntar: vuelve a descargar el instalador (paso 2, que trae el de siempre al día) y repite solo el paso 5 sin la clave (esto deja puesta la versión nueva del plugin y su identificador de instalación, que `registrar` genera si falta y conserva si ya existe; Windows: `INSTALAR -Si -Pasos registrar -Carpeta "$PWD"`; macOS: `INSTALAR --si --pasos registrar --carpeta "$PWD"`). Si la versión nueva trae paquetes de Python nuevos (la 0.8.0 trae yt-dlp, con el que Drazo lee los enlaces que pega el usuario), repite también el paso `venv` (Windows: `INSTALAR -Si -Pasos venv`; macOS: `INSTALAR --si --pasos venv`): el doctor lo avisa con «fallan: yt-dlp» y el instalador solo instala lo que falta. Después pídele que cierre la app de Claude del todo (en Mac, Cmd+Q) y la vuelva a abrir.
 
 ## Si Drazo avisa de que Node.js no tiene los parches
 
