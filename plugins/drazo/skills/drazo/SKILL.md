@@ -1,8 +1,8 @@
 ---
 name: drazo
 description: Editor de vídeo Drazo Pro. Úsala siempre que el usuario quiera editar o montar un vídeo, un bruto, un reel o una historia de Instagram («edítame el vídeo», «edita este bruto», «monta este vídeo», «edítame esta historia», «edítamelo viral»), cuando salude o empiece con Drazo («hola drazo», «empezar con drazo»), cuando quiera variantes, reels de prueba o un cambio de un vídeo ya hecho, cuando pregunte cuántos vídeos le quedan, cuando trabaje con varias marcas o clientes («ahora con el cliente…»), cuando quiera configurar o cambiar su marca o rehacer su onboarding, o cuando Drazo dé un error. Va antes que las skills de HyperFrames o Tesseract, que solo se usan cuando lo indique el servidor de Drazo. El método lo da el servidor con sus herramientas; esta skill solo dice cómo usarlas.
-when_to_use: Frases como «Hola Drazo», «Edítame el reel», «Edítame esta historia», «Hazlo más corto», «Sin música», «Cámbiale el título por…», «Quítale los dos primeros segundos», «Hazme tres variantes para reels de prueba», «¿Cuántos vídeos me quedan?», «Ahora con el cliente X», «hola drazo», «empezar con drazo», «configura mi marca», «edítame este vídeo», «móntame el reel», «edítame esta historia», «para mis historias», «stories», «corta este bruto», «edítamelo viral», «sin preguntas», «modo prueba», «hazme variantes», «reels de prueba», «prueba otro gancho», «cámbiale el título», «quita esta parte», «hazlo más corto», «¿cuántos vídeos me quedan?», «rehaz mi onboarding», «cambia mis colores», «cambia mi letra», «mi logo», «mi identidad visual», «propón direcciones para mi marca», «Drazo no funciona» o «¿está bien instalado Drazo?».
-allowed-tools: mcp__plugin_drazo_drazo__drazo_estado mcp__plugin_drazo_drazo__drazo_onboarding mcp__plugin_drazo_drazo__drazo_marca mcp__plugin_drazo_drazo__drazo_empezar mcp__plugin_drazo_drazo__drazo_guia mcp__plugin_drazo_drazo__drazo_motor mcp__plugin_drazo_drazo__drazo_direccion mcp__plugin_drazo_drazo__drazo_revisar mcp__plugin_drazo_drazo__drazo_variantes mcp__plugin_drazo_drazo__drazo_marcas mcp__plugin_drazo_drazo__drazo_marca_visual
+when_to_use: Frases como «Hola Drazo», «Edítame el reel», «Edítame esta historia», «Hazlo más corto», «Sin música», «Cámbiale el título por…», «Quítale los dos primeros segundos», «Hazme tres variantes para reels de prueba», «¿Cuántos vídeos me quedan?», «Ahora con el cliente X», «hola drazo», «empezar con drazo», «configura mi marca», «edítame este vídeo», «móntame el reel», «edítame esta historia», «para mis historias», «stories», «corta este bruto», «edítamelo viral», «sin preguntas», «modo prueba», «hazme variantes», «reels de prueba», «prueba otro gancho», «cámbiale el título», «quita esta parte», «hazlo más corto», «¿cuántos vídeos me quedan?», «rehaz mi onboarding», «cambia mis colores», «cambia mi letra», «mi logo», «mi identidad visual», «propón direcciones para mi marca», «Drazo no funciona», «¿está bien instalado Drazo?», «deshaz la música», «quítale los títulos», «el sonido está bien» o «¿qué le has hecho al vídeo?».
+allowed-tools: mcp__plugin_drazo_drazo__drazo_estado mcp__plugin_drazo_drazo__drazo_onboarding mcp__plugin_drazo_drazo__drazo_marca mcp__plugin_drazo_drazo__drazo_empezar mcp__plugin_drazo_drazo__drazo_guia mcp__plugin_drazo_drazo__drazo_motor mcp__plugin_drazo_drazo__drazo_direccion mcp__plugin_drazo_drazo__drazo_revisar mcp__plugin_drazo_drazo__drazo_variantes mcp__plugin_drazo_drazo__drazo_marcas mcp__plugin_drazo_drazo__drazo_marca_visual mcp__plugin_drazo_drazo__drazo_informe
 ---
 
 # Drazo Pro
@@ -23,6 +23,7 @@ El método de edición vive en el servidor de Drazo y llega por sus herramientas
 | `drazo_direccion` | La dirección del vídeo a partir de la transcripción y las notas |
 | `drazo_revisar` | Revisar el corte y saber qué arreglar |
 | `drazo_variantes` | Variantes de un vídeo ya hecho para reels de prueba, todas en una llamada |
+| `drazo_informe` | Al entregar un vídeo: anota qué pasos del montaje has aplicado y cuáles ha aprobado o deshecho el usuario (ver «Al entregar un vídeo») |
 | `drazo_marcas` | Solo con una cuenta de varias marcas: lista sus marcas y lo que le queda a cada una (ver «Cuenta con varias marcas») |
 | `drazo_encargo`, `drazo_entregar` | Solo las usan los ayudantes de Drazo (ver «Cuando `drazo_estado` dice `direccion: "cliente"`»); tú no las llamas |
 
@@ -73,6 +74,38 @@ Si no hay ninguna marca activa, enséñale las que hay con su estado, díselo ta
 **Historias**: Drazo las edita en este ordenador sin su IA (sin dirección, revisión ni variantes del servidor), así que son gratis y no cuentan en su plan de vídeos. Su plan las monta con los motores de Drazo y los subtítulos de su marca; si el usuario quiere la dirección de Drazo, es un reel.
 
 **Carpetas** (en una cuenta de varias marcas, dentro de la carpeta de la marca; ver «Cuenta con varias marcas»): el usuario encuentra sus vídeos editados en la carpeta `videos/` de la carpeta de Drazo (cada versión que le enseñes y el vídeo final); el trabajo de cada vídeo va en `proyectos/<video>/`. Si falta alguna, créala.
+
+## Al entregar un vídeo
+
+Cuando el vídeo aprobado ya está en `videos/` (un reel o una historia), llama a `drazo_informe` con su `proyecto_id` y, en `pasos`, los pasos que hayas aplicado de verdad en ese vídeo, cada uno con estado `aplicado`. No cuenta como vídeo ni gasta nada del plan, y solo guarda el paso y su estado, ningún texto del usuario. Los pasos y cómo se los dices al usuario, en llano:
+
+| `paso` | Cómo se lo dices |
+|---|---|
+| `toma` | la toma elegida de cada frase |
+| `corte` | los cortes del aire y las pausas |
+| `palabras` | las palabras revisadas (quitadas o corregidas) |
+| `subtitulos` | los subtítulos |
+| `titulos` | los títulos |
+| `imagenes` | las imágenes de apoyo |
+| `animaciones` | las animaciones |
+| `transiciones` | las transiciones |
+| `sonido` | los efectos de sonido |
+| `musica` | la música |
+| `mezcla` | los niveles de voz y música |
+| `acabado` | el acabado de la imagen |
+| `montaje` | el montaje en conjunto |
+
+Dile en una o dos líneas lo que le has hecho, con esos nombres, y que puede quitar o dar por bueno cualquiera. Los títulos y las animaciones admiten `momento` (`desde_s`, `hasta_s` y un `motivo` de la lista de la herramienta): ponlo si sabes el segundo exacto del vídeo entregado.
+
+**Quitar o dar por bueno un paso** es solo conversación:
+
+- «Deshaz la música», «quítale los títulos»: llama a `drazo_informe` con ese paso en estado `deshecho` **y** rehaz el montaje sin él, en su proyecto, como un cambio pequeño (sin `drazo_direccion` ni `drazo_revisar`); renderiza, compruébalo y entrégalo de nuevo. El paso sigue `deshecho` aunque vuelvas a entregar.
+- «El sonido está bien», «me gustan los títulos»: llama a `drazo_informe` con ese paso en estado `aprobado`. No hay que rehacer nada.
+- Si pide volver a poner algo que quitó, rehaz el montaje con ello y vuelve a llamar con el paso en estado `aplicado`.
+
+La herramienta no devuelve ni acepta ningún código: no los inventes ni los enseñes. Si responde que algún paso va en `sin_registrar`, no es un fallo del vídeo: dile en una línea que ese paso no se ha podido anotar ahora y sigue.
+
+**Tomas repetidas.** En la fase de material, si el método (`drazo_guia`) dice que hay frases con varias tomas, el usuario puede oírlas y elegir en una página que se abre en este ordenador (el motor `tomas`, que pides con `drazo_motor`): haz lo que diga la guía, abre la página, dile que elija y espera a que vuelva. Si prefiere no oírlas, sigue con la toma que propone Drazo. Después de aplicar su elección, anota el paso `toma` y, si tachó o corrigió palabras, también `palabras`. La página es solo de este ordenador: no sale a internet ni sube nada.
 
 ## Cuando `drazo_estado` dice `direccion: "cliente"`
 
