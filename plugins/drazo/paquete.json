@@ -1,11 +1,12 @@
 {
   "esquema": 1,
   "nombre": "Drazo Pro",
-  "version": "0.10.0",
-  "publicado_el": "2026-12-18",
+  "version": "0.14.0",
+  "publicado_el": "2026-12-19",
   "novedades": [
-    "Cuando entregas un vídeo, Drazo te dice qué le ha hecho y puedes quitar o dar por bueno cada paso.",
-    "Si hay frases con varias tomas, puedes oírlas y elegir la que te gusta."
+    "Una sola instalación para el editor de vídeo y para Hazlo Viral.",
+    "Tu Claude lee tu ruta, tu racha y tu semana sin que abras Studio.",
+    "Para actualizar, dile a tu Claude «Actualiza el paquete de Hazlo Viral a la última versión»."
   ],
   "skills": [
     {

@@ -2,6 +2,14 @@
 
 Una entrada por versión, la última arriba. Las líneas con `- ` son para el miembro: español llano, de 100 caracteres como mucho, sin nombres de herramientas ni de ficheros. Lo interno va después de `Equipo:`. Lo lee `scripts/paquete/generar.mjs` y lo exige el revisor.
 
+## 0.14.0 · 2026-12-19
+
+- Una sola instalación para el editor de vídeo y para Hazlo Viral.
+- Tu Claude lee tu ruta, tu racha y tu semana sin que abras Studio.
+- Para actualizar, dile a tu Claude «Actualiza el paquete de Hazlo Viral a la última versión».
+
+Equipo: paquete único «drazo» (16e): skill hazlo-viral con el conector de la comunidad, paquete.json, revisor, pruebas de frases y de referencia, opcionales y LICENCIAS.md.
+
 ## 0.10.0 · 2026-12-18
 
 - Cuando entregas un vídeo, Drazo te dice qué le ha hecho y puedes quitar o dar por bueno cada paso.
