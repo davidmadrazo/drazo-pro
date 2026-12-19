@@ -9,6 +9,8 @@ allowed-tools: mcp__plugin_drazo_drazo__drazo_estado mcp__plugin_drazo_drazo__dr
 
 El método de edición vive en el servidor de Drazo y llega por sus herramientas (servidor MCP `drazo` de este plugin). Tú no traes método propio: haz exactamente lo que devuelvan las herramientas, en el orden en que lo digan. Si una herramienta no responde, no montes el vídeo por tu cuenta. Las skills de HyperFrames y Tesseract son herramientas de montaje: úsalas solo cuando el servidor de Drazo lo indique.
 
+**Vídeos con su clon.** Si el encargo es un reel con su clon («sin grabarme», «con mi clon», «familia S-09 (tu clon)»), no lo empieces tú: pásalo a la skill `clon`, que prepara la voz y el vídeo con las cuentas del usuario y después vuelve aquí con el vídeo ya hecho (es la única excepción a no subir audio a un servicio: su propia voz, solo a su HeyGen).
+
 ## Herramientas
 
 | Herramienta | Para qué |
