@@ -1,0 +1,17 @@
+{
+  "skills": {
+    "drazo": {
+      "nombre": "Drazo",
+      "para": "Edita.",
+      "grupo": "editar",
+      "prueba": "Edítame el reel."
+    },
+    "hazlo-viral": {
+      "nombre": "Hazlo Viral",
+      "para": "Ruta.",
+      "grupo": "investigar",
+      "prueba": "¿Qué me toca hoy?"
+    }
+  },
+  "usos": []
+}

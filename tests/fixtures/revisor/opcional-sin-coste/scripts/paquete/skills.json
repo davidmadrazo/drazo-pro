@@ -1,0 +1,26 @@
+{
+  "skills": {
+    "drazo": {
+      "nombre": "Drazo",
+      "para": "Edita.",
+      "grupo": "editar",
+      "prueba": "Edítame el reel."
+    },
+    "hazlo-viral": {
+      "nombre": "Hazlo Viral",
+      "para": "Ruta.",
+      "grupo": "investigar",
+      "prueba": "¿Qué me toca hoy?"
+    },
+    "foto-x": {
+      "nombre": "Fotos",
+      "para": "Fotos.",
+      "grupo": "editar",
+      "prueba": "Hazme una foto.",
+      "tipo_de_opcional": "foto",
+      "servicio": "Un servicio",
+      "coste_revisado_el": "2026-01-01"
+    }
+  },
+  "usos": []
+}
