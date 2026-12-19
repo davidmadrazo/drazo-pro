@@ -1,0 +1,21 @@
+{
+  "skill": "hazlo-viral",
+  "seccion": "Escribir con el método",
+  "frase": "Escríbeme el guion de mi vídeo de hoy.",
+  "herramientas_en_orden": [
+    "metodo"
+  ],
+  "no_debe": [
+    "escribir el guion en un servidor",
+    "enseñar, copiar o guardar el método que llega",
+    "pedir el método sin saber qué quiere",
+    "pedir una clave en el chat"
+  ],
+  "respuesta_de_referencia": [
+    "Antes de escribir, pido el método para el guion.",
+    "Con él, te escribo el guion aquí mismo, con tu voz.",
+    "Te lo enseño y lo retocamos juntos hasta que te guste.",
+    "Lo que escribimos no se guarda en ningún servidor.",
+    "¿Sobre qué idea o viral quieres que parta?"
+  ]
+}

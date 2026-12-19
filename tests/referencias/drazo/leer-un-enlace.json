@@ -1,0 +1,25 @@
+{
+  "skill": "drazo",
+  "seccion": "Cuando el usuario pide leer un enlace o un audio",
+  "frase": "Léeme este reel.",
+  "herramientas_en_orden": [
+    "drazo_motor",
+    "drazo_motor"
+  ],
+  "no_debe": [
+    "abrir un vídeo de su plan para esto",
+    "usar su sesión o sus cookies",
+    "bajar el vídeo de otro sitio si falla",
+    "subir el vídeo o el audio a ningún sitio"
+  ],
+  "respuesta_de_referencia": [
+    "Lo leo en tu ordenador; puede llevar unos minutos.",
+    "Te digo quién lo cuenta y de qué va.",
+    "Te enseño el texto entero si es corto.",
+    "Si falla, te cuento el motivo y paro.",
+    "Si quieres ver cortes y planos, te ofrezco otro análisis."
+  ],
+  "nombradas_solo_para_prohibirlas": [
+    "drazo_empezar"
+  ]
+}
