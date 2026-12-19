@@ -1,4 +1,4 @@
-Revisada el: 2026-12-19
+Revisada el: 2026-12-20
 
 # Licencias de lo que instala o usa el paquete
 
@@ -13,6 +13,9 @@ La skill del editor lo recuerda en su sección «Propiedad»; esta nota no conce
 | yt-dlp-ejs (extra de yt-dlp) | Lo que YouTube necesita junto a Node | [SIN COMPROBAR] | `scripts/requisitos-python.txt` solo dice que viene con el extra `default` | El paquete (Python de Drazo) |
 | Anton, Caveat, Poppins, Inter, JetBrains Mono | Fuentes de las plantillas de vídeo | SIL OFL | `scripts/fuentes.txt`: salen de la carpeta `ofl/` de google/fonts, fijadas a un commit y con su SHA-256 | El paquete |
 | faster-whisper y el modelo large-v3-turbo | Transcribir en el ordenador | [SIN COMPROBAR] | Solo está nombrado en `scripts/requisitos-python.txt` y en `README.md` | El paquete (Python de Drazo) |
+| MediaPipe (Hand Landmarker, 1.5.0) | Seguir la mano en el ordenador (efectos E-42 a E-44) | Apache 2.0 | Metadatos de PyPI leídos el 19-dic-2026; la rueda no existe para Mac Intel | El paquete (Python de Drazo), si se decide (ver CHANGELOG) |
+| Modelo hand_landmarker.task | Detectar la mano y sus 21 puntos | Apache 2.0 según la ficha del modelo en Hugging Face (19-dic-2026); su model card en PDF **[SIN COMPROBAR]** | Se baja una vez, fijado a un commit y a su SHA-256 | El motor seguimiento, la primera vez |
+| OpenCV (flujo óptico y homografía) | Seguir objetos y superficies | Apache 2.0, leído en metadatos de PyPI [SIN COMPROBAR en su fuente] | `motores/seguimiento/AVISOS-TERCEROS.md` | El paquete (Python de Drazo) |
 | numpy, scipy, soundfile, opencv-python-headless, fonttools, librosa, Pillow | Audio e imagen de los motores | [SIN COMPROBAR] | `scripts/requisitos-python.txt` | El paquete (Python de Drazo) |
 | playwright-core | Renderizar con el Chrome instalado | [SIN COMPROBAR] | `skills/drazo/SKILL.md`, «En este ordenador» | El paquete |
 | HyperFrames | Motor con el que se montan los vídeos | **Por confirmar:** su repositorio no declara licencia según el plan del tramo 4 | Sin comprobar aquí | El paquete |

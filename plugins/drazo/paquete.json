@@ -1,11 +1,11 @@
 {
   "esquema": 1,
   "nombre": "Drazo Pro",
-  "version": "0.14.0",
-  "publicado_el": "2026-12-19",
+  "version": "0.15.0",
+  "publicado_el": "2026-12-20",
   "novedades": [
-    "Una sola instalación para el editor de vídeo y para Hazlo Viral.",
-    "Tu Claude lee tu ruta, tu racha y tu semana sin que abras Studio.",
+    "Pide un efecto por su número (del E-42 al E-46) y Claude lo pone siguiendo tu mano o una pared.",
+    "Antes de montarlo, ves una muestra de unos segundos del efecto que has pedido.",
     "Para actualizar, dile a tu Claude «Actualiza el paquete de Hazlo Viral a la última versión»."
   ],
   "skills": [
@@ -35,5 +35,5 @@
     "¿Cómo va mi racha?",
     "Hazme un carrusel con mi último vídeo."
   ],
-  "licencias_revisadas_el": "2026-12-19"
+  "licencias_revisadas_el": "2026-12-20"
 }
