@@ -68,6 +68,7 @@ La transcripción, el montaje y el render se hacen en tu equipo. Los reels que n
 ### Qué se instala
 
 - Git, Node.js 24 (siempre la última, con sus parches de seguridad), ffmpeg (la versión completa), Google Chrome y Python con un entorno propio de Drazo, que no toca tus otros programas. En Mac, sin contraseña de administrador: todo va en la carpeta de Drazo.
+- yt-dlp (licencia Unlicense, dominio público), dentro del Python de Drazo: solo lee los enlaces de Instagram, TikTok o YouTube que le pegas a Claude, sin usar tu sesión ni tus cookies. El vídeo se baja y se transcribe en tu ordenador.
 - El modelo de transcripción (large-v3-turbo, unos 1,6 GB), para que la primera transcripción no tarde ni se corte.
 - HyperFrames, el motor con el que se montan los vídeos (su navegador y sus guías).
 - Las fuentes libres de las plantillas: Anton, Caveat, Poppins, Inter y JetBrains Mono (de Google Fonts, licencia OFL).
