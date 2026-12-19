@@ -62,3 +62,22 @@ test("el paquete real pasa el revisor", () => {
   const { fallos } = revisar({ raiz: join(RAIZ, "plugins", "drazo") })
   assert.deepEqual(fallos, [])
 })
+
+test("textos de fuera: 8 palabras seguidas de uno de ellos hacen fallar la regla 5, y 7 no", () => {
+  const frase = "Esta frase de prueba tiene justo ocho palabras"
+  const raiz = montar()
+  const skill = join(raiz, "skills", "hazlo-viral", "SKILL.md")
+  writeFileSync(skill, `${readFileSync(skill, "utf8")}\n${frase}, y sigue.\n`)
+  const fuera = mkdtempSync(join(tmpdir(), "drazo-fuera-"))
+  temporales.push(fuera)
+  writeFileSync(join(fuera, "estudiado.md"), `Antes. ${frase.toUpperCase()} después.`)
+  assert.deepEqual(revisar({ raiz, textosDeFuera: fuera }).fallos.map((f) => f.regla), [5])
+  writeFileSync(join(fuera, "estudiado.md"), "frase de prueba tiene justo ocho palabras")
+  assert.deepEqual(revisar({ raiz, textosDeFuera: fuera }).fallos, [])
+})
+
+test("sin textos de fuera, la regla 5 solo avisa", () => {
+  const { fallos, avisos } = revisar({ raiz: montar(), textosDeFuera: "" })
+  assert.deepEqual(fallos, [])
+  assert.ok(avisos.some((a) => a.includes("DRAZO_TEXTOS_DE_FUERA")))
+})

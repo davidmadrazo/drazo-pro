@@ -2,7 +2,7 @@
 //   node scripts/revisor/revisar.mjs [--contra <rama>] [--estricto]
 // Sale con 1 si algo falla y dice, en llano, qué fichero y qué regla. No usa la red ni ningún modelo.
 import { execFileSync } from "node:child_process"
-import { existsSync, readFileSync, readdirSync } from "node:fs"
+import { existsSync, readFileSync, readdirSync, statSync } from "node:fs"
 import { dirname, join, relative, resolve } from "node:path"
 import { fileURLToPath } from "node:url"
 import { carpetasDeSkills, primeraEntrada } from "../paquete/generar.mjs"
@@ -13,6 +13,34 @@ const json = (ruta) => JSON.parse(leer(ruta))
 const PROHIBIDAS = [/hazlo real/i, /\breto\b/i, /\bbots?\b/i, /\bgarant[ií]a\b/i]
 const GRUPOS = ["escribir", "editar", "investigar", "vender"]
 const MAXIMO_NOVEDAD = 100
+const normalizar = (t) =>
+  t.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/[^a-z0-9ñ\s]/g, " ").split(/\s+/).filter(Boolean)
+
+function leerTextos(ruta) {
+  const salida = []
+  const andar = (r) => {
+    if (statSync(r).isDirectory()) for (const e of readdirSync(r)) andar(join(r, e))
+    else if (/\.(md|txt)$/i.test(r)) salida.push(leer(r))
+  }
+  andar(ruta)
+  return salida.join("\n")
+}
+
+export function trozosDeOcho(texto) {
+  const p = normalizar(texto)
+  const trozos = new Set()
+  for (let i = 0; i + 8 <= p.length; i++) trozos.add(p.slice(i, i + 8).join(" "))
+  return trozos
+}
+
+export function primerTrozoComun(texto, trozos) {
+  const p = normalizar(texto)
+  for (let i = 0; i + 8 <= p.length; i++) {
+    const t = p.slice(i, i + 8).join(" ")
+    if (trozos.has(t)) return t
+  }
+  return null
+}
 const escapar = (t) => t.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")
 
 export function frontmatter(texto) {
@@ -39,7 +67,7 @@ export function ficherosDeUnaSkill(carpeta) {
   return salida
 }
 
-export function revisar({ raiz = RAIZ_POR_DEFECTO, contra, estricto = false, hoy } = {}) {
+export function revisar({ raiz = RAIZ_POR_DEFECTO, contra, estricto = false, hoy, textosDeFuera = process.env.DRAZO_TEXTOS_DE_FUERA } = {}) {
   const fallos = []
   const avisos = []
   const fallo = (regla, fichero, mensaje) => fallos.push({ regla, fichero: fichero ? relative(raiz, fichero) || fichero : "", mensaje })
@@ -169,15 +197,16 @@ export function revisar({ raiz = RAIZ_POR_DEFECTO, contra, estricto = false, hoy
   // 2. Las herramientas del conector llevan permiso
   for (const [n, p] of herramientasConector) if (!["leer", "escribir"].includes(p)) fallo(2, f("herramientas", "conector.json"), `la herramienta «${n}» no tiene permiso leer o escribir`)
 
-  // 5. Fórmula 100K: solo si hay lista de frases (no se inventa la regla)
-  const listaFormula = f("scripts", "revisor", "formula-100k.txt")
-  if (existsSync(listaFormula)) {
-    const frases = leer(listaFormula).split("\n").map((l) => l.trim().toLowerCase()).filter((l) => l.split(/\s+/).length >= 8)
+  // 5. Textos de fuera: ninguna frase de 8 palabras seguidas puede salir de lo que se estudió fuera. Esos textos no
+  // entran en el repo (es público): se leen de una carpeta o un fichero local, DRAZO_TEXTOS_DE_FUERA.
+  if (textosDeFuera && existsSync(textosDeFuera)) {
+    const trozos = trozosDeOcho(leerTextos(textosDeFuera))
     for (const s of lista) {
-      const t = leer(join(s.ruta, "SKILL.md")).toLowerCase()
-      for (const fr of frases) if (t.includes(fr)) fallo(5, join(s.ruta, "SKILL.md"), `copia una frase de Fórmula 100K: «${fr}»`)
+      const ruta = join(s.ruta, "SKILL.md")
+      const copiado = primerTrozoComun(leer(ruta), trozos)
+      if (copiado) fallo(5, ruta, `repite 8 palabras seguidas de un texto de fuera: «${copiado}»`)
     }
-  } else avisos.push("Regla de Fórmula 100K sin comprobar: no hay lista de frases (scripts/revisor/formula-100k.txt).")
+  } else avisos.push("Textos de fuera sin comprobar: no hay DRAZO_TEXTOS_DE_FUERA (una carpeta o un fichero local, fuera del repo).")
 
   // 7. Licencias
   const rutaLic = f("LICENCIAS.md")
