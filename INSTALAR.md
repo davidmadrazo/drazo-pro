@@ -78,7 +78,7 @@ Di algo como: «Ahora conecto Drazo con tu Claude, guardo tu clave y preparo est
 
 `$PWD` es la carpeta de esta conversación: la que el usuario eligió para Drazo.
 
-El paso `registrar` deja además permitidas en los ajustes del usuario las herramientas de Drazo (`permissions.allow`, sin tocar sus otras reglas, con copia de seguridad). El plugin (0.8.0) trae dos ayudantes internos, `drazo-director` y `drazo-revisor`, que Claude lanza solo cuando hace falta: no hay nada que configurar. Trae también la skill opcional `clon` (vídeos con su clon de HeyGen): no se configura aquí. Si el usuario la quiere, necesita su propia cuenta de HeyGen conectada en su Claude (y la de ElevenLabs solo para su voz clonada), que se pagan aparte, y nunca se le pide una clave en el chat.
+El paso `registrar` deja además permitidas en los ajustes del usuario las herramientas de Drazo (`permissions.allow`, sin tocar sus otras reglas, con copia de seguridad). El plugin (0.11.0) trae dos ayudantes internos, `drazo-director` y `drazo-revisor`, que Claude lanza solo cuando hace falta: no hay nada que configurar. Trae también la skill opcional `clon` (vídeos con su clon de HeyGen): no se configura aquí. Si el usuario la quiere, necesita su propia cuenta de HeyGen conectada en su Claude (y la de ElevenLabs solo para su voz clonada), que se pagan aparte, y nunca se le pide una clave en el chat.
 
 Comprobación: `-> [registrar] ok: registrado y descargado`, y en esta carpeta, `videos` y `CLAUDE.md`. Si los ajustes no son JSON válido, el instalador no los toca: díselo al usuario y ofrécele el soporte.
 

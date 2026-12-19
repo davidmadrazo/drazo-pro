@@ -23,7 +23,7 @@ test("la skill clon tiene su cabecera con name, description y when_to_use", () =
 
 test("allowed-tools no fija herramientas de HeyGen ni de ElevenLabs", () => {
   const linea = leer("SKILL.md").match(/^allowed-tools: (.*)$/m)[1]
-  assert.doesNotMatch(linea, /heygen|eleven|mcp__/i)
+  assert.doesNotMatch(linea, /heygen|eleven/i)
 })
 
 test("no lleva llaves, ids de look ni rutas personales de ningún sistema", () => {
@@ -53,9 +53,32 @@ test("dice que las llaves no pasan por el chat y que solo se clona a sí mismo",
   assert.match(t, /Solo se puede clonar a sí mismo/)
 })
 
-test("la skill drazo pasa los encargos del clon a la skill clon", () => {
+test("la skill drazo pasa los encargos del clon a la skill clon, pero no el de S-01", () => {
   const t = readFileSync(join(skills, "drazo", "SKILL.md"), "utf8")
-  assert.match(t, /skill `clon`/)
+  const linea = t.match(/^\*\*Vídeos con su clon\.\*\*.*$/m)[0]
+  assert.match(linea, /skill `clon`/)
+  assert.match(linea, /S-09/)
+  assert.match(linea, /No es del clon el encargo de «S-01» o «tu personaje»/)
+  assert.doesNotMatch(linea, /pásalo[^.]*S-01/)
+  assert.match(t, /Única excepción, solo dentro de la skill `clon`: su voz limpia/)
+})
+
+test("el when_to_use del clon no salta con S-01 ni con tu personaje", () => {
+  const w = leer("SKILL.md").match(/^when_to_use: (.*)$/m)[1]
+  assert.match(w, /S-09/)
+  assert.match(w, /Con «S-01» o «tu personaje» NO/)
+  assert.match(w, /«sin grabarme» a secas.*pregunta/)
+})
+
+test("nunca relanza un vídeo de pago: guarda el id, mira antes y espera su sí", () => {
+  const t = leer("SKILL.md")
+  assert.match(t, /clon\/<video>\/heygen\.json/)
+  assert.match(t, /No lo vuelvas a crear/)
+  assert.match(t, /\*\*Espera su sí\.\*\*/)
+  assert.match(t, /Nunca se crea un vídeo de pago sin su sí/)
+  assert.match(t, /duración de `voz\.wav`/)
+  assert.match(t, /`heygen-avatar-6`/)
+  assert.match(t, /drazo_estado/)
 })
 
 test("los scripts de la skill existen", () => {

@@ -4,8 +4,9 @@ HeyGen mete unos 0,8 s de clon callado antes de la voz y otros tantos al final, 
 audio subido y no va sincronizado desde el 0. Esto mide por correlación dónde empieza la voz, recorta el vídeo
 desde ese fotograma a la duración exacta de la voz y le pone como audio el WAV original.
 
-Uso: python recortar.py <mp4 de HeyGen> <voz subida> <salida.mp4>
+Uso: python -X utf8 recortar.py <mp4 de HeyGen> <voz subida> <salida.mp4>
 """
+import os
 import subprocess
 import sys
 from fractions import Fraction
@@ -36,18 +37,39 @@ def inicio_voz(video, voz):
     return lag / SR, c[lag] / (np.linalg.norm(a) * np.linalg.norm(b) + 1e-9)
 
 
-video, voz, salida = sys.argv[1:4]
-fps = Fraction(sonda(video, "stream=r_frame_rate", "v:0"))
-inicio, parecido = inicio_voz(video, voz)
-if parecido < 0.3:
-    sys.exit(f"La voz no se encuentra en el vídeo (parecido {parecido:.2f}): ¿es el audio que se subió?")
-cuadro = round(inicio * fps)
-cuadros = round(float(sonda(voz, "format=duration")) * fps)
-desde, dura = cuadro / fps, cuadros / fps
-subprocess.run(["ffmpeg", "-v", "error", "-y", "-ss", f"{float(desde):.6f}", "-i", video, "-i", voz,
-                "-map", "0:v:0", "-map", "1:a:0", "-frames:v", str(cuadros), "-t", f"{float(dura):.6f}",
-                "-c:v", "libx264", "-preset", "medium", "-crf", "14", "-pix_fmt", "yuv420p",
-                "-c:a", "aac", "-b:a", "256k", "-movflags", "+faststart", salida], check=True)
-print(f"La voz empieza en {inicio:.3f} s (cuadro {cuadro}, parecido {parecido:.2f}). "
-      f"{salida}: {cuadros} cuadros, {float(dura):.2f} s a {float(fps):g} fps, "
-      f"{sonda(salida, 'stream=width,height', 'v:0').replace(',', 'x')}")
+def salir(mensaje):
+    sys.exit(f"Error: {mensaje}")
+
+
+def principal():
+    if len(sys.argv) != 4:
+        salir("uso: recortar.py <mp4 de HeyGen> <voz subida> <salida.mp4>")
+    video, voz, salida = sys.argv[1:4]
+    for ruta, que in ((video, "el vídeo de HeyGen"), (voz, "la voz subida")):
+        if not os.path.isfile(ruta):
+            salir(f"no existe {que}: {ruta}")
+    if os.path.abspath(salida) in (os.path.abspath(video), os.path.abspath(voz)):
+        salir("la salida no puede ser el vídeo de entrada ni la voz: usa otro nombre.")
+    fps = Fraction(sonda(video, "stream=r_frame_rate", "v:0"))
+    inicio, parecido = inicio_voz(video, voz)
+    if parecido < 0.3:
+        sys.exit(f"La voz no se encuentra en el vídeo (parecido {parecido:.2f}): ¿es el audio que se subió?")
+    cuadro = round(inicio * fps)
+    cuadros = round(float(sonda(voz, "format=duration")) * fps)
+    desde, dura = cuadro / fps, cuadros / fps
+    subprocess.run(["ffmpeg", "-v", "error", "-y", "-ss", f"{float(desde):.6f}", "-i", video, "-i", voz,
+                    "-map", "0:v:0", "-map", "1:a:0", "-frames:v", str(cuadros), "-t", f"{float(dura):.6f}",
+                    "-c:v", "libx264", "-preset", "medium", "-crf", "14", "-pix_fmt", "yuv420p",
+                    "-c:a", "aac", "-b:a", "256k", "-movflags", "+faststart", salida], check=True)
+    print(f"La voz empieza en {inicio:.3f} s (cuadro {cuadro}, parecido {parecido:.2f}). "
+          f"{salida}: {cuadros} cuadros, {float(dura):.2f} s a {float(fps):g} fps, "
+          f"{sonda(salida, 'stream=width,height', 'v:0').replace(',', 'x')}")
+
+
+if __name__ == "__main__":
+    try:
+        principal()
+    except FileNotFoundError as e:
+        salir(f"no encuentro {e.filename or e}: pasa el doctor de Drazo (drazo-doctor).")
+    except subprocess.CalledProcessError:
+        salir("ffmpeg o ffprobe fallaron: ¿el fichero es un MP4 y un audio válidos?")

@@ -52,10 +52,10 @@ Drazo Pro trae la skill `clon`: hace vídeos con tu cara y tu voz hablando a cá
 
 Es opcional y pide cuentas tuyas, que se pagan aparte de Drazo Pro:
 
-- **HeyGen**, que hace el clon. Lo conectas en tu Claude (Ajustes, Conectores) con tu cuenta, y el clon lo creas una vez en HeyGen con tu permiso: solo puedes clonarte a ti. Los vídeos gastan créditos de tu cuenta de HeyGen, y Claude te dice antes qué gastará y espera tu sí.
+- **HeyGen**, que hace el clon. Lo conectas en tu Claude con tu cuenta, y el clon lo creas una vez en HeyGen con tu permiso: solo puedes clonarte a ti. Los vídeos gastan créditos de tu cuenta de HeyGen, y Claude te dice antes qué gastará y espera tu sí.
 - **ElevenLabs**, solo si quieres tu voz clonada. Con tu nota de voz, que es lo que mejor pasa por ti, no hace falta.
 
-Ninguna clave pasa por el chat: si un servicio la pide, se pone en los ajustes de su conector. Tu voz es el único audio que sale de tu ordenador, y solo hacia tu cuenta de HeyGen. Lo que hace tu clon está hecho con IA: al publicarlo, márcalo con la etiqueta de IA de Instagram.
+Ninguna clave pasa por el chat: si un servicio la pide, se pone en los ajustes de su conector. Lo único que sale de tu ordenador es tu voz limpia, y solo hacia tu cuenta de HeyGen y con tu sí. Lo que hace tu clon está hecho con IA: al publicarlo, márcalo con la etiqueta de IA de Instagram o la de la red donde lo subas.
 
 ### Lo que incluye tu plan
 
@@ -83,7 +83,7 @@ La transcripción, el montaje y el render se hacen en tu equipo. Los reels que n
 - HyperFrames, el motor con el que se montan los vídeos (su navegador y sus guías).
 - Las fuentes libres de las plantillas: Anton, Caveat, Poppins, Inter y JetBrains Mono (de Google Fonts, licencia OFL).
 - Opcional: Tesseract, de Mirage. Si lo instalas, aceptas sus condiciones de uso.
-- El plugin de Drazo para Claude (versión 0.8.0), conectado con tu clave. Incluye dos ayudantes internos, `drazo-director` y `drazo-revisor`, que Claude lanza solo cuando hace falta; el instalador también deja permitidas en tu configuración de Claude las herramientas de Drazo.
+- El plugin de Drazo para Claude (versión 0.11.0), conectado con tu clave. Incluye dos ayudantes internos, `drazo-director` y `drazo-revisor`, que Claude lanza solo cuando hace falta; el instalador también deja permitidas en tu configuración de Claude las herramientas de Drazo.
 
 Lo de Drazo se guarda en su propia carpeta: `%LOCALAPPDATA%\Drazo` en Windows y `~/.local/share/drazo` en Mac.
 

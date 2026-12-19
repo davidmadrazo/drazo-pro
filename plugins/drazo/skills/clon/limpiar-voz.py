@@ -1,13 +1,14 @@
 """Limpia tu nota de voz para tu clon: de la grabación con tomas falsas a un WAV con una toma por frase.
 
-  python limpiar-voz.py <grabacion> <guion.txt> <salida.wav> [--hueco 0.4]
+  python -X utf8 limpiar-voz.py <grabacion> <guion.txt> <salida.wav> [--hueco 0.4] [--forzar]
 
 <guion.txt> lleva una frase por línea, como la dices. Todo ocurre en este ordenador, sin ninguna API.
-1. Transcribe en local (faster-whisper, el modelo que ya instala Drazo) con tiempos por palabra.
+1. Transcribe en local (faster-whisper, el modelo large-v3-turbo que ya instala Drazo, en español: language="es") con tiempos por palabra.
 2. Para cada frase busca dónde la dices y se queda con la última toma que la cubre bien.
 3. Corta midiendo la onda y une las frases con un hueco parejo.
 4. Limpia: paso alto, ruido de fondo suave y -16 LUFS. Exporta en mono a 48 kHz.
-Deja <salida>.json con cada frase y su toma. Avisa de las frases que no encuentra o que dijiste más de una vez.
+Deja <salida>.json con cada frase y su toma. Si no encuentra alguna frase, sale con error y sin dar la voz por buena
+(--forzar la deja pasar); avisa también de las que dijiste más de una vez.
 
 No quita un arranque en falso dentro de una frase: escucha el WAV o retranscríbelo antes de usarlo.
 """
@@ -16,6 +17,7 @@ import difflib
 import json
 import re
 import subprocess
+import sys
 import unicodedata
 from pathlib import Path
 
@@ -36,16 +38,35 @@ def norm(t):
     return re.sub(r"[^a-z0-9 ]+", " ", t).split()
 
 
+def ejecutar(orden):
+    try:
+        subprocess.run(orden, check=True, capture_output=True)
+    except FileNotFoundError:
+        salir(f"no encuentro {orden[0]}: pasa el doctor de Drazo (drazo-doctor).")
+    except subprocess.CalledProcessError as e:
+        salir(f"{orden[0]} falló: {e.stderr.decode('utf-8', 'replace').strip().splitlines()[-1:] or ['sin detalle']}"[:300])
+
+
 def decodificar(entrada, destino, sr):
-    subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", str(entrada), "-ac", "1", "-ar", str(sr), "-c:a", "pcm_f32le",
-                    str(destino)], check=True)
+    ejecutar(["ffmpeg", "-v", "error", "-y", "-i", str(entrada), "-ac", "1", "-ar", str(sr), "-c:a", "pcm_f32le",
+              str(destino)])
     x, _ = sf.read(str(destino), dtype="float32")
     return x
 
 
+def salir(mensaje):
+    sys.exit(f"Error: {mensaje}")
+
+
 def palabras(audio16):
-    from faster_whisper import WhisperModel
-    m = WhisperModel("large-v3-turbo", device="cpu", compute_type="int8")
+    try:
+        from faster_whisper import WhisperModel
+    except ImportError:
+        salir("falta faster-whisper: usa el Python de Drazo o pasa el doctor (drazo-doctor).")
+    try:
+        m = WhisperModel("large-v3-turbo", device="cpu", compute_type="int8", local_files_only=True)
+    except Exception:
+        salir("no está el modelo de transcripción de Drazo en este ordenador: pasa el doctor (drazo-doctor).")
     segs, _ = m.transcribe(audio16, language="es", word_timestamps=True, vad_filter=False, beam_size=5,
                            initial_prompt=VOCABULARIO)
     out = []
@@ -114,18 +135,37 @@ def main():
     ap.add_argument("guion")
     ap.add_argument("salida")
     ap.add_argument("--hueco", type=float, default=0.4)
-    ap.add_argument("--atempo", type=float, default=1.0)
+    ap.add_argument("--forzar", action="store_true", help="seguir aunque falte alguna frase")
     a = ap.parse_args()
-    salida = Path(a.salida)
+    grabacion, guion, salida = Path(a.grabacion), Path(a.guion), Path(a.salida)
+    if not grabacion.is_file():
+        salir(f"no existe la grabación: {grabacion}")
+    if not guion.is_file():
+        salir(f"no existe el guion: {guion}")
+    if not 0 <= a.hueco <= 2:
+        salir("--hueco tiene que estar entre 0 y 2 segundos.")
+    frases = [l.strip() for l in guion.read_text(encoding="utf-8").splitlines() if l.strip()]
+    if not frases:
+        salir("el guion está vacío: una frase por línea.")
     trabajo = salida.with_suffix("")
     trabajo.mkdir(parents=True, exist_ok=True)
-    frases = [l.strip() for l in Path(a.guion).read_text(encoding="utf-8").splitlines() if l.strip()]
 
-    x16 = decodificar(a.grabacion, trabajo / "voz16.wav", 16000)
-    x48 = decodificar(a.grabacion, trabajo / "voz48.wav", 48000)
+    x16 = decodificar(grabacion, trabajo / "voz16.wav", 16000)
+    x48 = decodificar(grabacion, trabajo / "voz48.wav", 48000)
+    est = grabacion.stat()
+    clave = f"{est.st_size}-{est.st_mtime_ns}"
     cache = trabajo / "transcripcion.json"
-    ws = json.loads(cache.read_text(encoding="utf-8")) if cache.exists() else palabras(x16)
-    cache.write_text(json.dumps(ws, ensure_ascii=False, indent=0), encoding="utf-8")
+    ws = None
+    if cache.exists():
+        try:
+            guardada = json.loads(cache.read_text(encoding="utf-8"))
+            if isinstance(guardada, dict) and guardada.get("clave") == clave:
+                ws = guardada["palabras"]
+        except (ValueError, KeyError):
+            ws = None
+    if ws is None:
+        ws = palabras(x16)
+        cache.write_text(json.dumps({"clave": clave, "palabras": ws}, ensure_ascii=False), encoding="utf-8")
 
     sr = 48000
     elegidas, faltan = [], []
@@ -139,8 +179,12 @@ def main():
         elegidas.append({"n": k, "frase": frase, "tomas": len(zonas), "parecido": round(r, 2),
                          "oido": " ".join(x["texto"].strip() for x in ws[i:j]), "w_ini": w_ini, "w_fin": w_fin,
                          "desde": round(arranque(x48, sr, w_ini), 3), "hasta": round(final(x48, sr, w_fin), 3)})
+    if not elegidas:
+        salir("no encuentro ninguna frase del guion en la grabación: ¿es la nota de este guion?")
     if faltan:
-        print("FALTAN frases (no las encuentro en la grabación):", faltan)
+        print("FALTAN frases (no las encuentro en la grabación):", faltan, file=sys.stderr)
+        if not a.forzar:
+            salir("faltan frases del guion en la nota de voz: pídele esas frases otra vez (o usa --forzar).")
 
     # Frases dichas de corrido (menos de 0,30 s entre una y otra en la grabación) van en un solo bloque, como las
     # dijo: cortarlas y meter un hueco artificial las solapaba o les cambiaba el ritmo.
@@ -167,21 +211,23 @@ def main():
     crudo = trabajo / "unida.wav"
     sf.write(str(crudo), unida, sr, subtype="FLOAT")
 
-    filtros = ["highpass=f=80", "afftdn=nr=10:nf=-45:tn=1"]
-    if abs(a.atempo - 1.0) > 0.001:
-        filtros.append(f"atempo={a.atempo}")
-    filtros.append("loudnorm=I=-16:TP=-1.5:LRA=7")
-    subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", str(crudo), "-af", ",".join(filtros), "-ar", "48000", "-ac", "1",
-                    "-c:a", "pcm_s16le", str(salida)], check=True)
+    filtros = ["highpass=f=80", "afftdn=nr=10:nf=-45:tn=1", "loudnorm=I=-16:TP=-1.5:LRA=7"]
+    ejecutar(["ffmpeg", "-v", "error", "-y", "-i", str(crudo), "-af", ",".join(filtros), "-ar", "48000", "-ac", "1",
+              "-c:a", "pcm_s16le", str(salida)])
     dur = sf.info(str(salida)).duration
-    informe = {"grabacion": str(a.grabacion), "salida": str(salida), "duracion_s": round(dur, 2),
-               "hueco_s": a.hueco, "atempo": a.atempo, "faltan": faltan, "frases": elegidas}
+    informe = {"grabacion": str(grabacion), "salida": str(salida), "duracion_s": round(dur, 2),
+               "hueco_s": a.hueco, "faltan": faltan, "frases": elegidas}
     salida.with_suffix(".json").write_text(json.dumps(informe, ensure_ascii=False, indent=1), encoding="utf-8")
-    print(f"OK {salida} · {dur:.2f} s · {len(elegidas)}/{len(frases)} frases · {salida.stat().st_size / 1e6:.1f} MB")
+    print(f"{'OK' if not faltan else 'INCOMPLETO'} {salida} · {dur:.2f} s · {len(elegidas)}/{len(frases)} frases")
     for e in elegidas:
         if e["parecido"] < 0.85 or e["tomas"] > 1:
             print(f"  frase {e['n']}: {e['tomas']} tomas, parecido {e['parecido']} · oído: {e['oido']}")
 
 
 if __name__ == "__main__":
-    main()
+    try:
+        main()
+    except FileNotFoundError as e:
+        salir(f"no encuentro {e.filename or e}.")
+    except subprocess.CalledProcessError as e:
+        salir(f"falló {e.cmd[0] if e.cmd else 'una orden'}.")

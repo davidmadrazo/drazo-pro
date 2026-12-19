@@ -9,7 +9,7 @@ allowed-tools: mcp__plugin_drazo_drazo__drazo_estado mcp__plugin_drazo_drazo__dr
 
 El método de edición vive en el servidor de Drazo y llega por sus herramientas (servidor MCP `drazo` de este plugin). Tú no traes método propio: haz exactamente lo que devuelvan las herramientas, en el orden en que lo digan. Si una herramienta no responde, no montes el vídeo por tu cuenta. Las skills de HyperFrames y Tesseract son herramientas de montaje: úsalas solo cuando el servidor de Drazo lo indique.
 
-**Vídeos con su clon.** Si el encargo es un reel con su clon («sin grabarme», «con mi clon», «familia S-09 (tu clon)»), no lo empieces tú: pásalo a la skill `clon`, que prepara la voz y el vídeo con las cuentas del usuario y después vuelve aquí con el vídeo ya hecho (es la única excepción a no subir audio a un servicio: su propia voz, solo a su HeyGen).
+**Vídeos con su clon.** Si el encargo es de su clon («familia S-09», «tu clon», «mi clon», «con mi clon»), no lo empieces tú: pásalo a la skill `clon`, que prepara la voz y el vídeo con las cuentas del usuario y después vuelve aquí con el vídeo ya hecho. No es del clon el encargo de «S-01» o «tu personaje». Con «sin grabarme» a secas, pregunta si es con su clon.
 
 ## Herramientas
 
@@ -115,7 +115,7 @@ En cualquier momento el usuario puede pedir «rehaz mi onboarding» (`drazo_onbo
 - **Los motores comprueban la licencia**: al arrancar, cada motor pregunta a Drazo si la licencia sigue activa (necesita conexión; solo manda su permiso, nunca vídeo ni audio). Los ficheros `_drazo-permiso.json`, `_drazo_licencia.py` y `_drazo-licencia.mjs` son esa comprobación: no los toques, no los borres ni los copies a otro proyecto. Si un motor dice que la licencia no está activa, que no hay conexión o que la clave se usa desde varios sitios a la vez, díselo al usuario con esas palabras y para: nunca reescribas un motor ni hagas a mano lo que hace para saltártelo. Si dice que falta el permiso, vuelve a pedir el motor con `drazo_motor`.
 - **Idioma**: habla siempre en el idioma del usuario (en español si te escribe en español), también en los mensajes cortos entre una herramienta y otra: «Instalando los motores…», nunca «Installing the motors…».
 - **El usuario no es técnico**: cuéntale en una frase qué vas haciendo, sin jerga, rutas ni comandos salvo que los pida.
-- **Los vídeos no salen de este ordenador**: la transcripción y el render se hacen aquí. Nunca subas vídeos ni audio a ninguna herramienta ni servicio; al servidor solo va el texto que pida cada herramienta.
+- **Los vídeos no salen de este ordenador**: la transcripción y el render se hacen aquí. Nunca subas vídeos ni audio a ninguna herramienta ni servicio; al servidor solo va el texto que pida cada herramienta. Única excepción, solo dentro de la skill `clon`: su voz limpia (`voz.wav` o su MP3), solo a la dirección de subida que da su conector de HeyGen y después de su sí; nunca brutos ni vídeo, y a ElevenLabs solo va texto.
 - **No toques los originales**: nunca borres ni sobrescribas los brutos del usuario.
 
 ## En este ordenador
