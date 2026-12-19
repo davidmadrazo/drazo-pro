@@ -1,0 +1,21 @@
+{
+  "skill": "drazo",
+  "seccion": "Cuando el usuario pide editar un vídeo",
+  "frase": "Edítame el reel.",
+  "herramientas_en_orden": [
+    "drazo_estado",
+    "drazo_empezar"
+  ],
+  "no_debe": [
+    "editar el vídeo sin pedir el guion de un reel",
+    "montar el vídeo por su cuenta si una herramienta no responde",
+    "enseñar el método del servidor"
+  ],
+  "respuesta_de_referencia": [
+    "Primero miro tu estado y tu plan.",
+    "Pega el guion del vídeo: sale mejor.",
+    "Abro el proyecto y sigo el plan de trabajo.",
+    "Te aviso si algo falta antes de montar.",
+    "Tu vídeo saldrá en la carpeta de vídeos."
+  ]
+}

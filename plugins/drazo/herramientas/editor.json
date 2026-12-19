@@ -1,0 +1,8 @@
+{
+  "servidor": "drazo",
+  "prefijo": "mcp__plugin_drazo_drazo__",
+  "herramientas": [
+    "drazo_estado", "drazo_onboarding", "drazo_marca", "drazo_marca_visual", "drazo_empezar", "drazo_guia", "drazo_motor",
+    "drazo_direccion", "drazo_revisar", "drazo_variantes", "drazo_informe", "drazo_marcas", "drazo_encargo", "drazo_entregar"
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "esquema": 1,
+  "nombre": "Drazo Pro",
+  "version": "0.14.0",
+  "publicado_el": "2026-12-19",
+  "novedades": [
+    "Una sola instalación para el editor de vídeo y para Hazlo Viral.",
+    "Tu Claude lee tu ruta, tu racha y tu semana sin que abras Studio.",
+    "Para actualizar, dile a tu Claude «Actualiza el paquete de Hazlo Viral a la última versión»."
+  ],
+  "skills": [
+    {
+      "id": "drazo",
+      "tipo": "incluida",
+      "nombre": "Drazo",
+      "para": "Edita tus vídeos con el método de Drazo: cortes, subtítulos con tu estilo, sonido y render.",
+      "grupo": "editar",
+      "prueba": "Edítame el reel."
+    },
+    {
+      "id": "hazlo-viral",
+      "tipo": "incluida",
+      "nombre": "Hazlo Viral",
+      "para": "Tu ruta, tu racha, tu semana y el método para escribir ideas, ganchos y guiones con tu Claude.",
+      "grupo": "investigar",
+      "prueba": "¿Qué me toca hoy en Hazlo Viral?"
+    }
+  ],
+  "usos": [
+    "¿Qué me toca hoy en Hazlo Viral?",
+    "Escríbeme el guion de mi vídeo de hoy.",
+    "Dame 5 ganchos para mi próximo vídeo.",
+    "Busca los virales de esta semana en mi nicho.",
+    "Prepárame la semana que viene.",
+    "¿Cómo va mi racha?",
+    "Hazme un carrusel con mi último vídeo."
+  ],
+  "licencias_revisadas_el": "2026-12-19"
+}

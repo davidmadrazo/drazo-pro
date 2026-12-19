@@ -1,0 +1,43 @@
+{
+  "nota": "Frases del miembro. «dispara» tiene que aparecer en el description o when_to_use de su skill y de ninguna otra; «no_dispara», en ninguna. Para drazo, «dispara» son todas las frases entre «» de su when_to_use (se leen del SKILL.md, no se copian aquí). «pendiente» espera una herramienta que aún no existe y no cuenta. Esto mide que las frases están escritas y no chocan; no prueba que el modelo las atienda.",
+  "skills": {
+    "drazo": {
+      "dispara": "@when_to_use",
+      "no_dispara": [
+        "Escríbeme un correo para mi cliente",
+        "Conecta mi Apify",
+        "Resume este PDF"
+      ]
+    },
+    "hazlo-viral": {
+      "dispara": [
+        "¿Qué me toca hoy en Hazlo Viral?",
+        "¿En qué paso de mi ruta estoy?",
+        "¿Cómo va mi racha?",
+        "¿Cómo van mis cifras?",
+        "Busca los virales de esta semana en mi nicho.",
+        "Enséñame mis virales de la semana.",
+        "¿Qué hay en mi Descubridor?",
+        "Prepárame la semana que viene.",
+        "¿Qué tengo que grabar esta semana?",
+        "¿Qué recuerdas de mí?",
+        "Escríbeme el guion de mi vídeo de hoy.",
+        "Dame 5 ganchos para mi próximo vídeo.",
+        "Dame ideas para mi próximo vídeo.",
+        "Hazme un carrusel con mi último vídeo.",
+        "Actualiza el paquete de Hazlo Viral a la última versión.",
+        "Activa la skill opcional",
+        "Quita la skill opcional"
+      ],
+      "pendiente": [
+        "Mira mis encargos para revisar."
+      ],
+      "no_dispara": [
+        "Revisa mi bio de Instagram",
+        "Pasa el radar",
+        "Ensaya conmigo una llamada de venta",
+        "Repasa mi oferta como experto de ventas"
+      ]
+    }
+  }
+}
