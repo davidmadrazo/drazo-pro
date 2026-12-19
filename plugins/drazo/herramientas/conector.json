@@ -1,0 +1,17 @@
+{
+  "servidor": "hazlo-viral",
+  "prefijo": "mcp__plugin_drazo_hazlo-viral__",
+  "nota": "Las herramientas que da hoy el conector de la comunidad. Cuando la comunidad añada otras (escribir, catálogos), se suman aquí y a la skill en un encargo aparte.",
+  "herramientas": [
+    { "nombre": "tu_ruta", "permiso": "leer" },
+    { "nombre": "tu_racha", "permiso": "leer" },
+    { "nombre": "tu_marca", "permiso": "leer" },
+    { "nombre": "tu_semana", "permiso": "leer" },
+    { "nombre": "descubridor", "permiso": "leer" },
+    { "nombre": "viral", "permiso": "leer" },
+    { "nombre": "metodo", "permiso": "leer" },
+    { "nombre": "tu_calendario", "permiso": "leer" },
+    { "nombre": "tus_cifras", "permiso": "leer" },
+    { "nombre": "tu_memoria", "permiso": "leer" }
+  ]
+}

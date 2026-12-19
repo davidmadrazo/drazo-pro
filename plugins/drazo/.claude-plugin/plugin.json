@@ -23,6 +23,19 @@
       "title": "Identificador de esta instalación",
       "description": "Identificador de esta instalación de Drazo: lo pone el instalador, no lo cambies.",
       "required": false
+    },
+    "conector": {
+      "type": "string",
+      "title": "Dirección del conector de Hazlo Viral",
+      "description": "Déjala como está: https://hazloviral.profimaxia.com/claude. No la cambies salvo que te lo pidamos.",
+      "default": "https://hazloviral.profimaxia.com/claude",
+      "required": false
+    },
+    "sistema": {
+      "type": "string",
+      "title": "Sistema de este ordenador",
+      "description": "mac o windows: lo pone el instalador, no lo cambies.",
+      "required": false
     }
   }
 }

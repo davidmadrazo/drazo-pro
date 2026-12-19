@@ -9,6 +9,14 @@
         "X-Drazo-Instalacion": "${user_config.instalacion}"
       },
       "timeout": 900000
+    },
+    "hazlo-viral": {
+      "type": "http",
+      "url": "${user_config.conector}",
+      "headers": {
+        "X-Drazo-Paquete": "0.10.0",
+        "X-Drazo-Sistema": "${user_config.sistema}"
+      }
     }
   }
 }
