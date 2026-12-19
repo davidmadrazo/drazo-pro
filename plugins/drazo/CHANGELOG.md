@@ -2,6 +2,14 @@
 
 Una entrada por versión, la última arriba. Las líneas con `- ` son para el miembro: español llano, de 100 caracteres como mucho, sin nombres de herramientas ni de ficheros. Lo interno va después de `Equipo:`. Lo lee `scripts/paquete/generar.mjs` y lo exige el revisor.
 
+## 0.15.0 · 2026-12-20
+
+- Pide un efecto por su número (del E-42 al E-46) y Claude lo pone siguiendo tu mano o una pared.
+- Antes de montarlo, ves una muestra de unos segundos del efecto que has pedido.
+- Para actualizar, dile a tu Claude «Actualiza el paquete de Hazlo Viral a la última versión».
+
+Equipo: motores seguimiento y anclar (18c), sección «Cuando pide un efecto por su número» en la skill; mediapipe y su modelo en LICENCIAS.md; requisitos-python.txt pendiente de decisión (mediapipe y opencv-python-headless chocan en cv2).
+
 ## 0.14.0 · 2026-12-19
 
 - Una sola instalación para el editor de vídeo y para Hazlo Viral.
