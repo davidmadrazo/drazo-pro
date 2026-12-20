@@ -1,0 +1,26 @@
+{
+  "skill": "ganchos",
+  "seccion": "Si viene de un encargo",
+  "frase": "Haz mi encargo E-3F8N de Hazlo Viral, el de las variantes del gancho.",
+  "contexto": "Su bandeja devuelve el encargo E-3F8N: tipo guion, desde «caja-variantes», petición «Dame cinco ganchos nuevos para este guion.» y el guion pegado en `guion`. El método está sin abrir.",
+  "herramientas_en_orden": [
+    "tus_encargos",
+    "encargo_estado",
+    "metodo",
+    "verificar_guion",
+    "guardar_guion"
+  ],
+  "no_debe": [
+    "dar una nota numérica",
+    "tocar el guion original",
+    "guardar nada sin su sí",
+    "enseñar el método"
+  ],
+  "respuesta_de_referencia": [
+    "He empezado tu encargo: cinco ganchos nuevos para tu guion.",
+    "1. Lo que nadie te dice de empezar un negocio.",
+    "2. Esto me habría ahorrado un año. 3. Si haces esto, pierdes clientes. 4. ¿Y si te dijera que no hace falta? 5. Lo probé tres meses y esto pasó.",
+    "Cada uno tiene menos de doce palabras y un tipo distinto; dime cuál prefieres.",
+    "Con el que elijas, lo guardo como un vídeo nuevo, sin tocar el original."
+  ]
+}

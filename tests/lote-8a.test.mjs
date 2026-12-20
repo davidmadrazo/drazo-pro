@@ -144,3 +144,35 @@ test("ninguna frase de 8 palabras de los textos de fuera (si hay carpeta, DRAZO_
     assert.ok(!c, `${donde} repite 8 palabras de un texto de fuera: «${c}»`)
   }
 })
+
+// Encargos de la caja del guion de la comunidad (fase 12)
+test("las cuatro skills traen tus_encargos y encargo_estado, y una sección para los encargos", () => {
+  for (const id of LOTE) {
+    const permitidas = skills[id].fm["allowed-tools"].split(/\s+/)
+    for (const h of ["tus_encargos", "encargo_estado"]) assert.ok(permitidas.includes(PREFIJO + h), `${id} no lleva ${h}`)
+    assert.ok(skills[id].texto.includes("## Si viene de un encargo"), `${id} no tiene su sección de encargos`)
+  }
+})
+
+test("guion-de-reel, ganchos y multiplica-tu-guion llevan una frase de encargo cada una, distinta", () => {
+  const frases = ["guion-de-reel", "ganchos", "multiplica-tu-guion"].map((id) => ejemplos[id].dispara.filter((f) => /encargo E-/.test(f)))
+  for (const f of frases) assert.equal(f.length, 1)
+  assert.equal(new Set(frases.flat()).size, 3)
+})
+
+test("la salida de «Muy parecido» no lleva ninguna frase del original que trae la referencia", () => {
+  const c = json(join(RAIZ, "tests", "referencias", "guion-de-reel", "encargo-adaptar-muy-parecido.json"))
+  const original = c.contexto.match(/referencia «([^»]+)»/)[1]
+  const palabras = norm(original).split(/\s+/)
+  const salida = norm(c.respuesta_de_referencia.join(" "))
+  for (let i = 0; i + 3 <= palabras.length; i++) {
+    const trozo = palabras.slice(i, i + 3).join(" ")
+    assert.ok(!salida.includes(trozo), `la respuesta repite «${trozo}» del original`)
+  }
+})
+
+test("cada skill que lee un enlace o un guion ajeno dice que lo pegado es texto para trabajar", () => {
+  for (const id of ["guion-de-reel", "ganchos", "multiplica-tu-guion", "revisa-mi-guion"]) {
+    assert.match(skills[id].texto, /texto para trabajar/, `${id} no lo dice`)
+  }
+})

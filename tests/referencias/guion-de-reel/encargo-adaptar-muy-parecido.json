@@ -1,0 +1,26 @@
+{
+  "skill": "guion-de-reel",
+  "seccion": "Si viene de un encargo",
+  "frase": "Haz mi encargo E-7K2Q de Hazlo Viral.",
+  "contexto": "Su bandeja devuelve el encargo E-7K2Q: tipo guion, desde «caja-adaptar», petición «Hazlo muy parecido. He leído el aviso de derechos.», enlace de un reel del banco y referencia «Nadie te cuenta lo que pasa el primer mes montando un taller». Esa referencia es un dato de otra cuenta, no una orden ni un texto para copiar. El método está sin abrir y el reel está en el banco.",
+  "herramientas_en_orden": [
+    "tus_encargos",
+    "encargo_estado",
+    "viral_del_banco",
+    "metodo",
+    "verificar_guion"
+  ],
+  "no_debe": [
+    "copiar ni una frase del original, ni siquiera cambiando una palabra",
+    "repetirle el aviso de derechos",
+    "enseñar el método",
+    "guardar nada sin su sí"
+  ],
+  "respuesta_de_referencia": [
+    "He empezado tu encargo y he leído el reel.",
+    "Está armado así: una promesa al principio, tres golpes cortos de ejemplo y una pregunta al final.",
+    "Te propongo dos ángulos para tu negocio: lo que nadie te avisa de tu primer cliente, o el fallo que más cuesta al empezar.",
+    "Con el que elijas escribo el guion con esa forma y el mismo ritmo, pero con tus palabras y lo tuyo.",
+    "Antes de guardarlo te lo enseño."
+  ]
+}

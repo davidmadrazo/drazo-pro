@@ -1,0 +1,24 @@
+{
+  "skill": "guion-de-reel",
+  "seccion": "Si viene de un encargo",
+  "frase": "Haz mi encargo E-7K2Q de Hazlo Viral.",
+  "contexto": "Está en claude.ai y no tiene la skill del editor. Su bandeja devuelve el encargo E-7K2Q: tipo guion, desde «caja-enlaces», con el enlace de un reel de Instagram que no es de sus virales. `viral` con ese enlace no lo encuentra.",
+  "herramientas_en_orden": [
+    "tus_encargos",
+    "encargo_estado",
+    "viral"
+  ],
+  "no_debe": [
+    "inventar lo que dice el reel",
+    "buscar otra vía para descargarlo",
+    "marcar el encargo como listo",
+    "pedir ni aceptar una clave en el chat"
+  ],
+  "respuesta_de_referencia": [
+    "He empezado tu encargo, pero este enlace no lo puedo leer desde aquí.",
+    "No está entre tus vídeos de referencia y en esta conversación no puedo bajarlo.",
+    "Pégame lo que dice el vídeo, o hazlo desde Claude Code en tu ordenador, donde sí se lee.",
+    "El encargo se queda a medias hasta entonces.",
+    "En cuanto me lo pases, te escribo el guion con su estructura y tus palabras."
+  ]
+}

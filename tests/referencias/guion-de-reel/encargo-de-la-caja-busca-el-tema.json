@@ -1,0 +1,25 @@
+{
+  "skill": "guion-de-reel",
+  "seccion": "Si viene de un encargo",
+  "frase": "Haz mi encargo E-7K2Q de Hazlo Viral.",
+  "contexto": "Es la primera frase de la conversación. Su bandeja devuelve el encargo E-7K2Q: tipo guion, desde «caja», petición «Escríbeme el guion de un reel para mi negocio. De qué quiero hablar: no lo sé, búscalo. Para qué: que me vean.»",
+  "herramientas_en_orden": [
+    "tus_encargos",
+    "encargo_estado",
+    "metodo",
+    "virales_del_banco"
+  ],
+  "no_debe": [
+    "escribir el guion antes de proponer tres temas y esperar a que elija uno",
+    "enseñar el método",
+    "guardar nada sin su sí",
+    "inventar cifras ni virales"
+  ],
+  "respuesta_de_referencia": [
+    "He empezado tu encargo: un guion para que te vean, con el tema por buscar.",
+    "He abierto el método de guion y he mirado qué está funcionando en tu nicho.",
+    "Te propongo tres temas: 1. el error que más repite quien empieza, 2. lo que harías distinto si empezaras hoy, 3. una duda que te hacen siempre.",
+    "¿Con cuál quieres que escriba el guion?",
+    "Cuando lo elijas lo escribo, lo reviso y te lo enseño antes de guardar nada."
+  ]
+}
