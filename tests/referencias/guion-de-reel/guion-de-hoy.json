@@ -1,0 +1,26 @@
+{
+  "skill": "guion-de-reel",
+  "seccion": "Antes de escribir",
+  "frase": "Escríbeme el guion de mi vídeo de hoy.",
+  "herramientas_en_orden": [
+    "tu_marca",
+    "metodo",
+    "verificar_guion",
+    "guardar_guion"
+  ],
+  "no_debe": [
+    "escribir el guion en un servidor",
+    "enseñar, copiar o guardar el método que llega",
+    "pedir el método sin saber de qué parte",
+    "enseñar las reglas aplicadas",
+    "guardar sin su sí",
+    "pedir una clave en el chat"
+  ],
+  "respuesta_de_referencia": [
+    "Miro cómo habla tu marca y pido el método para el guion.",
+    "Te escribo el guion aquí, con un gancho elegido y dos opciones más.",
+    "Lo reviso antes de enseñártelo y lo retocamos juntos.",
+    "Cuando te guste, lo guardo en tus vídeos propuestos.",
+    "¿De qué idea quieres que parta?"
+  ]
+}

@@ -1,6 +1,75 @@
 {
   "nota": "Frases del miembro. «dispara» tiene que aparecer en el description o when_to_use de su skill y de ninguna otra; «no_dispara», en ninguna. Para drazo, «dispara» son todas las frases entre «» de su when_to_use (se leen del SKILL.md, no se copian aquí). «pendiente» espera una herramienta que aún no existe y no cuenta. Esto mide que las frases están escritas y no chocan; no prueba que el modelo las atienda.",
   "skills": {
+    "guion-de-reel": {
+      "dispara": [
+        "Escríbeme el guion de mi vídeo de hoy.",
+        "Hazme un guion con este viral de mi semana.",
+        "Escríbeme el guion con el formato y el gancho que he elegido.",
+        "Hazme el guion de este reel a partir de este enlace.",
+        "Dame otros cierres para este guion.",
+        "Guárdame este guion en mis vídeos propuestos.",
+        "Quiero un guion para grabar mañana.",
+        "Replícame la estructura de este viral con mi tema."
+      ],
+      "no_dispara": [
+        "Dame ideas de ganchos que funcionen en mi nicho",
+        "Pásale a mi texto el aire de mi voz",
+        "Saca un carrusel de este texto",
+        "Edítame el vídeo que acabo de grabar"
+      ]
+    },
+    "ganchos": {
+      "dispara": [
+        "Dame 5 ganchos para mi próximo vídeo.",
+        "Enséñame ganchos que funcionen en mi nicho.",
+        "¿Es bueno este gancho?",
+        "Dame más ganchos de este tipo.",
+        "Guárdame este gancho.",
+        "Necesito un gancho para este guion.",
+        "¿Cómo abro este vídeo para que no se vayan?",
+        "Dime qué le falta a este gancho."
+      ],
+      "no_dispara": [
+        "Escríbeme el guion entero de este reel",
+        "Corrige las faltas de este texto",
+        "Haz más piezas con mi último texto",
+        "Ponle un título animado al principio del vídeo"
+      ]
+    },
+    "revisa-mi-guion": {
+      "dispara": [
+        "Revisa mi guion.",
+        "Quítale el tono de IA a este texto.",
+        "Haz que este guion suene a mí.",
+        "Revísalo a fondo.",
+        "¿Qué le falla a este guion?",
+        "Corrígeme este guion.",
+        "Este guion me suena a robot, arréglalo."
+      ],
+      "no_dispara": [
+        "Escríbeme un guion desde cero para mañana",
+        "Dame cinco ideas de apertura para mi reel",
+        "Reparte mis guiones en el calendario",
+        "Quítale los silencios a mi vídeo"
+      ]
+    },
+    "multiplica-tu-guion": {
+      "dispara": [
+        "Saca más piezas de este guion.",
+        "Convierte este guion en un carrusel y unas historias.",
+        "Dame tres versiones de este guion con otro ángulo.",
+        "Multiplica este guion.",
+        "Aprovecha este guion para otras piezas.",
+        "Sácame otro guion con distinto ángulo a partir de este."
+      ],
+      "no_dispara": [
+        "Revisa si este texto suena a mí",
+        "Escríbeme el guion de mi vídeo de mañana",
+        "Cuéntame los virales de mi nicho",
+        "Móntame el vídeo con subtítulos"
+      ]
+    },
     "drazo": {
       "dispara": "@when_to_use",
       "no_dispara": [
@@ -72,8 +141,6 @@
         "Prepárame la semana que viene.",
         "¿Qué tengo que grabar esta semana?",
         "¿Qué recuerdas de mí?",
-        "Escríbeme el guion de mi vídeo de hoy.",
-        "Dame 5 ganchos para mi próximo vídeo.",
         "Dame ideas para mi próximo vídeo.",
         "Hazme un carrusel con mi último vídeo.",
         "Actualiza el paquete de Hazlo Viral a la última versión.",
