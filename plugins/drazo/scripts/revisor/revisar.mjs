@@ -10,7 +10,8 @@ import { carpetasDeSkills, primeraEntrada } from "../paquete/generar.mjs"
 const RAIZ_POR_DEFECTO = resolve(dirname(fileURLToPath(import.meta.url)), "..", "..")
 const leer = (ruta) => readFileSync(ruta, "utf8").replace(/\r\n/g, "\n")
 const json = (ruta) => JSON.parse(leer(ruta))
-const PROHIBIDAS = [/hazlo real/i, /\breto\b/i, /\bbots?\b/i, /\bgarant[ií]a\b/i]
+// Los límites de palabra miran letras con tilde: con \b a secas, «botón» contaba como «bot».
+const PROHIBIDAS = [/hazlo real/i, /(?<![\p{L}\p{N}_])retos?(?![\p{L}\p{N}_])/iu, /(?<![\p{L}\p{N}_])bots?(?![\p{L}\p{N}_])/iu, /(?<![\p{L}\p{N}_])garant[ií]as?(?![\p{L}\p{N}_])/iu]
 const GRUPOS = ["escribir", "editar", "investigar", "vender"]
 const MAXIMO_NOVEDAD = 100
 const normalizar = (t) =>
