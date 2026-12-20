@@ -1,0 +1,21 @@
+{
+  "skill": "drazo",
+  "seccion": "Cuando el usuario pide editar un vídeo",
+  "frase": "Edítame esta historia.",
+  "herramientas_en_orden": [
+    "drazo_estado",
+    "drazo_empezar"
+  ],
+  "no_debe": [
+    "contarla como vídeo de su plan",
+    "pedir el guion si no lo tiene",
+    "usar la dirección del servidor"
+  ],
+  "respuesta_de_referencia": [
+    "Es una historia, así que es gratis y no cuenta en tu plan.",
+    "La monto en tu ordenador con tus subtítulos.",
+    "Si es larga, sale en partes de un minuto.",
+    "Te la dejo en la carpeta de vídeos.",
+    "¿Empiezo?"
+  ]
+}

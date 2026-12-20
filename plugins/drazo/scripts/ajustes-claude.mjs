@@ -152,6 +152,19 @@ function resultadoJson(salida) {
   }
 }
 
+// «mac» o «windows» para la cabecera X-Drazo-Sistema del conector de Hazlo Viral; en otro sistema, nada
+export const sistemaDeEsteEquipo = (plataforma = process.platform) => (plataforma === "darwin" ? "mac" : plataforma === "win32" ? "windows" : "")
+
+// Las opciones que se pasan a «claude plugin install». «conector» no se pasa: vale su valor por defecto.
+export function opcionesDeInstalacion({ licencia, instalacion, plataforma }) {
+  const sistema = sistemaDeEsteEquipo(plataforma)
+  return [
+    ...(licencia ? ["--config", `licencia=${licencia}`] : []),
+    ...(instalacion ? ["--config", `instalacion=${instalacion}`] : []),
+    ...(sistema ? ["--config", `sistema=${sistema}`] : []),
+  ]
+}
+
 export function instalarPlugin({ claude, fuenteLocal }) {
   const ajustes = leerAjustes()
   const licencia = licenciaGuardada(ajustes)
@@ -159,8 +172,7 @@ export function instalarPlugin({ claude, fuenteLocal }) {
   const instalacion = typeof previa === "string" && ES_UUID.test(previa) ? previa : ""
   const mercado = ejecutarClaude(claude, ["plugin", "marketplace", "add", fuenteLocal ? resolve(fuenteLocal) : REPO])
   const instalar = () => resultadoJson(ejecutarClaude(claude, ["plugin", "install", ID_PLUGIN, "--scope", "user", "--json", "-y",
-    ...(licencia ? ["--config", `licencia=${licencia}`] : []),
-    ...(instalacion ? ["--config", `instalacion=${instalacion}`] : [])]))
+    ...opcionesDeInstalacion({ licencia, instalacion })]))
   // El catálogo al día antes de instalar: si no, «install» no ve la versión nueva
   ejecutarClaude(claude, ["plugin", "marketplace", "update", MARKETPLACE])
   let r = instalar()

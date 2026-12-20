@@ -1,0 +1,8 @@
+{
+  "herramientas": [
+    {
+      "nombre": "tu_ruta",
+      "permiso": "leer"
+    }
+  ]
+}

@@ -1,7 +1,7 @@
 {
   "name": "drazo",
   "displayName": "Drazo Pro",
-  "version": "0.13.0",
+  "version": "0.14.0",
   "description": "Editor de vídeo Drazo Pro para Claude Code: la skill que arranca la edición y la conexión con el servidor de Drazo usando tu clave de licencia.",
   "author": {
     "name": "ProfimaxIA",
@@ -22,6 +22,19 @@
       "type": "string",
       "title": "Identificador de esta instalación",
       "description": "Identificador de esta instalación de Drazo: lo pone el instalador, no lo cambies.",
+      "required": false
+    },
+    "conector": {
+      "type": "string",
+      "title": "Dirección del conector de Hazlo Viral",
+      "description": "Déjala como está: https://hazloviral.profimaxia.com/claude. No la cambies salvo que te lo pidamos.",
+      "default": "https://hazloviral.profimaxia.com/claude",
+      "required": false
+    },
+    "sistema": {
+      "type": "string",
+      "title": "Sistema de este ordenador",
+      "description": "mac o windows: lo pone el instalador, no lo cambies.",
       "required": false
     }
   }

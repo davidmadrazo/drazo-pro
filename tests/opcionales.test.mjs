@@ -1,0 +1,103 @@
+// Activar y quitar una skill opcional, en carpetas temporales y con HOME/USERPROFILE apuntando a ellas.
+// Nada toca el ~/.claude real. Uso: node --test tests/opcionales.test.mjs
+import assert from "node:assert/strict"
+import { spawnSync } from "node:child_process"
+import { existsSync, mkdirSync, mkdtempSync, readFileSync, rmSync, writeFileSync } from "node:fs"
+import { tmpdir } from "node:os"
+import { join } from "node:path"
+import { after, test } from "node:test"
+import { PLUGIN } from "./ayuda.mjs"
+
+const script = join(PLUGIN, "scripts", "opcional.mjs")
+const temporales = []
+after(() => temporales.forEach((t) => rmSync(t, { recursive: true, force: true })))
+
+const FICHA_BUENA = { nombre: "Fotos", para: "Fotos.", grupo: "editar", prueba: "Hazme una foto.", tipo_de_opcional: "foto", servicio: "Un servicio", coste: "1 euro por foto", coste_revisado_el: "2026-12-01" }
+
+// Un plugin de mentira con una opcional «foto-x» (con la ficha que se le diga), una «sin-ficha» y una «por-medir»
+function entorno(fichaDeFoto = FICHA_BUENA) {
+  const base = mkdtempSync(join(tmpdir(), "drazo-opc-"))
+  temporales.push(base)
+  const raiz = join(base, "plugin"), casa = join(base, "casa")
+  mkdirSync(join(raiz, ".claude-plugin"), { recursive: true })
+  mkdirSync(join(raiz, "scripts", "paquete"), { recursive: true })
+  mkdirSync(casa, { recursive: true })
+  writeFileSync(join(raiz, ".claude-plugin", "plugin.json"), JSON.stringify({ name: "drazo", version: "7.7.7" }))
+  for (const id of ["foto-x", "sin-ficha", "por-medir"]) {
+    mkdirSync(join(raiz, "opcionales", id), { recursive: true })
+    writeFileSync(join(raiz, "opcionales", id, "SKILL.md"), `---\nname: ${id}\ndescription: x\n---\n`)
+  }
+  mkdirSync(join(raiz, "skills", "incluida"), { recursive: true })
+  writeFileSync(join(raiz, "skills", "incluida", "SKILL.md"), "---\nname: incluida\ndescription: x\n---\n")
+  writeFileSync(join(raiz, "scripts", "paquete", "skills.json"), JSON.stringify({ skills: { "foto-x": fichaDeFoto, "por-medir": { ...FICHA_BUENA, coste: "por medir" }, incluida: { nombre: "I" } } }))
+  return { raiz, casa, destino: (id) => join(casa, ".claude", "skills", id) }
+}
+
+function correr(e, ...args) {
+  const r = spawnSync(process.execPath, [script, ...args], {
+    env: { PATH: process.env.PATH, HOME: e.casa, USERPROFILE: e.casa, CLAUDE_PLUGIN_ROOT: e.raiz },
+    encoding: "utf8",
+  })
+  return { codigo: r.status, salida: `${r.stdout}${r.stderr}` }
+}
+
+test("activar copia la skill y deja la marca con la versión del paquete", () => {
+  const e = entorno()
+  assert.equal(correr(e, "activar", "foto-x").codigo, 0)
+  assert.ok(existsSync(join(e.destino("foto-x"), "SKILL.md")))
+  assert.equal(JSON.parse(readFileSync(join(e.destino("foto-x"), ".drazo-opcional"), "utf8")).paquete, "7.7.7")
+})
+
+test("activar dos veces no pisa nada", () => {
+  const e = entorno()
+  correr(e, "activar", "foto-x")
+  writeFileSync(join(e.destino("foto-x"), "mio.txt"), "mío")
+  assert.equal(correr(e, "activar", "foto-x").codigo, 1)
+  assert.equal(readFileSync(join(e.destino("foto-x"), "mio.txt"), "utf8"), "mío")
+})
+
+test("no pisa una skill del miembro que se llama igual", () => {
+  const e = entorno()
+  mkdirSync(e.destino("foto-x"), { recursive: true })
+  writeFileSync(join(e.destino("foto-x"), "SKILL.md"), "la mía")
+  assert.equal(correr(e, "activar", "foto-x").codigo, 1)
+  assert.equal(readFileSync(join(e.destino("foto-x"), "SKILL.md"), "utf8"), "la mía")
+})
+
+test("quitar solo borra lo marcado", () => {
+  const e = entorno()
+  correr(e, "activar", "foto-x")
+  assert.equal(correr(e, "quitar", "foto-x").codigo, 0)
+  assert.ok(!existsSync(e.destino("foto-x")))
+  mkdirSync(e.destino("foto-x"), { recursive: true })
+  writeFileSync(join(e.destino("foto-x"), "SKILL.md"), "la mía")
+  assert.equal(correr(e, "quitar", "foto-x").codigo, 1)
+  assert.ok(existsSync(join(e.destino("foto-x"), "SKILL.md")))
+})
+
+test("una opcional sin ficha, sin coste o con el coste por medir no se activa", () => {
+  const e = entorno()
+  assert.equal(correr(e, "activar", "sin-ficha").codigo, 1)
+  assert.equal(correr(e, "activar", "por-medir").codigo, 1)
+  const sinCoste = entorno({ ...FICHA_BUENA, coste: "" })
+  assert.equal(correr(sinCoste, "activar", "foto-x").codigo, 1)
+  for (const [x, id] of [[e, "sin-ficha"], [e, "por-medir"], [sinCoste, "foto-x"]]) assert.ok(!existsSync(x.destino(id)))
+})
+
+test("una carpeta de skills/ no es una opcional", () => {
+  const e = entorno()
+  const r = correr(e, "activar", "incluida")
+  assert.equal(r.codigo, 1)
+  assert.match(r.salida, /no es una skill opcional/)
+  assert.ok(!existsSync(e.destino("incluida")))
+})
+
+test("un nombre con rutas no sale de la carpeta de skills", () => {
+  const e = entorno()
+  assert.equal(correr(e, "activar", "a/b").codigo, 1)
+  assert.equal(correr(e, "quitar", "..").codigo, 1)
+})
+
+test("con una orden desconocida, uso incorrecto", () => {
+  assert.equal(correr(entorno(), "borrar", "foto-x").codigo, 2)
+})

@@ -1,0 +1,11 @@
+# Skills opcionales
+
+Aquí viven las skills opcionales: las que usan un servicio de pago de otra empresa, que paga el miembro con su propia cuenta. Están **fuera de `skills/`** a propósito, para que Claude Code no las cargue al instalar el plugin.
+
+Cada una es una carpeta `opcionales/<id>/` con su `SKILL.md` y, en `scripts/paquete/skills.json`, su ficha completa: `tipo_de_opcional` (`video`, `imagen` o `foto`), `servicio`, `coste` (con su unidad, o `por medir`) y `coste_revisado_el`. Sin ficha, o con el coste `por medir`, no se activa. El revisor (`node scripts/revisor/revisar.mjs`) lo comprueba.
+
+Su `SKILL.md` dice el coste antes de cada uso y espera el sí del miembro. Ninguna usa una clave de ProfimaxIA ni de David: la llave del servicio es del miembro, se guarda en su ordenador y nunca se escribe en el chat, en un fichero del repo ni en la comunidad.
+
+Activar y quitar: `node scripts/opcional.mjs activar <id>` y `node scripts/opcional.mjs quitar <id>`. Copia la carpeta a `~/.claude/skills/<id>` (en Windows, `%USERPROFILE%\.claude\skills\<id>`) con un `.drazo-opcional` que lleva la versión del paquete; quitar solo borra lo que lleva esa marca.
+
+Hoy no hay ninguna. La skill del clon (PR 10) no estaba en la integración del tramo 5 al construir esto: entrará aquí como opcional en un encargo posterior.

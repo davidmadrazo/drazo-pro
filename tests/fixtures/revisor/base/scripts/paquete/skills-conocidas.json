@@ -1,0 +1,18 @@
+{
+  "fuera": [
+    {
+      "nombre": "experto-de-ventas",
+      "motivo": "no viaja"
+    }
+  ],
+  "externas_permitidas": [
+    {
+      "nombre": "hyperframes",
+      "motivo": "la usa el editor"
+    }
+  ],
+  "comandos_de_claude": [
+    "plugin",
+    "mcp"
+  ]
+}
