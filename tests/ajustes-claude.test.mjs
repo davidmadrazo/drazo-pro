@@ -14,8 +14,8 @@ const carpetas = []
 const nueva = () => { const c = mkdtempSync(join(tmpdir(), "drazo-ajustes-")); carpetas.push(c); return c }
 after(() => carpetas.forEach((c) => rmSync(c, { recursive: true, force: true })))
 
-test("son las 14 herramientas, con el nombre que Claude Code da a las de un plugin", () => {
-  assert.equal(HERRAMIENTAS_DRAZO.length, 14)
+test("son las 15 herramientas, con el nombre que Claude Code da a las de un plugin", () => {
+  assert.equal(HERRAMIENTAS_DRAZO.length, 15)
   assert.equal(PERMISOS_DRAZO.length, 6)
   // Las que llaman los ayudantes y drazo_marcas (solo lectura): las demás siguen pidiendo permiso como siempre
   assert.deepEqual(
