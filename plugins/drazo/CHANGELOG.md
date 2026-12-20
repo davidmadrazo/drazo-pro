@@ -9,8 +9,9 @@ Una entrada por versión, la última arriba. Las líneas con `- ` son para el mi
 - Los reels sin grabar son gratis y no cuentan en tu plan de vídeos.
 - Elige el estilo de tu reel sin grabar: peluche, papel, holograma, juguete, acuarela y más.
 - Siete efectos nuevos con número para explicar: listas, curvas, marcadores, columnas y collage.
+- Dos estilos nuevos, ventanas de código y mundo ilustrado, y once efectos más con número.
 
-Equipo: formato sin_grabar (d042, encargo 18b sesiones B1 y B2), secciones «Cuando pide un reel sin grabarse», «Tu personaje» y «Cuando pide un efecto por su número» (E-24 a E-29, E-40 y A-nn); motor reel-3d con three 0.187.0 (MIT) en LICENCIAS.md. reel-pixel y reel-mundo llegan en B3.
+Equipo: formato sin_grabar (d042, encargo 18b sesiones B1 y B2), secciones «Cuando pide un reel sin grabarse», «Tu personaje» y «Cuando pide un efecto por su número» (E-24 a E-29, E-40 y A-nn); motor reel-3d con three 0.187.0 (MIT) en LICENCIAS.md. B3: motores reel-pixel (A-08, E-30 a E-39) y reel-mundo (A-09, E-41), sin dependencias nuevas (three se comparte desde reel-3d).
 
 ## 0.14.0 · 2026-12-19
 
