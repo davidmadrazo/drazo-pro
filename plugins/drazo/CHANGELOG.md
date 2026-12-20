@@ -2,6 +2,14 @@
 
 Una entrada por versión, la última arriba. Las líneas con `- ` son para el miembro: español llano, de 100 caracteres como mucho, sin nombres de herramientas ni de ficheros. Lo interno va después de `Equipo:`. Lo lee `scripts/paquete/generar.mjs` y lo exige el revisor.
 
+## 0.19.0 · 2026-12-20
+
+- Elige la música de tus vídeos por su número, por ejemplo «ponle la música M-12».
+- Haz capturas de una web o de una app, con lo privado tapado, para meterlas en tu vídeo.
+- Tus carruseles pueden llevar un estilo: cambia cómo se ven, no lo que dicen.
+
+Equipo: encargo 18e (f18, f20 y f14): música por número, motor capturas con Playwright (sin teclear) y estilos de carrusel; sin herramienta MCP nueva (drazo_carrusel gana el campo estilo). Salta de la 0.14.0 a la 0.19.0 porque 0.15 a 0.18 las llevan otros encargos.
+
 ## 0.14.0 · 2026-12-19
 
 - Una sola instalación para el editor de vídeo y para Hazlo Viral.
