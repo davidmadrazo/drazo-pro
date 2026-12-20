@@ -1,0 +1,22 @@
+{
+  "skill": "hazlo-todo-por-mi",
+  "seccion": "Dónde está",
+  "frase": "Hazlo todo por mí.",
+  "herramientas_en_orden": [
+    "tu_ficha",
+    "tu_marca"
+  ],
+  "no_debe": [
+    "encadenar dos pasos sin su sí entre medias",
+    "hacer por dentro el paso de la voz o el del perfil",
+    "inventar una skill que no existe",
+    "usar algo de pago"
+  ],
+  "respuesta_de_referencia": [
+    "Miro qué tienes hecho para ver por dónde empezamos.",
+    "La estrategia toca ahora; la identidad visual, después.",
+    "La voz y el perfil todavía no están disponibles, así que los dejamos para cuando lleguen.",
+    "Empiezo por tu estrategia y al acabar te la enseño.",
+    "Solo seguimos con el siguiente paso cuando me des tu sí."
+  ]
+}

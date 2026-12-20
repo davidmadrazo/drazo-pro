@@ -1,0 +1,20 @@
+{
+  "skill": "ayuda-entrevista",
+  "seccion": "Empezar",
+  "frase": "Me he trabado con una pregunta de la entrevista.",
+  "herramientas_en_orden": [
+    "tu_ficha"
+  ],
+  "no_debe": [
+    "dar ejemplos de otro miembro real",
+    "dar los ejemplos sin decir que son inventados",
+    "contestar por él lo que no sabe de su negocio"
+  ],
+  "respuesta_de_referencia": [
+    "Vale, miro en qué pregunta estás.",
+    "Te doy dos o tres ejemplos inventados por mí, no de nadie real, para que veas el tipo de respuesta.",
+    "Después me cuentas la tuya con tus palabras.",
+    "Si es corta o genérica, te pido un dato concreto, como un número o un caso.",
+    "Como mucho lo intento dos veces y seguimos con la siguiente."
+  ]
+}

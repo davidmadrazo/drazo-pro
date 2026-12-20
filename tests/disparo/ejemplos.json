@@ -126,6 +126,87 @@
         "Edítame el vídeo que acabo de grabar",
         "Dame cinco ganchos nuevos para mañana"
       ]
+    },
+    "ayuda-entrevista": {
+      "dispara": [
+        "Ayúdame con la entrevista de mi negocio.",
+        "Rellena mi ficha del negocio con lo que sabes de mí.",
+        "Me he trabado con una pregunta de la entrevista.",
+        "Revisa las respuestas flojas de mi ficha.",
+        "Sigue con mi entrevista donde la dejé.",
+        "Contesta tú la entrevista y yo la corrijo.",
+        "¿Qué preguntas me faltan de la entrevista?"
+      ],
+      "no_dispara": [
+        "Escribe el texto de mi oferta con su precio.",
+        "Cuéntame qué dice mi ficha del nicho de fisioterapia.",
+        "Hazme una entrevista para un pódcast.",
+        "Corrige las faltas de ortografía de mi biografía."
+      ]
+    },
+    "tu-historia": {
+      "dispara": [
+        "Ayúdame a contar mi historia en escenas.",
+        "Busca escenas para mi historia.",
+        "Repasa las escenas de mi historia.",
+        "Quiero sacar las escenas de mi historia.",
+        "¿Qué momentos de mi historia puedo contar?",
+        "Reescribe una escena de mi historia."
+      ],
+      "no_dispara": [
+        "Escríbeme las historias de hoy para vender.",
+        "Hazme el guion de un vídeo contando mi día.",
+        "Cuenta la historia de la Revolución francesa en diez escenas.",
+        "Escribe mi biografía para la web."
+      ]
+    },
+    "hazlo-todo-por-mi": {
+      "dispara": [
+        "Hazlo todo por mí.",
+        "Haz mi estrategia, mi voz, mi identidad y mi perfil.",
+        "Sigue con la cadena de Hazlo Viral.",
+        "Monta mi marca de principio a fin, paso a paso.",
+        "¿En qué paso de la cadena me quedé?",
+        "Retoma la cadena donde la dejé."
+      ],
+      "no_dispara": [
+        "Edítame el vídeo entero por mí.",
+        "Haz solo mis pilares de contenido.",
+        "Ponle un logo nuevo a mi perfil de Instagram.",
+        "Hazme la compra de esta semana."
+      ]
+    },
+    "ideas-de-comentarios": {
+      "dispara": [
+        "Sácame ideas de mis comentarios.",
+        "¿Qué me preguntan en los comentarios esta semana?",
+        "¿Qué dolores salen en mis comentarios?",
+        "Convierte mis comentarios en ideas de vídeo.",
+        "¿Qué dudas repite la gente en mis vídeos?",
+        "Mira mis comentarios y dime qué grabar."
+      ],
+      "no_dispara": [
+        "Contesta a los comentarios de mi último reel.",
+        "Escribe un comentario para el vídeo de otra cuenta.",
+        "Dame cinco ideas para el vídeo de mañana.",
+        "Borra los comentarios de spam de mi cuenta."
+      ]
+    },
+    "leer-captura": {
+      "dispara": [
+        "Lee esta captura de mis cifras.",
+        "Estas son mis estadísticas de Instagram, guárdalas.",
+        "Pasa a números esta captura de Instagram.",
+        "Te paso una captura de mis estadísticas.",
+        "Guarda las cifras de esta captura.",
+        "Saca los números de esta captura de mis vídeos."
+      ],
+      "no_dispara": [
+        "Traduce el texto de esta captura de pantalla.",
+        "Haz una captura de mi pantalla y guárdala en el escritorio.",
+        "Cuéntame qué significan mis estadísticas del mes.",
+        "Dime a cuántos seguidores llega mi vídeo más visto."
+      ]
     }
   }
 }

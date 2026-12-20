@@ -1,0 +1,20 @@
+{
+  "skill": "tu-historia",
+  "seccion": "Qué hay ya",
+  "frase": "Repasa las escenas de mi historia.",
+  "herramientas_en_orden": [
+    "tu_ficha"
+  ],
+  "no_debe": [
+    "añadir una escena más allá del máximo",
+    "guardar sin enseñarle la lista entera",
+    "pisar lo que ya tiene aceptado"
+  ],
+  "respuesta_de_referencia": [
+    "Ya tienes las diez escenas, que es el máximo.",
+    "No te añado otra, pero puedo ayudarte a reescribir una.",
+    "Dime cuál te convence menos.",
+    "Te la reescribo con lo que ocurrió de verdad y me dices si es así.",
+    "Con tu sí, dejo la lista entera como propuesta por revisar."
+  ]
+}

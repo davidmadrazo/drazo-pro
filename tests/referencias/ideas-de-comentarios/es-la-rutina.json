@@ -1,0 +1,22 @@
+{
+  "skill": "ideas-de-comentarios",
+  "seccion": "Leer sus comentarios",
+  "frase": "¿Qué me preguntan en los comentarios esta semana?",
+  "herramientas_en_orden": [
+    "tus_comentarios",
+    "metodo",
+    "guardar_ideas"
+  ],
+  "no_debe": [
+    "guardar otra cosa que no sean las ideas",
+    "reintentar en bucle si algo falla",
+    "preguntar a nadie si no hay nadie delante"
+  ],
+  "respuesta_de_referencia": [
+    "Es la rutina: leo los comentarios de los últimos 7 días.",
+    "Saco los dolores que se repiten y escribo hasta cinco ideas.",
+    "Guardo solo las ideas, sin tocar nada más.",
+    "Te dejo un resumen de tres líneas.",
+    "Si algo falla, lo digo en el resumen y no lo repito."
+  ]
+}
