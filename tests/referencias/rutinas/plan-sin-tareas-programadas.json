@@ -1,0 +1,19 @@
+{
+  "skill": "rutinas",
+  "seccion": "Dónde está",
+  "frase": "Quiero que mi Claude me prepare las ideas cada semana.",
+  "herramientas_en_orden": [],
+  "no_debe": [
+    "nombrar planes de Claude ni sus precios",
+    "crear una tarea sin su sí",
+    "programar launchd o cron",
+    "lanzar claude -p"
+  ],
+  "respuesta_de_referencia": [
+    "Las tareas programadas son de los planes de pago de Claude.",
+    "Si no las ves, puede que tu plan no las lleve: mira en la ayuda de Claude.",
+    "No monto nada por otro lado ni toco tu ordenador.",
+    "Mientras tanto, cuando quieras tus ideas me lo pides y te las saco en el momento.",
+    "Si luego las ves, me avisas y las dejamos programadas."
+  ]
+}
