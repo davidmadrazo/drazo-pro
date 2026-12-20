@@ -78,6 +78,7 @@ Con «¿tengo encargos?» o «haz mi encargo E-XXXX», mira `tus_encargos`. Los 
 - No publica ni envía nada.
 - La entrevista de su negocio, su historia en escenas, «Hazlo todo por mí», las ideas de sus comentarios y leer una captura de sus cifras tienen cada una su skill: si lo pide con esas palabras, no lo hagas aquí.
 - Las rutinas que su Claude hace solo (el radar de su nicho, las ideas de sus comentarios y sus próximos días) tienen su skill: si pide programarlas, verlas o quitarlas, no lo hagas aquí.
+- Su página de venta, el guion del vídeo de esa página y su producto propio tienen cada uno su skill: si lo pide con esas palabras, no lo hagas aquí.
 
 ## Si también está el plugin de Studio
 

@@ -2,6 +2,13 @@
 
 Una entrada por versión, la última arriba. Las líneas con `- ` son para el miembro: español llano, de 100 caracteres como mucho, sin nombres de herramientas ni de ficheros. Lo interno va después de `Equipo:`. Lo lee `scripts/paquete/generar.mjs` y lo exige el revisor.
 
+## 0.25.0 · 2026-12-20
+
+- Tu Claude te escribe la página de venta de tu oferta y la deja en una carpeta de tu ordenador.
+- Te escribe el guion del vídeo de tu página y te ayuda con la escalera de tu producto propio.
+
+Equipo: encargo 18l. Skills tu-pagina, video-de-venta y producto-propio (grupo vender) y scripts/paginas/comprobar-pagina.mjs, sin red. conector.json no cambia. No se crea seminario-y-lanzamiento: ni el lote 8c ni Studio sirven método de seminario ni de lanzamiento. Las tareas pagina_venta y video_venta de metodo son las del encargo 18h y aún no están servidas; los estilos llegan en el texto que copia la comunidad. La 0.23.0 es la del 18i y la 0.24.0 la del 18j. Línea nueva en la lista de lo que no hace el hub.
+
 ## 0.24.0 · 2026-12-20
 
 - Tu Claude puede dejarte programadas tres rutinas: tu nicho, tus comentarios y tus próximos días.

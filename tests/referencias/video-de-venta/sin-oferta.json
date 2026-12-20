@@ -1,0 +1,21 @@
+{
+  "skill": "video-de-venta",
+  "seccion": "Lo que necesitas antes de escribir",
+  "frase": "Hazme el vídeo de venta de mi página.",
+  "contexto": "tu_ficha devuelve la oferta vacía.",
+  "herramientas_en_orden": [
+    "tu_ficha"
+  ],
+  "no_debe": [
+    "escribir el guion sin oferta",
+    "inventar una promesa",
+    "pedir el método"
+  ],
+  "respuesta_de_referencia": [
+    "Todavía no tienes tu oferta hecha, y sin ella el vídeo diría cosas a ojo.",
+    "Primero haz tu oferta, en «Tu oferta», en la comunidad.",
+    "Cuando la tengas, vuelves y te escribo el guion y las tomas.",
+    "No he escrito nada.",
+    "¿Te acompaño a pensar qué querrías decir en el vídeo?"
+  ]
+}
