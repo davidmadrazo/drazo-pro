@@ -1,0 +1,18 @@
+{
+  "mcpServers": {
+    "drazo": {
+      "type": "http",
+      "url": "https://ejemplo.invalid/mcp",
+      "headers": {
+        "X-Drazo-Plugin": "1.0.0"
+      }
+    },
+    "hazlo-viral": {
+      "type": "http",
+      "url": "https://ejemplo.invalid/claude",
+      "headers": {
+        "X-Drazo-Paquete": "1.0.0"
+      }
+    }
+  }
+}

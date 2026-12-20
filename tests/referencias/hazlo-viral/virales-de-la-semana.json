@@ -1,0 +1,20 @@
+{
+  "skill": "hazlo-viral",
+  "seccion": "Su semana, sus virales y su calendario",
+  "frase": "Busca los virales de esta semana en mi nicho.",
+  "herramientas_en_orden": [
+    "tu_semana"
+  ],
+  "no_debe": [
+    "inventar virales o cifras",
+    "abrir el método sin que lo pida",
+    "mezclar herramientas del plugin de Studio en la misma respuesta"
+  ],
+  "respuesta_de_referencia": [
+    "Estos son los virales de tu semana, en una lista.",
+    "1. Cuenta A: 120 mil visitas, cuatro veces lo normal; funcionó por su primera frase.",
+    "2. Cuenta B: 80 mil visitas; funcionó por un antes y un después claro.",
+    "Puedo abrirte cualquiera para ver qué dice y qué se ve.",
+    "¿Con cuál quieres trabajar?"
+  ]
+}

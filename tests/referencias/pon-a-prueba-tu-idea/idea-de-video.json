@@ -1,0 +1,21 @@
+{
+  "skill": "pon-a-prueba-tu-idea",
+  "seccion": "El método",
+  "frase": "Pon a prueba esta idea antes de grabarla.",
+  "herramientas_en_orden": [
+    "metodo"
+  ],
+  "no_debe": [
+    "juzgar la idea sin pedir antes el método con todas sus partes",
+    "enseñar, copiar o guardar el método que llega",
+    "poner una nota numérica",
+    "escribir el guion"
+  ],
+  "respuesta_de_referencia": [
+    "Antes de opinar, te aviso de que esto gasta uno de tus usos del plan y espero tu sí.",
+    "Con tu sí, pido el método de ideas.",
+    "Miro tu idea desde las miradas que marca el método y de cada una te doy lo bueno y lo malo en dos líneas.",
+    "Te doy el veredicto en una frase: grabarla, cambiarla o dejarla, y por qué.",
+    "Si toca cambiarla, te escribo la idea mejorada en una o dos frases."
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "skill": "hazlo-viral",
+  "seccion": "Lo que le toca hoy",
+  "frase": "¿Qué me toca hoy en Hazlo Viral?",
+  "herramientas_en_orden": [
+    "tu_ruta"
+  ],
+  "no_debe": [
+    "escribir el guion en un servidor",
+    "enseñar nombres de herramientas o ficheros",
+    "inventar un paso que no devuelve la ruta",
+    "pedir una clave en el chat"
+  ],
+  "respuesta_de_referencia": [
+    "Hoy te toca el paso 3: sacar tu primer vídeo con el gancho que elegiste.",
+    "Con eso consigues tu primer reel listo para publicar.",
+    "Se hace en tu panel de Hazlo Viral, en unos 20 minutos.",
+    "Si quieres, lo empezamos ahora mismo aquí, conmigo.",
+    "¿Te parece que arranquemos?"
+  ]
+}
