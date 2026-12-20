@@ -3,13 +3,13 @@
   "skills": {
     "guion-de-reel": {
       "nombre": "Guion de reel",
-      "para": "Tu Claude te escribe el guion de un reel con tu método y lo guarda en tus vídeos propuestos.",
+      "para": "Tu Claude te escribe el guion de un reel con el método de Hazlo Viral y lo guarda en tus vídeos propuestos.",
       "grupo": "escribir",
       "prueba": "Escríbeme el guion de mi vídeo de hoy."
     },
     "ganchos": {
       "nombre": "Ganchos",
-      "para": "Ganchos para tu próximo vídeo, con ejemplos reales de tu nicho, y su opinión sobre los que ya tienes.",
+      "para": "Ganchos para tu próximo vídeo, con ejemplos reales de tu nicho, y tu Claude te dice qué mejorar en los que ya tienes.",
       "grupo": "escribir",
       "prueba": "Dame 5 ganchos para mi próximo vídeo."
     },
