@@ -117,7 +117,7 @@
       "id": "hazlo-todo-por-mi",
       "tipo": "incluida",
       "nombre": "Hazlo todo por mí",
-      "para": "Tu Claude te lleva paso a paso por tu estrategia, tu voz, tu identidad visual y tu perfil, con tu sí en cada uno.",
+      "para": "Tu Claude te lleva paso a paso por tu estrategia y tu identidad visual, con tu sí en cada uno. La voz y el perfil, todavía no.",
       "grupo": "escribir",
       "prueba": "Hazlo todo por mí."
     },
@@ -133,7 +133,7 @@
       "id": "leer-captura",
       "tipo": "incluida",
       "nombre": "Leer tus cifras de una captura",
-      "para": "Si no conectas Instagram, tu Claude lee la captura de tus estadísticas, te enseña los números y los guarda.",
+      "para": "Si no conectas Instagram, tu Claude lee la captura de tus estadísticas, te enseña los números y guarda los que confirmas.",
       "grupo": "investigar",
       "prueba": "Lee esta captura de mis cifras."
     }

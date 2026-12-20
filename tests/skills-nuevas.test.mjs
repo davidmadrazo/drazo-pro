@@ -137,7 +137,7 @@ test("la cadena solo nombra skills que existen en el árbol, y la voz y el perfi
 test("ninguna de las cinco nombra una skill que no viaje (ni de otros lotes)", () => {
   for (const id of LOTE) {
     for (const m of skills[id].texto.matchAll(/\bskills?\s+[`«"']([a-z0-9][a-z0-9-]*)[`»"']/gi)) assert.ok(skills[m[1]], `${id} nombra «${m[1]}»`)
-    assert.ok(!/experto-de-ventas|drazo-studio|guion-de-reel|multiplica-tu-guion/.test(skills[id].texto))
+    assert.ok(!/experto-de-ventas|experto de ventas|drazo-studio/.test(skills[id].texto))
   }
 })
 

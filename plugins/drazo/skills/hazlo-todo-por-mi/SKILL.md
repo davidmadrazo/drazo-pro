@@ -1,7 +1,7 @@
 ---
 name: hazlo-todo-por-mi
 description: La cadena «Hazlo todo por mí» dentro de Claude. Úsala cuando la persona quiera que su Claude le haga, un paso detrás de otro y con su sí en cada uno, su estrategia, su voz, su identidad visual y su perfil, o cuando quiera seguir una cadena que dejó a medias. Mira qué paso está hecho y cuál toca, llama a la skill que lo hace y espera su sí antes de pasar al siguiente. No hace el trabajo de los pasos por dentro.
-when_to_use: Frases como «Hazlo todo por mí.», «Haz mi estrategia, mi voz, mi identidad y mi perfil.», «Sigue con la cadena de Hazlo Viral.», «Monta mi marca de principio a fin, paso a paso.», «¿En qué paso de la cadena me quedé?» o «Retoma la cadena donde la dejé.»
+when_to_use: Frases como «Hazlo todo por mí.», «Haz mi estrategia, mi voz, mi identidad y mi perfil.», «Sigue con la cadena de Hazlo Viral.», «Llévame paso a paso de la estrategia al perfil.», «¿En qué paso de la cadena me quedé?» o «Retoma la cadena donde la dejé.»
 allowed-tools: Skill mcp__plugin_drazo_hazlo-viral__tu_ficha mcp__plugin_drazo_hazlo-viral__tu_marca
 ---
 
@@ -39,7 +39,7 @@ Si más adelante el paquete trae la skill de uno de los pasos que hoy faltan, lo
 
 Por cada paso pendiente y disponible, en orden:
 
-1. Dile qué vais a hacer y cuánto va a durar más o menos, en una línea.
+1. Dile en una línea qué vais a hacer en ese paso.
 2. Llama a la skill del paso y déjala trabajar con él.
 3. Cuando acabe, resume el resultado en tres líneas y pregúntale: «¿Lo damos por bueno y seguimos con el siguiente?».
 4. Solo con su sí, pasas al siguiente.

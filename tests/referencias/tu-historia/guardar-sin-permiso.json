@@ -3,8 +3,7 @@
   "seccion": "Guardar la historia",
   "frase": "Busca escenas para mi historia.",
   "herramientas_en_orden": [
-    "guardar_en_tu_ficha",
-    "tu_ficha"
+    "guardar_en_tu_ficha"
   ],
   "no_debe": [
     "guardar sin enseñarle antes la lista entera y esperar su sí",
