@@ -1,12 +1,10 @@
 {
   "esquema": 1,
   "nombre": "Drazo Pro",
-  "version": "0.14.0",
-  "publicado_el": "2026-12-19",
+  "version": "0.24.0",
+  "publicado_el": "2026-12-20",
   "novedades": [
-    "Una sola instalación para el editor de vídeo y para Hazlo Viral.",
-    "Tu Claude lee tu ruta, tu racha y tu semana sin que abras Studio.",
-    "Para actualizar, dile a tu Claude «Actualiza el paquete de Hazlo Viral a la última versión»."
+    "Tu Claude pone día a tus vídeos y te escribe las historias de cada día."
   ],
   "skills": [
     {
@@ -24,6 +22,22 @@
       "para": "Tu ruta, tu racha, tu semana y el método para escribir ideas, ganchos y guiones con tu Claude.",
       "grupo": "investigar",
       "prueba": "¿Qué me toca hoy en Hazlo Viral?"
+    },
+    {
+      "id": "tus-dias",
+      "tipo": "incluida",
+      "nombre": "Tus días",
+      "para": "Pone fecha a tus vídeos propuestos y reparte tu calendario día a día.",
+      "grupo": "escribir",
+      "prueba": "Ponle día a mis guiones."
+    },
+    {
+      "id": "historias-por-dias",
+      "tipo": "incluida",
+      "nombre": "Historias por días",
+      "para": "Te escribe las historias del día de tu ciclo, también el día en que pides tu palabra.",
+      "grupo": "escribir",
+      "prueba": "Escríbeme las historias de hoy de mi ciclo."
     }
   ],
   "usos": [
