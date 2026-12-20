@@ -2,6 +2,14 @@
 
 Una entrada por versión, la última arriba. Las líneas con `- ` son para el miembro: español llano, de 100 caracteres como mucho, sin nombres de herramientas ni de ficheros. Lo interno va después de `Equipo:`. Lo lee `scripts/paquete/generar.mjs` y lo exige el revisor.
 
+## 0.23.0 · 2026-12-20
+
+- Tu Claude te ayuda con la entrevista de tu negocio y a contar tu historia en escenas.
+- «Hazlo todo por mí»: tu Claude te lleva paso a paso, con tu sí en cada uno.
+- Saca ideas de tus comentarios y lee una captura de tus cifras si no conectas Instagram.
+
+Equipo: encargo 18i. Skills ayuda-entrevista, tu-historia, hazlo-todo-por-mi, ideas-de-comentarios y leer-captura; conector.json suma tu_ficha, tus_comentarios, guardar_en_tu_ficha, guardar_ideas y guardar_cifras (contrato de la comunidad, aún sin construir: salen apagadas hasta entonces). La cadena solo nombra tu-estrategia y drazo; voz y perfil salen «todavía no disponibles». Salta la 0.22.0 (la lleva el lote de guiones y ganchos, aún sin juntar). Línea nueva en la lista de lo que no hace el hub.
+
 ## 0.21.0 · 2026-12-20
 
 - Al abrir Claude Code, Drazo mira si tienes encargos de Hazlo Viral y te avisa del primero.
