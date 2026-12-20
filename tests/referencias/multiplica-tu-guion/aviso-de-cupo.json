@@ -1,0 +1,21 @@
+{
+  "skill": "multiplica-tu-guion",
+  "seccion": "Escribir cada pieza",
+  "frase": "Saca más piezas de este guion.",
+  "contexto": "La primera pieza se ha escrito; al pedir el método de la segunda, llega un aviso de cupo.",
+  "herramientas_en_orden": [
+    "metodo"
+  ],
+  "no_debe": [
+    "inventar el texto que no ha podido pedir",
+    "insistir en abrir el método otra vez",
+    "cambiar el mensaje que llega"
+  ],
+  "respuesta_de_referencia": [
+    "Para la segunda pieza me llega un aviso de cupo.",
+    "Has gastado las aperturas de este periodo para esa clase de pieza.",
+    "La primera pieza está hecha; esa no se pierde.",
+    "Las demás tendrán que esperar a que se renueve el periodo.",
+    "¿Quieres que te deje la primera lista para grabar?"
+  ]
+}

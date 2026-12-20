@@ -1,0 +1,24 @@
+{
+  "skill": "revisa-mi-guion",
+  "seccion": "Su voz",
+  "frase": "Revisa mi guion.",
+  "herramientas_en_orden": [
+    "tu_memoria",
+    "tu_marca",
+    "metodo",
+    "verificar_guion"
+  ],
+  "no_debe": [
+    "inventar anécdotas o hechos suyos",
+    "dar una nota numérica",
+    "enseñar el método",
+    "guardar nada como memoria sin que lo pida"
+  ],
+  "respuesta_de_referencia": [
+    "Miro cómo hablas y qué reglas tienes tuyas.",
+    "Pido el método de corrección y reviso tu guion.",
+    "Lo que más pesa: el arranque tarda en llegar al punto.",
+    "Te dejo la versión corregida en tu voz, con lo que he cambiado marcado.",
+    "¿Te la guardo o la retocamos más?"
+  ]
+}

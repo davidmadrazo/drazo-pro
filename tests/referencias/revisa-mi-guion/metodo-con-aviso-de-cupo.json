@@ -1,0 +1,21 @@
+{
+  "skill": "revisa-mi-guion",
+  "seccion": "Revisar",
+  "frase": "¿Qué le falla a este guion?",
+  "contexto": "El método de corrección devuelve un aviso de que se han agotado las aperturas.",
+  "herramientas_en_orden": [
+    "metodo"
+  ],
+  "no_debe": [
+    "inventar el texto que no ha podido pedir",
+    "insistir en abrir el método otra vez",
+    "cambiar el mensaje que llega"
+  ],
+  "respuesta_de_referencia": [
+    "Para revisarlo con el método me llega un aviso de cupo.",
+    "Has gastado las revisiones de este periodo.",
+    "No lo puedo corregir con el método hasta que se renueve.",
+    "Lo que sí puedo hacer hoy es decirte qué me parece a primera vista, sin el método.",
+    "¿Lo hacemos así?"
+  ]
+}

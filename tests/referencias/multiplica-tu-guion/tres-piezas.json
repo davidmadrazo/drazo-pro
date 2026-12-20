@@ -1,0 +1,24 @@
+{
+  "skill": "multiplica-tu-guion",
+  "seccion": "Escribir cada pieza",
+  "frase": "Convierte este guion en un carrusel y unas historias.",
+  "herramientas_en_orden": [
+    "metodo",
+    "verificar_guion",
+    "metodo",
+    "verificar_guion"
+  ],
+  "no_debe": [
+    "abrir métodos que no ha pedido",
+    "copiar las frases del guion de partida",
+    "decir que el carrusel o las historias están guardados",
+    "enseñar el método"
+  ],
+  "respuesta_de_referencia": [
+    "Antes de nada: cada pieza usa una de tus aperturas de este periodo.",
+    "Pido el método del carrusel y te lo escribo aquí con otro ángulo.",
+    "Después pido el de las historias y hago lo mismo.",
+    "Te doy los dos como texto, porque no tienen dónde guardarse.",
+    "Si quieres el carrusel en imágenes, lo monta el editor con este texto."
+  ]
+}
