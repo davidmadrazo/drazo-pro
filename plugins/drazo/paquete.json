@@ -1,11 +1,11 @@
 {
   "esquema": 1,
   "nombre": "Drazo Pro",
-  "version": "0.27.0",
+  "version": "0.28.0",
   "publicado_el": "2026-12-20",
   "novedades": [
-    "Tu Claude te hace la estrategia entera y la pone al día si cambia tu negocio.",
-    "Te saca el informe de tu nicho comparado con otro y aprende cómo hablas, sin subir tus audios."
+    "En «Hazlo todo por mí», tu Claude ya hace también tu voz.",
+    "Tu página y el guion de tu vídeo de venta pasan la verificación del método antes de enseñártelos."
   ],
   "skills": [
     {

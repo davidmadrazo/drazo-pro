@@ -2,7 +2,7 @@
 name: video-de-venta
 description: Escribe el guion del vídeo de venta de la oferta de la persona y su plan de tomas, para ponerlo en su página. Úsala cuando quiera el vídeo de su página, el guion de ese vídeo o saber qué grabar. Parte de su oferta y de su página, con una sola promesa y una sola llamada a la acción, y le dice cómo grabarlo y montarlo. No es el guion de un reel. No graba ni publica, no inventa resultados y no hace anuncios.
 when_to_use: Frases como «Hazme el vídeo de venta de mi página.», «Escríbeme el guion del vídeo de mi página.», «Prepárame el vídeo de mi oferta.», «Escríbeme el guion del vídeo de venta.», «¿Qué grabo para el vídeo de mi página?» o «Hazme el plan de tomas del vídeo de mi oferta.»
-allowed-tools: mcp__plugin_drazo_hazlo-viral__tu_ficha mcp__plugin_drazo_hazlo-viral__tu_marca mcp__plugin_drazo_hazlo-viral__metodo mcp__plugin_drazo_hazlo-viral__tu_memoria
+allowed-tools: mcp__plugin_drazo_hazlo-viral__tu_ficha mcp__plugin_drazo_hazlo-viral__tu_marca mcp__plugin_drazo_hazlo-viral__metodo mcp__plugin_drazo_hazlo-viral__verificar_guion mcp__plugin_drazo_hazlo-viral__tu_memoria
 ---
 
 # El vídeo de tu página
@@ -34,6 +34,8 @@ Habla en español de España, tuteando y en llano. La persona no sabe nada técn
 
 1. **El guion**, con las palabras que dirá, en su voz.
 2. **El plan de tomas**: qué se graba en cada parte y qué se pone en pantalla mientras habla. Escenas sencillas que pueda grabar él con el móvil.
+
+Antes de enseñárselo, pasa el guion por `verificar_guion` con las reglas que has aplicado de verdad, tal como vienen en el método. Si no pasa, corrige lo que diga y vuelve a verificar. Esas reglas no se las enseñas.
 
 Enséñaselo y deja que lo corrija antes de dar nada por cerrado.
 

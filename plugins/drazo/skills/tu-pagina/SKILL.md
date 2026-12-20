@@ -2,7 +2,7 @@
 name: tu-pagina
 description: Escribe la página de venta de la oferta de la persona, en su ordenador. Úsala cuando quiera una página para vender lo suyo, con el estilo que ha elegido en Hazlo Viral, o cambiar el estilo de la que ya tiene. Parte de su oferta, su marca y su identidad visual, deja una carpeta lista para publicar y la comprueba. No publica nada, no pone formularios ni inventa testimonios, no hace anuncios ni apps.
 when_to_use: Frases como «Hazme la página de venta de mi oferta.», «Quiero una página para vender lo mío.», «Hazme mi página con el estilo que he elegido.», «Cambia el estilo de mi página.», «Pon mi oferta en una página.», «Rehaz mi página con otro estilo.» o «Quiero mi página de venta en uno de los cinco estilos.»
-allowed-tools: mcp__plugin_drazo_hazlo-viral__tu_ficha mcp__plugin_drazo_hazlo-viral__tu_marca mcp__plugin_drazo_hazlo-viral__metodo mcp__plugin_drazo_hazlo-viral__guardar_en_tu_ficha mcp__plugin_drazo_hazlo-viral__tu_memoria mcp__plugin_drazo_drazo__drazo_marca_visual
+allowed-tools: mcp__plugin_drazo_hazlo-viral__tu_ficha mcp__plugin_drazo_hazlo-viral__tu_marca mcp__plugin_drazo_hazlo-viral__metodo mcp__plugin_drazo_hazlo-viral__verificar_guion mcp__plugin_drazo_hazlo-viral__guardar_en_tu_ficha mcp__plugin_drazo_hazlo-viral__tu_memoria mcp__plugin_drazo_drazo__drazo_marca_visual
 ---
 
 # Tu página de venta
@@ -35,6 +35,8 @@ Habla en español de España, tuteando y en llano. La persona no sabe nada técn
 5. Lo que siga sin estar claro (a quién va, qué incluye, cómo contacta, el vídeo, si hay pago) se lo preguntas, una cosa cada vez.
 
 ## Escribir la carpeta
+
+Antes de escribirla, pasa el texto que se lee en la página (sin el código) por `verificar_guion` con las reglas que has aplicado de verdad, tal como vienen en el método. Si no pasa, corrige lo que diga y vuelve a verificar. Esas reglas no se las enseñas.
 
 Con su sí a la carpeta, escribe:
 

@@ -29,7 +29,7 @@ Llama a `tu_ficha` y a `tu_marca` para ver qué tiene hecho: sus pilares y su es
 ## Los cuatro pasos
 
 1. **Estrategia.** La hace la skill `tu-estrategia`: a quién le habla, sus pilares, sus series y sus formatos.
-2. **Voz.** Todavía no disponible: no hay hoy una skill que la haga. Díselo, no la hagas tú por dentro y sigue con el siguiente.
+2. **Voz.** La hace la skill `tu-estrategia`, con su parte de la voz: deja escrito cómo habla él a partir de sus textos o sus audios.
 3. **Identidad visual.** La hace la skill `drazo`, con su logo, sus colores y las direcciones visuales para su marca. Pásale lo que ya sabes de él para que no se lo vuelva a preguntar.
 4. **Perfil.** Todavía no disponible: no hay hoy una skill que lo haga. Díselo y la cadena acaba en el tercer paso.
 

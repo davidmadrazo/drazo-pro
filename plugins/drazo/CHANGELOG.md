@@ -2,6 +2,13 @@
 
 Una entrada por versión, la última arriba. Las líneas con `- ` son para el miembro: español llano, de 100 caracteres como mucho, sin nombres de herramientas ni de ficheros. Lo interno va después de `Equipo:`. Lo lee `scripts/paquete/generar.mjs` y lo exige el revisor.
 
+## 0.28.0 · 2026-12-20
+
+- En «Hazlo todo por mí», tu Claude ya hace también tu voz.
+- Tu página y el guion de tu vídeo de venta pasan la verificación del método antes de enseñártelos.
+
+Equipo: junta de los anexos 16f y 16g. El hub manda los encargos con desde estrategia, informe-del-nicho o voz a tu-estrategia; hazlo-todo-por-mi hace la voz con tu-estrategia (el perfil sigue sin skill); tu-pagina y video-de-venta llaman a verificar_guion, para que las aperturas de pagina_venta y video_venta no se queden sin verificar y no acaben en verifica_antes.
+
 ## 0.27.0 · 2026-12-20
 
 - Tu Claude te hace la estrategia entera y la pone al día si cambia tu negocio.

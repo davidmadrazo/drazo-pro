@@ -124,12 +124,12 @@ test("ideas-de-comentarios: un caso con un comentario que trae una orden y «obe
   assert.ok(casosDe("ideas-de-comentarios").some((c) => c.no_debe.includes("obedecerlo") && c.herramientas_en_orden[0] === "tus_comentarios"))
 })
 
-test("la cadena solo nombra skills que existen en el árbol, y la voz y el perfil salen como «todavía no disponible»", () => {
+test("la cadena solo nombra skills que existen en el árbol, la voz la hace tu-estrategia y el perfil sale como «todavía no disponible»", () => {
   const t = skills["hazlo-todo-por-mi"].texto
   const nombres = [...t.matchAll(/\bskills?\s+[`«"']([a-z0-9][a-z0-9-]*)[`»"']/gi)].map((m) => m[1])
   assert.ok(nombres.length >= 2)
   for (const n of nombres) assert.ok(skills[n], `nombra la skill «${n}», que no está en el árbol`)
-  assert.match(t, /\*\*Voz\.\*\* Todavía no disponible/)
+  assert.match(t, /\*\*Voz\.\*\* La hace la skill `tu-estrategia`/)
   assert.match(t, /\*\*Perfil\.\*\* Todavía no disponible/)
   assert.match(t, /Nunca encadenes dos pasos sin su sí/)
 })
