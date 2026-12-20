@@ -7,8 +7,10 @@ Una entrada por versión, la última arriba. Las líneas con `- ` son para el mi
 - Reels sin grabarte: grabas solo tu voz y Drazo monta el reel con tu personaje.
 - Crea tu personaje eligiendo su pelo, su ropa y su cara, y mira su hoja antes de darlo por bueno.
 - Los reels sin grabar son gratis y no cuentan en tu plan de vídeos.
+- Elige el estilo de tu reel sin grabar: peluche, papel, holograma, juguete, acuarela y más.
+- Siete efectos nuevos con número para explicar: listas, curvas, marcadores, columnas y collage.
 
-Equipo: formato sin_grabar (d042, encargo 18b sesión B1), secciones «Cuando pide un reel sin grabarse» y «Tu personaje»; los estilos y efectos llegan en B2 y B3.
+Equipo: formato sin_grabar (d042, encargo 18b sesiones B1 y B2), secciones «Cuando pide un reel sin grabarse», «Tu personaje» y «Cuando pide un efecto por su número» (E-24 a E-29, E-40 y A-nn); motor reel-3d con three 0.187.0 (MIT) en LICENCIAS.md. reel-pixel y reel-mundo llegan en B3.
 
 ## 0.14.0 · 2026-12-19
 

@@ -1,4 +1,4 @@
-Revisada el: 2026-12-19
+Revisada el: 2026-12-20
 
 # Licencias de lo que instala o usa el paquete
 
@@ -17,6 +17,7 @@ La skill del editor lo recuerda en su sección «Propiedad»; esta nota no conce
 | playwright-core | Renderizar con el Chrome instalado | [SIN COMPROBAR] | `skills/drazo/SKILL.md`, «En este ordenador» | El paquete |
 | HyperFrames | Motor con el que se montan los vídeos | **Por confirmar:** su repositorio no declara licencia según el plan del tramo 4 | Sin comprobar aquí | El paquete |
 | Tesseract (de Mirage) | Opcional: motor de animación | **Por confirmar:** se rige por las condiciones de uso de Mirage, que acepta quien lo instala | `README.md`, «Qué se instala» | El miembro, si lo pide |
+| three (0.187.0) | Los escenarios 3D de los reels sin grabar: va dentro del motor reel-3d, solo con las partes que usa | MIT (Copyright 2010-2026 three.js authors), comprobada el 2026-12-20 | Su `LICENSE` en el paquete de npm, y copiada en `AVISOS-TERCEROS.md` del motor | El motor reel-3d (Drazo) |
 | ffmpeg | Cortes, audio y render | **Por confirmar:** depende de la compilación que se instale (LGPL o GPL) | Sin comprobar aquí | El paquete |
 | Git, Node.js, Python | Programas base del instalador | [SIN COMPROBAR] | `INSTALAR.md`, bloque A | El paquete |
 | Google Chrome | Lo usa el render | Condiciones de Google (no es código libre) [SIN COMPROBAR] | `README.md`, «Qué se instala» | El paquete, si no lo tiene el miembro |

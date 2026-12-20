@@ -1,7 +1,7 @@
 ---
 name: drazo
 description: Editor de vídeo Drazo Pro. Úsala siempre que el usuario quiera editar o montar un vídeo, un bruto, un reel o una historia de Instagram («edítame el vídeo», «edita este bruto», «monta este vídeo», «edítame esta historia», «edítamelo viral»), cuando quiera un reel sin grabarse a sí mismo, con su personaje («hazme un reel sin grabarme», «quiero mi personaje»), cuando salude o empiece con Drazo («hola drazo», «empezar con drazo»), cuando quiera variantes, reels de prueba o un cambio de un vídeo ya hecho, cuando pregunte cuántos vídeos le quedan, cuando trabaje con varias marcas o clientes («ahora con el cliente…»), cuando quiera configurar o cambiar su marca o rehacer su onboarding, cuando pegue un enlace de Instagram, TikTok o YouTube (o un audio o vídeo suyo) y quiera saber qué dice («léeme este reel», «transcríbeme este audio», «¿qué dice este vídeo?»), o cuando Drazo dé un error. Va antes que las skills de HyperFrames o Tesseract, que solo se usan cuando lo indique el servidor de Drazo. El método lo da el servidor con sus herramientas; esta skill solo dice cómo usarlas.
-when_to_use: Frases como «Hola Drazo», «Edítame el reel», «Edítame esta historia», «Hazlo más corto», «Sin música», «Cámbiale el título por…», «Quítale los dos primeros segundos», «Hazme tres variantes para reels de prueba», «¿Cuántos vídeos me quedan?», «Ahora con el cliente X», «hola drazo», «empezar con drazo», «configura mi marca», «edítame este vídeo», «móntame el reel», «edítame esta historia», «para mis historias», «stories», «corta este bruto», «edítamelo viral», «sin preguntas», «modo prueba», «hazme variantes», «reels de prueba», «prueba otro gancho», «cámbiale el título», «quita esta parte», «hazlo más corto», «¿cuántos vídeos me quedan?», «rehaz mi onboarding», «cambia mis colores», «cambia mi letra», «mi logo», «mi identidad visual», «propón direcciones para mi marca», «léeme este reel», «léeme este enlace», «transcríbeme este audio», «¿qué dice este vídeo?», «pásame a texto este vídeo», «hazme un reel sin grabarme», «un reel sin salir yo», «quiero mi personaje», «cámbiale el pelo a mi personaje», un enlace de Instagram, TikTok o YouTube pegado solo, «Drazo no funciona», «¿está bien instalado Drazo?», «deshaz la música», «quítale los títulos», «el sonido está bien» o «¿qué le has hecho al vídeo?».
+when_to_use: Frases como «Hola Drazo», «Edítame el reel», «Edítame esta historia», «Hazlo más corto», «Sin música», «Cámbiale el título por…», «Quítale los dos primeros segundos», «Hazme tres variantes para reels de prueba», «¿Cuántos vídeos me quedan?», «Ahora con el cliente X», «hola drazo», «empezar con drazo», «configura mi marca», «edítame este vídeo», «móntame el reel», «edítame esta historia», «para mis historias», «stories», «corta este bruto», «edítamelo viral», «sin preguntas», «modo prueba», «hazme variantes», «reels de prueba», «prueba otro gancho», «cámbiale el título», «quita esta parte», «hazlo más corto», «¿cuántos vídeos me quedan?», «rehaz mi onboarding», «cambia mis colores», «cambia mi letra», «mi logo», «mi identidad visual», «propón direcciones para mi marca», «léeme este reel», «léeme este enlace», «transcríbeme este audio», «¿qué dice este vídeo?», «pásame a texto este vídeo», «hazme un reel sin grabarme», «un reel sin salir yo», «quiero mi personaje», «cámbiale el pelo a mi personaje», «ponle el efecto E-24», «hazme un reel en el estilo A-03», un enlace de Instagram, TikTok o YouTube pegado solo, «Drazo no funciona», «¿está bien instalado Drazo?», «deshaz la música», «quítale los títulos», «el sonido está bien» o «¿qué le has hecho al vídeo?».
 allowed-tools: mcp__plugin_drazo_drazo__drazo_estado mcp__plugin_drazo_drazo__drazo_onboarding mcp__plugin_drazo_drazo__drazo_marca mcp__plugin_drazo_drazo__drazo_empezar mcp__plugin_drazo_drazo__drazo_guia mcp__plugin_drazo_drazo__drazo_motor mcp__plugin_drazo_drazo__drazo_direccion mcp__plugin_drazo_drazo__drazo_revisar mcp__plugin_drazo_drazo__drazo_variantes mcp__plugin_drazo_drazo__drazo_marcas mcp__plugin_drazo_drazo__drazo_marca_visual mcp__plugin_drazo_drazo__drazo_informe
 ---
 
@@ -94,6 +94,27 @@ Con «quiero mi personaje», «hazme mi muñeco» o «cámbiale el pelo a mi per
 3. Crea el personaje y su hoja (poses, caras, bocas al hablar y vistas). **Mira la hoja tú primero**; después enséñasela. Si dice «vale», queda así; si quiere cambiar algo, se cambia ese rasgo y se hace otra hoja.
 
 Nunca se hace a partir de una foto ni para que se parezca a él o a otra persona: si lo pide, dile que el personaje se elige de las listas y ofrécele los rasgos más cercanos. La boca se mueve sola con su voz.
+
+## Cuando pide un efecto por su número
+
+Con «ponle el efecto E-27», «quiero el E-24 en la frase…» o «hazme un reel en el estilo A-03». Cada efecto y cada
+estilo tiene su número, su nombre, lo que se ve y su comando, y su motor los trae en su catálogo: pide el motor con
+`drazo_motor` y léelo de ahí, nunca de memoria. Al usuario se le enseñan el número, el nombre, qué se ve y lo que
+necesita; nunca el nombre interno. Un número que no está en el catálogo no existe: díselo y enséñale la lista.
+
+- **E-24 a E-29 y E-40** (motor `reel-3d`): lista con visto bueno, línea que despega, fotos descartadas, columnas
+  que crecen, marcador que sube, ficha con trayectoria y collage de papel. Van dentro de un reel sin grabar o
+  encima de su vídeo de siempre; sobre su vídeo salen abajo, sin taparle la cara, con los colores y las letras de su
+  marca. Lo que falte (la frase, la cifra, las fotos, los puntos de la lista) se pide de uno en uno, y el segundo
+  sale de las palabras con tiempo del vídeo.
+- **E-27 solo enseña cifras de sus datos.** Pídele el fichero de donde salen (una hoja exportada, un texto) y no
+  pongas ninguna cifra que no esté en él: ni redondeada ni inventada. Si no lo tiene, no hay E-27.
+- **Los estilos A-nn** son el aspecto de un reel sin grabar (peluche, papel, holograma, plano, cine con datos,
+  low-poly, juguete, collage de papel y los pintados: pincel, trazo vivo, apertura tipográfica y acuarela). Se
+  eligen al empezar el reel sin grabar y se cambian en su plano a plano; los pintados no llevan personaje. Si el
+  usuario quiere verlos antes, enséñale la muestra de cada uno.
+- Como mucho tres efectos por vídeo y nunca dos a la vez; cada uno con un motivo en lo que se dice. Después de
+  ponerlo, mira sus fotogramas antes de renderizar.
 
 ## Al entregar un vídeo
 
