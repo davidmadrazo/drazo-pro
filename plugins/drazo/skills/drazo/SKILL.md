@@ -74,13 +74,33 @@ Si no hay ninguna marca activa, enséñale las que hay con su estado, díselo ta
 1. Llama a `drazo_estado`.
 2. Si devuelve `encargo_pendiente`, ese vídeo está a medias: termínalo antes de empezar otro (un vídeo nuevo no se abre mientras haya uno pendiente) y, si el usuario quiere dejarlo, díselo tal cual lo explique Drazo.
 3. Si devuelve `onboarding_pendiente`, haz primero el onboarding con `drazo_onboarding` (preguntas de una en una) antes de editar ningún vídeo.
-4. **¿Historia o reel?** Si el usuario ya lo ha dicho, no preguntes: «historia», «historias», «story», «stories» o «para mis historias» es una historia; «reel», «para publicar», «para el feed», TikTok o Shorts es un reel. Si no lo ha dicho (por ejemplo, «edítame el vídeo»), pregúntale en una línea: «¿Es para una historia o para un reel?».
+4. **¿Historia o reel?** Si quiere un reel sin grabarse a sí mismo, sigue «Cuando pide un reel sin grabarse». Si el usuario ya lo ha dicho, no preguntes: «historia», «historias», «story», «stories» o «para mis historias» es una historia; «reel», «para publicar», «para el feed», TikTok o Shorts es un reel. Si no lo ha dicho (por ejemplo, «edítame el vídeo»), pregúntale en una línea: «¿Es para una historia o para un reel?».
 5. En un reel, antes de editar pide siempre el guion del vídeo. En una historia, solo si lo tiene: no hace falta.
 6. Llama a `drazo_empezar` con `formato` («historia» o «reel») y sigue exactamente lo que devuelva: cada fase con `drazo_guia` y los motores con `drazo_motor`; en un reel, además, la dirección con `drazo_direccion` y la revisión con `drazo_revisar` (si `drazo_estado` trae `direccion: "cliente"`, esas dos y las variantes las hace un ayudante: sigue la sección de abajo).
 
 **Historias**: Drazo las edita en este ordenador sin su IA (sin dirección, revisión ni variantes del servidor), así que son gratis y no cuentan en su plan de vídeos. Su plan las monta con los motores de Drazo y los subtítulos de su marca; si el usuario quiere la dirección de Drazo, es un reel.
 
 **Carpetas** (en una cuenta de varias marcas, dentro de la carpeta de la marca; ver «Cuenta con varias marcas»): el usuario encuentra sus vídeos editados en la carpeta `videos/` de la carpeta de Drazo (cada versión que le enseñes y el vídeo final); el trabajo de cada vídeo va en `proyectos/<video>/`. Si falta alguna, créala.
+
+## Cuando pide un reel sin grabarse
+
+Con «hazme un reel sin grabarme», «un reel sin salir yo», «con mi personaje» o un reel en 3D, en píxel, en papel o en un mundo ilustrado. El usuario no se graba: **graba solo el audio** de su guion con el móvil, y Drazo monta el reel en este ordenador con su personaje o el estilo que elija.
+
+1. Llama a `drazo_estado` como siempre (licencia, onboarding y marca).
+2. Llama a `drazo_empezar` con `formato` «sin_grabar» y sigue exactamente el plan que devuelva: la voz, el plano a plano, el montaje, el sonido y el render, con `drazo_guia` y `drazo_motor` cuando lo diga.
+3. El guion lo trae de Drazo Studio; si no lo tiene, que lo escriba allí. Pídele el audio original (sin reenviarlo por WhatsApp) y, si se equivoca al leer, que repita la frase entera: las repeticiones se regraban o se cortan a mano.
+
+Es gratis y no cuenta en su plan de vídeos: Drazo lo monta sin su IA (sin dirección, revisión ni variantes del servidor). Si el usuario quiere la dirección de Drazo sobre un vídeo grabado, es un reel normal. Si Drazo responde que en la prueba gratis no se puede, díselo con esas palabras y para. Su voz, su guion, su personaje y el reel no salen de este ordenador.
+
+## Tu personaje
+
+Con «quiero mi personaje», «hazme mi muñeco» o «cámbiale el pelo a mi personaje». Su personaje sale en sus reels sin grabar y se hace una vez: queda guardado en su carpeta para todos.
+
+1. Pide el motor `personaje` con `drazo_motor` (con el `proyecto_id` del reel en el que estéis) e instálalo como cualquier motor.
+2. Pregúntale los rasgos en una conversación corta, uno por mensaje y solo de las listas del motor: cuerpo, piel, pelo y su color, ropa y su color (y si lleva el logo de su marca en el pecho), hasta tres accesorios y la cara (ojos, cejas, boca). Si no sabe, propón tú en una línea.
+3. Crea el personaje y su hoja (poses, caras, bocas al hablar y vistas). **Mira la hoja tú primero**; después enséñasela. Si dice «vale», queda así; si quiere cambiar algo, se cambia ese rasgo y se hace otra hoja.
+
+Nunca se hace a partir de una foto ni para que se parezca a él o a otra persona: si lo pide, dile que el personaje se elige de las listas y ofrécele los rasgos más cercanos. La boca se mueve sola con su voz.
 
 ## Al entregar un vídeo
 
@@ -192,6 +212,34 @@ Como mucho tres efectos por vídeo y cada uno con un motivo en lo que dice; si p
 
 Para E-21 a E-23: `node motores/persona/persona.mjs ver E-nn`, pide también el motor `recorte` y sigue con «Cuando pide pantalla partida, notitas o un fondo de color liso», porque todos necesitan a la persona en la toma.
 
+### E-24 a E-41 y los estilos A-nn (motores `reel-3d`, `reel-pixel` y `reel-mundo`)
+
+Con «ponle el efecto E-27», «quiero el E-24 en la frase…» o «hazme un reel en el estilo A-03». Cada efecto y cada
+estilo tiene su número, su nombre, lo que se ve y su comando, y su motor los trae en su catálogo: pide el motor con
+`drazo_motor` y léelo de ahí, nunca de memoria. Al usuario se le enseñan el número, el nombre, qué se ve y lo que
+necesita; nunca el nombre interno. Un número que no está en el catálogo no existe: díselo y enséñale la lista.
+
+- **E-24 a E-29 y E-40** (motor `reel-3d`): lista con visto bueno, línea que despega, fotos descartadas, columnas
+  que crecen, marcador que sube, ficha con trayectoria y collage de papel. Van dentro de un reel sin grabar o
+  encima de su vídeo de siempre; sobre su vídeo salen abajo, sin taparle la cara, con los colores y las letras de su
+  marca. Lo que falte (la frase, la cifra, las fotos, los puntos de la lista) se pide de uno en uno, y el segundo
+  sale de las palabras con tiempo del vídeo.
+- **E-30 a E-39** (motor `reel-pixel`): dentro del móvil, chat que cambia, lista de cierre, comentario con
+  palabra, antes y después, chispas en la caja, niveles, panel de progreso, mosaico final y terminal de una línea.
+  Ventanas genéricas: si quiere enseñar una app o una web de verdad, que sea con su captura en E-30.
+- **E-41** (motor `reel-mundo`): palancas y llaves, un panel en 3D que se enciende con cada cosa que nombra.
+- **E-27 solo enseña cifras de sus datos.** Pídele el fichero de donde salen (una hoja exportada, un texto) y no
+  pongas ninguna cifra que no esté en él: ni redondeada ni inventada. Si no lo tiene, no hay E-27.
+- **Los estilos A-nn** son el aspecto de un reel sin grabar (peluche, papel, holograma, plano, cine con datos,
+  low-poly, juguete, collage de papel y los pintados: pincel, trazo vivo, apertura tipográfica y acuarela). Se
+  eligen al empezar el reel sin grabar y se cambian en su plano a plano; los pintados no llevan personaje. Si el
+  usuario quiere verlos antes, enséñale la muestra de cada uno.
+- **A-08 rollo código** (motor `reel-pixel`: ventanas donde se teclea lo que dice) y **A-09 mundo ilustrado**
+  (motor `reel-mundo`: su personaje viaja por cinco mundos de juguete). Los dos piden también el motor `reel-3d`, y
+  se pueden mezclar plano a plano en el mismo reel. El contador del rollo código solo cuenta una cifra que se dice.
+- Como mucho tres efectos por vídeo y nunca dos a la vez; cada uno con un motivo en lo que se dice. Después de
+  ponerlo, mira sus fotogramas antes de renderizar.
+
 ### E-42 a E-46 (motores `seguimiento` y `anclar`)
 
 Con «ponle el efecto E-43», «quiero el E-45 en este tramo» o cualquier número del E-42 al E-46: son los efectos que siguen la mano, un objeto de la toma o una pared. Se hacen en este ordenador con dos motores, `seguimiento` (mide lo que se mueve) y `anclar` (pone el efecto con esa medida). Hay que tener un vídeo abierto con su proyecto y su `proyecto_id`; si no, empieza por «Cuando el usuario pide editar un vídeo».
@@ -235,7 +283,7 @@ Con «Drazo, hazme mi vídeo como este <enlace>», «móntamelo como este reel»
 
 1. Llama a `drazo_estado` y sigue lo de siempre: licencia, `encargo_pendiente` y onboarding (ver «Cuando el usuario pide editar un vídeo»).
 2. **Es un reel**: las referencias son de reels. Si dice «historia», pregúntale en una línea si de verdad quiere una historia (no lleva referencia) o un reel.
-3. **El material.** Hay dos modos: con lo que ya ha grabado (brutos en su carpeta) o con un guion suyo de Drazo Studio. Pide el guion, como siempre, o dile que puede traer uno de Studio, y comprueba que hay brutos. Si no hay brutos ni guion y pide hacerlo «sin grabarme», dile en una línea que de momento no se puede y ofrécele los otros dos modos.
+3. **El material.** Hay dos modos: con lo que ya ha grabado (brutos en su carpeta) o con un guion suyo de Drazo Studio. Pide el guion, como siempre, o dile que puede traer uno de Studio, y comprueba que hay brutos. Si no hay brutos ni guion y pide hacerlo «sin grabarme», dile en una línea que un vídeo como una referencia de momento no se puede hacer sin grabarse y ofrécele los otros dos modos; un reel sin grabarse es otra cosa y no copia ninguna referencia (ver «Cuando pide un reel sin grabarse»).
 4. Llama a `drazo_empezar` con `formato: "reel"`, el enlace dentro de `descripcion` y, si lo ha dicho, lo que le gusta de la referencia.
 5. En la fase de dirección sigue la guía de `drazo_guia direccion`: su apartado 1 (bajar la referencia y mirarla entera) y el 6 (alinear el plan con ella). **La alineación la haces tú, en esta sesión**: no la delegues en ningún ayudante (tampoco con `direccion: "cliente"`) y no la mandes a Drazo. El vídeo de la referencia y su tabla se quedan en este ordenador. Si el enlace no se puede bajar (privado, borrado o protegido), no inventes: pídele el archivo de ese vídeo.
 6. Nada de calcar la letra ni los colores del original: solo si el usuario lo pide expresamente, y como variante aparte.

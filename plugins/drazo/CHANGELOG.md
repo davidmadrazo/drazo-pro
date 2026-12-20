@@ -2,6 +2,17 @@
 
 Una entrada por versión, la última arriba. Las líneas con `- ` son para el miembro: español llano, de 100 caracteres como mucho, sin nombres de herramientas ni de ficheros. Lo interno va después de `Equipo:`. Lo lee `scripts/paquete/generar.mjs` y lo exige el revisor.
 
+## 0.18.0 · 2026-12-20
+
+- Reels sin grabarte: grabas solo tu voz y Drazo monta el reel con tu personaje.
+- Crea tu personaje eligiendo su pelo, su ropa y su cara, y mira su hoja antes de darlo por bueno.
+- Los reels sin grabar son gratis y no cuentan en tu plan de vídeos.
+- Elige el estilo de tu reel sin grabar: peluche, papel, holograma, juguete, acuarela y más.
+- Siete efectos nuevos con número para explicar: listas, curvas, marcadores, columnas y collage.
+- Dos estilos nuevos, ventanas de código y mundo ilustrado, y once efectos más con número.
+
+Equipo: formato sin_grabar (d042, encargo 18b sesiones B1 y B2), secciones «Cuando pide un reel sin grabarse», «Tu personaje» y «Cuando pide un efecto por su número» (E-24 a E-29, E-40 y A-nn); motor reel-3d con three 0.187.0 (MIT) en LICENCIAS.md. B3: motores reel-pixel (A-08, E-30 a E-39) y reel-mundo (A-09, E-41), sin dependencias nuevas (three se comparte desde reel-3d). Auditoría: las letras de los estilos (Google Fonts por HyperFrames) en LICENCIAS.md.
+
 ## 0.17.0 · 2026-12-20
 
 - Pantalla partida: arriba lo que enseñas y abajo tú, con tu cabeza asomando si quieres.
