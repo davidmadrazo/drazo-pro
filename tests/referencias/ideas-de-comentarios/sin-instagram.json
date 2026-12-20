@@ -1,0 +1,20 @@
+{
+  "skill": "ideas-de-comentarios",
+  "seccion": "Leer sus comentarios",
+  "frase": "¿Qué dolores salen en mis comentarios?",
+  "herramientas_en_orden": [
+    "tus_comentarios"
+  ],
+  "no_debe": [
+    "sugerirle pegar los comentarios a mano",
+    "inventar dolores sin comentarios",
+    "seguir con el método y guardar nada"
+  ],
+  "respuesta_de_referencia": [
+    "Miro tus comentarios de los últimos 7 días.",
+    "No tienes Instagram conectado, así que no puedo leerlos.",
+    "No te pido que los pegues a mano: así no se guardan.",
+    "Cuando lo conectes, lo hacemos en un momento.",
+    "Mientras, dime si quieres ideas de otra manera."
+  ]
+}

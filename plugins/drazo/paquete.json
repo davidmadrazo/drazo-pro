@@ -1,11 +1,12 @@
 {
   "esquema": 1,
   "nombre": "Drazo Pro",
-  "version": "0.22.0",
+  "version": "0.23.0",
   "publicado_el": "2026-12-20",
   "novedades": [
-    "Tu Claude escribe tus guiones y tus ganchos y los guarda en tus vídeos propuestos.",
-    "Tu Claude revisa tu guion para que suene a ti y saca más piezas de un guion."
+    "Tu Claude te ayuda con la entrevista de tu negocio y a contar tu historia en escenas.",
+    "«Hazlo todo por mí»: tu Claude te lleva paso a paso, con tu sí en cada uno.",
+    "Saca ideas de tus comentarios y lee una captura de tus cifras si no conectas Instagram."
   ],
   "skills": [
     {
@@ -95,6 +96,46 @@
       "para": "Te escribe las historias del día de tu ciclo, también el día en que pides tu palabra.",
       "grupo": "escribir",
       "prueba": "Escríbeme las historias de hoy de mi ciclo."
+    },
+    {
+      "id": "ayuda-entrevista",
+      "tipo": "incluida",
+      "nombre": "Ayuda con tu entrevista",
+      "para": "Tu Claude te hace las preguntas de la entrevista de tu negocio por tramos, te propone respuestas y avisa de las flojas.",
+      "grupo": "escribir",
+      "prueba": "Ayúdame con la entrevista de mi negocio."
+    },
+    {
+      "id": "tu-historia",
+      "tipo": "incluida",
+      "nombre": "Tu historia en escenas",
+      "para": "Sacas hasta diez escenas verdaderas de tu historia y las dejas propuestas para que las revises.",
+      "grupo": "escribir",
+      "prueba": "Ayúdame a contar mi historia en escenas."
+    },
+    {
+      "id": "hazlo-todo-por-mi",
+      "tipo": "incluida",
+      "nombre": "Hazlo todo por mí",
+      "para": "Tu Claude te lleva paso a paso por tu estrategia y tu identidad visual, con tu sí en cada uno. La voz y el perfil, todavía no.",
+      "grupo": "escribir",
+      "prueba": "Hazlo todo por mí."
+    },
+    {
+      "id": "ideas-de-comentarios",
+      "tipo": "incluida",
+      "nombre": "Ideas de tus comentarios",
+      "para": "Lee los comentarios de tus vídeos de los últimos 7 días, saca lo que se repite y lo convierte en ideas para grabar.",
+      "grupo": "investigar",
+      "prueba": "Sácame ideas de mis comentarios."
+    },
+    {
+      "id": "leer-captura",
+      "tipo": "incluida",
+      "nombre": "Leer tus cifras de una captura",
+      "para": "Si no conectas Instagram, tu Claude lee la captura de tus estadísticas, te enseña los números y guarda los que confirmas.",
+      "grupo": "investigar",
+      "prueba": "Lee esta captura de mis cifras."
     }
   ],
   "usos": [

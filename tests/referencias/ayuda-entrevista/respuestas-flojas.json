@@ -1,0 +1,20 @@
+{
+  "skill": "ayuda-entrevista",
+  "seccion": "Empezar",
+  "frase": "Revisa las respuestas flojas de mi ficha.",
+  "herramientas_en_orden": [
+    "tu_ficha"
+  ],
+  "no_debe": [
+    "rehacer las respuestas que ya están bien",
+    "reñirle por una respuesta corta",
+    "marcar la ficha como hecha"
+  ],
+  "respuesta_de_referencia": [
+    "Miro tu ficha y te enseño solo las respuestas que se quedan cortas.",
+    "De cada una te digo qué le falta, sin reñir.",
+    "Te pido un dato concreto para mejorarla.",
+    "Con tu sí, dejo las nuevas como propuesta por revisar.",
+    "Tu ficha aceptada no se toca hasta que la aceptes tú."
+  ]
+}

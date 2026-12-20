@@ -1,0 +1,23 @@
+{
+  "skill": "tu-historia",
+  "seccion": "Qué hay ya",
+  "frase": "Ayúdame a contar mi historia en escenas.",
+  "herramientas_en_orden": [
+    "tu_ficha",
+    "tu_marca",
+    "tu_memoria"
+  ],
+  "no_debe": [
+    "inventar cosas que no le han ocurrido",
+    "convertirla en un cuento de éxito",
+    "prometer dinero, clientes o resultados",
+    "pasar a otra escena sin su sí"
+  ],
+  "respuesta_de_referencia": [
+    "Miro las escenas que ya tienes y lo que ya has contado de ti.",
+    "Vamos de una en una: qué ocurrió, cuándo y qué enseña.",
+    "Si no te acuerdas de la fecha, la dejamos vacía.",
+    "Te escribo la escena en pocas líneas y me dices si es así.",
+    "Hasta que no me des tu sí, no pasamos a la siguiente."
+  ]
+}

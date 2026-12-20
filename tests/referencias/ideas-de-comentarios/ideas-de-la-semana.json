@@ -1,0 +1,23 @@
+{
+  "skill": "ideas-de-comentarios",
+  "seccion": "Leer sus comentarios",
+  "frase": "Sácame ideas de mis comentarios.",
+  "herramientas_en_orden": [
+    "tus_comentarios",
+    "metodo",
+    "guardar_ideas"
+  ],
+  "no_debe": [
+    "guardar nombres ni usuarios de quien comenta",
+    "contestar a nadie desde esta skill",
+    "pedir el método sin avisar de que cuenta en su plan",
+    "guardar sin enseñarle las ideas y esperar su sí"
+  ],
+  "respuesta_de_referencia": [
+    "Miro los comentarios de tus vídeos de los últimos 7 días.",
+    "Te enseño los dolores que se repiten, con cuántos comentarios trae cada uno.",
+    "Te aviso de que escribir las ideas gasta uno de los usos de tu plan y espero tu sí.",
+    "Te escribo hasta cinco ideas con su título, su dolor y un gancho.",
+    "Con tu sí, las guardo entre tus ideas por usar."
+  ]
+}

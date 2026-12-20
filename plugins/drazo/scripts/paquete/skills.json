@@ -66,6 +66,36 @@
       "para": "Te escribe las historias del día de tu ciclo, también el día en que pides tu palabra.",
       "grupo": "escribir",
       "prueba": "Escríbeme las historias de hoy de mi ciclo."
+    },
+    "ayuda-entrevista": {
+      "nombre": "Ayuda con tu entrevista",
+      "para": "Tu Claude te hace las preguntas de la entrevista de tu negocio por tramos, te propone respuestas y avisa de las flojas.",
+      "grupo": "escribir",
+      "prueba": "Ayúdame con la entrevista de mi negocio."
+    },
+    "tu-historia": {
+      "nombre": "Tu historia en escenas",
+      "para": "Sacas hasta diez escenas verdaderas de tu historia y las dejas propuestas para que las revises.",
+      "grupo": "escribir",
+      "prueba": "Ayúdame a contar mi historia en escenas."
+    },
+    "hazlo-todo-por-mi": {
+      "nombre": "Hazlo todo por mí",
+      "para": "Tu Claude te lleva paso a paso por tu estrategia y tu identidad visual, con tu sí en cada uno. La voz y el perfil, todavía no.",
+      "grupo": "escribir",
+      "prueba": "Hazlo todo por mí."
+    },
+    "ideas-de-comentarios": {
+      "nombre": "Ideas de tus comentarios",
+      "para": "Lee los comentarios de tus vídeos de los últimos 7 días, saca lo que se repite y lo convierte en ideas para grabar.",
+      "grupo": "investigar",
+      "prueba": "Sácame ideas de mis comentarios."
+    },
+    "leer-captura": {
+      "nombre": "Leer tus cifras de una captura",
+      "para": "Si no conectas Instagram, tu Claude lee la captura de tus estadísticas, te enseña los números y guarda los que confirmas.",
+      "grupo": "investigar",
+      "prueba": "Lee esta captura de mis cifras."
     }
   },
   "usos": [
