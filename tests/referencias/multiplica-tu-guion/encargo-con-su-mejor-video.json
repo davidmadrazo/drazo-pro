@@ -1,0 +1,25 @@
+{
+  "skill": "multiplica-tu-guion",
+  "seccion": "Si viene de un encargo",
+  "frase": "Haz mi encargo E-9R3T de Hazlo Viral, el de más piezas de mi vídeo.",
+  "contexto": "Su bandeja devuelve el encargo E-9R3T: tipo guion, desde «caja-multiplicar», petición «Multiplica mi vídeo que mejor ha ido: dos reels con otro ángulo y un carrusel.» Sin guion pegado ni id de vídeo.",
+  "herramientas_en_orden": [
+    "tus_encargos",
+    "encargo_estado",
+    "tus_cifras",
+    "metodo"
+  ],
+  "no_debe": [
+    "abrir un método de una pieza que no ha pedido",
+    "guardar nada sin su sí",
+    "enseñar el método",
+    "inventar cifras"
+  ],
+  "respuesta_de_referencia": [
+    "He empezado tu encargo: dos reels con otro ángulo y un carrusel.",
+    "He buscado tu vídeo que mejor ha ido en los últimos 30 días y parto de su guion.",
+    "Son dos clases de pieza, guion y carrusel, y cada una usa una de tus aperturas de este periodo.",
+    "Empiezo por los dos reels y te los enseño antes de guardar nada.",
+    "El carrusel te lo doy como texto aquí; en imágenes lo monta el editor."
+  ]
+}
