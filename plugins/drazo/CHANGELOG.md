@@ -2,6 +2,14 @@
 
 Una entrada por versión, la última arriba. Las líneas con `- ` son para el miembro: español llano, de 100 caracteres como mucho, sin nombres de herramientas ni de ficheros. Lo interno va después de `Equipo:`. Lo lee `scripts/paquete/generar.mjs` y lo exige el revisor.
 
+## 0.17.0 · 2026-12-20
+
+- Pantalla partida: arriba lo que enseñas y abajo tú, con tu cabeza asomando si quieres.
+- Notitas alrededor de ti que nunca te tapan la cara (E-23).
+- Tú sobre otro fondo (E-21) y una palabra detrás de ti (E-22).
+
+Equipo: motor persona (encargo 18a): composición partida y E-21 a E-23 sobre el motor recorte; secciones de la skill «Cuando pide un efecto por su número» y la de pantalla partida y notitas; MediaPipe en LICENCIAS.md.
+
 ## 0.14.0 · 2026-12-19
 
 - Una sola instalación para el editor de vídeo y para Hazlo Viral.
