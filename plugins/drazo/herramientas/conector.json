@@ -114,6 +114,30 @@
     {
       "nombre": "guardar_cifras",
       "permiso": "escribir"
+    },
+    {
+      "nombre": "tu_estrategia",
+      "permiso": "leer"
+    },
+    {
+      "nombre": "guardar_estrategia",
+      "permiso": "escribir"
+    },
+    {
+      "nombre": "informe_del_nicho",
+      "permiso": "leer"
+    },
+    {
+      "nombre": "guardar_informe_del_nicho",
+      "permiso": "escribir"
+    },
+    {
+      "nombre": "tu_voz",
+      "permiso": "leer"
+    },
+    {
+      "nombre": "guardar_voz",
+      "permiso": "escribir"
     }
   ]
 }
