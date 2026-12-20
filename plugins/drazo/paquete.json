@@ -1,12 +1,11 @@
 {
   "esquema": 1,
   "nombre": "Drazo Pro",
-  "version": "0.23.0",
+  "version": "0.25.0",
   "publicado_el": "2026-12-20",
   "novedades": [
-    "Tu Claude te ayuda con la entrevista de tu negocio y a contar tu historia en escenas.",
-    "«Hazlo todo por mí»: tu Claude te lleva paso a paso, con tu sí en cada uno.",
-    "Saca ideas de tus comentarios y lee una captura de tus cifras si no conectas Instagram."
+    "Tu Claude te escribe la página de venta de tu oferta y la deja en una carpeta de tu ordenador.",
+    "Te escribe el guion del vídeo de tu página y te ayuda con la escalera de tu producto propio."
   ],
   "skills": [
     {
@@ -136,6 +135,30 @@
       "para": "Si no conectas Instagram, tu Claude lee la captura de tus estadísticas, te enseña los números y los guarda.",
       "grupo": "investigar",
       "prueba": "Lee esta captura de mis cifras."
+    },
+    {
+      "id": "tu-pagina",
+      "tipo": "incluida",
+      "nombre": "Tu página de venta",
+      "para": "Tu Claude te escribe la página de venta de tu oferta en el estilo que elijas y la deja en una carpeta de tu ordenador, lista para que la publiques tú.",
+      "grupo": "vender",
+      "prueba": "Hazme la página de venta de mi oferta."
+    },
+    {
+      "id": "video-de-venta",
+      "tipo": "incluida",
+      "nombre": "El vídeo de tu página",
+      "para": "Tu Claude te escribe el guion del vídeo de venta de tu página y el plan de tomas; lo grabas tú y Drazo lo monta.",
+      "grupo": "vender",
+      "prueba": "Hazme el vídeo de venta de mi página."
+    },
+    {
+      "id": "producto-propio",
+      "tipo": "incluida",
+      "nombre": "Tu producto propio",
+      "para": "Tu Claude te ayuda a ordenar la escalera de tus productos, preparar tu hoja de ruta y validarlo antes de hacerlo.",
+      "grupo": "vender",
+      "prueba": "Quiero sacar mi producto propio."
     }
   ],
   "usos": [
