@@ -118,7 +118,7 @@ function Descargar-Modelo {
 function Instalar-Playwright {
     if (-not (Buscar-Comando 'npm.cmd')) { throw 'falta Node.js (paso node)' }
     New-Item -ItemType Directory -Force $DrazoNode | Out-Null
-    & npm.cmd install --prefix $DrazoNode --no-audit --no-fund playwright-core
+    & npm.cmd install --prefix $DrazoNode --no-audit --no-fund playwright-core@1.61.1
 }
 
 function Instalar-NavegadorHF {
