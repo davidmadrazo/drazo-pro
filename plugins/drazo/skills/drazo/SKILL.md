@@ -19,7 +19,7 @@ El método de edición vive en el servidor de Drazo y llega por sus herramientas
 | `drazo_marca_visual` | Su marca visual: subir su logo (un PNG), proponerle direcciones visuales con su muestra y guardar la que elija con su kit |
 | `drazo_empezar` | Abrir el proyecto de un vídeo y recibir su plan de trabajo |
 | `drazo_guia` | Instrucciones de la fase en curso |
-| `drazo_motor` | El comando que instala en este ordenador el motor o script que toque (también para leer un enlace: ver «Cuando el usuario pide leer un enlace o un audio») |
+| `drazo_motor` | El comando que instala en este ordenador el motor o script que toque (también para leer un enlace: ver «Cuando el usuario pide leer un enlace o un audio»; y para un efecto por su número: ver «Cuando pide un efecto por su número») |
 | `drazo_direccion` | La dirección del vídeo a partir de la transcripción y las notas |
 | `drazo_revisar` | Revisar el corte y saber qué arreglar |
 | `drazo_variantes` | Variantes de un vídeo ya hecho para reels de prueba, todas en una llamada |
@@ -158,6 +158,8 @@ Si una entrada falla, cuéntale el `mensaje` de la herramienta con sus palabras 
 
 ## Cuando pide un efecto por su número
 
+### E-01 a E-20 (motor `efectos`)
+
 Con «Drazo, ponle el efecto E-07 a mi vídeo en la frase «…»», «ponle el E-12», «¿qué efectos con número hay?» o cualquier frase con un número del E-01 al E-20. Son veinte efectos (animaciones y transiciones) que van encima de su vídeo en un segundo concreto; los hace el motor `efectos`, en este ordenador.
 
 1. **El vídeo**: es un vídeo suyo con su proyecto (`proyectos/<video>/`). Si no dice cuál, es el último en el que trabajasteis; si hay varios recientes, pregúntale cuál en una línea. Si el vídeo ya está hecho, es un cambio pequeño (ver «Cuando pide variantes o un cambio de un vídeo ya hecho»): no abras `drazo_empezar` ni llames a `drazo_direccion` ni a `drazo_revisar` por esto. Si lo pide mientras editas uno, ponlo en la fase de escenas. Dos casos en los que no hay motor que pedir: (a) si `motores/efectos/` ya está en su carpeta de Drazo (de otro vídeo), úsalo desde ahí aunque el proyecto del vídeo esté cerrado, sin llamar a `drazo_motor`; (b) si el motor no está y el proyecto del vídeo está cerrado o `drazo_motor` dice que va después de la dirección o que empiece otro proyecto, no inventes otra vía ni abras un proyecto por esto: díselo con tus palabras («para ponerle un efecto, ese vídeo tiene que volver a abrirse como vídeo nuevo, y cuenta en tu plan») y que decida él.
@@ -168,6 +170,20 @@ Con «Drazo, ponle el efecto E-07 a mi vídeo en la frase «…»», «ponle el 
 6. **Entregarlo**: como cualquier cambio pequeño, el vídeo nuevo en `videos/` y `drazo_informe` con el paso `animaciones` (o `transiciones` en el E-01, E-02, E-03, E-19 y E-20, o `subtitulos` en el E-04) en estado `aplicado`. El `momento` (dónde va y por qué) solo se manda con el paso `animaciones` (y con `titulos`, que aquí no se usa): en `transiciones` o `subtitulos` el servidor lo rechaza. Dile en una línea qué efecto le has puesto y en qué frase, y que puede quitarlo.
 
 Como mucho tres efectos por vídeo y cada uno con un motivo en lo que dice; si pide más, díselo y que elija. No inventes efectos que no estén en la lista ni los hagas a mano sin el motor.
+
+### E-42 a E-46 (motores `seguimiento` y `anclar`)
+
+Con «ponle el efecto E-43», «quiero el E-45 en este tramo» o cualquier número del E-42 al E-46: son los efectos que siguen la mano, un objeto de la toma o una pared. Se hacen en este ordenador con dos motores, `seguimiento` (mide lo que se mueve) y `anclar` (pone el efecto con esa medida). Hay que tener un vídeo abierto con su proyecto y su `proyecto_id`; si no, empieza por «Cuando el usuario pide editar un vídeo».
+
+1. **Los motores**: llama a `drazo_motor` con `seguimiento` y con `anclar` (con el `proyecto_id` del vídeo) y ejecuta cada comando tal cual. Si el usuario dice un número que no es de esa lista, díselo y enséñale la lista con `node motores/anclar/anclar.mjs lista`.
+2. **Qué hay en la toma**: `node motores/anclar/anclar.mjs ver E-nn` dice qué necesita el efecto (una mano, un objeto o una pared con textura). Mira la hoja de fotogramas de la toma y comprueba que eso se ve bien; si no, dile en una línea por qué ese efecto no va a quedar y propón otro o ninguno.
+3. **El tramo**: elige con él los segundos donde se ve lo que hay que seguir (hasta 30 s). Para un objeto, su caja; para una pared, sus cuatro esquinas, en números de 0 a 1 sobre el fotograma.
+4. **Seguir**: con el Python de Drazo, `seguir.py` con `--tipo mano`, `objeto` o `superficie`, el tramo y, si toca, la caja o las esquinas. Deja un fichero y una hoja de 8 fotogramas. Mira la hoja: si la mano, la caja o las esquinas no van donde deben, no sigas. Si dice que se pierde demasiado o que la pared es lisa, cuéntaselo tal cual.
+5. **Poner el efecto**: `node motores/anclar/anclar.mjs poner E-nn` con el segundo, el seguimiento y lo que pida (la frase, de uno en uno). Si dice qué falta o qué se pisa, arréglalo antes de seguir.
+6. **Mirar antes de renderizar**: monta, comprueba y saca los fotogramas que diga `poner`; en `metodo/fases/escenas.md` está «Efectos que siguen la mano o una superficie». Como mucho dos efectos por vídeo, y nunca a la vez.
+7. **Una muestra** si la pide: `node motores/anclar/anclar.mjs muestra E-nn --salida muestra.mp4` (un render cada vez).
+
+El efecto sigue lo que hay y no lo corrige: si tiembla o se pierde, se ve. Nada de esto sube vídeo ni seguimientos a ningún sitio.
 
 ## Cuando el usuario pide un carrusel
 
@@ -211,7 +227,6 @@ Cuando el usuario diga que tiene un encargo de la comunidad, o cuando algo te av
 2. Sigue «Cuando pide un vídeo como una referencia» con esos datos, sin preguntarle lo que el encargo ya trae. Con `modo` `con-lo-grabado`, pide que deje los brutos en su carpeta si aún no están; con `con-guion`, el guion del encargo es el guion del vídeo. Un `modo` que no sea ninguno de los dos (por ejemplo «sin grabarme») no se hace: díselo en una línea y ofrece los dos que sí.
 3. Si el enlace no baja, dile «No puedo bajar este reel; ¿puedes pasarme el archivo?» y no marques el encargo como listo. Los estados que conocemos son esperando, trabajando, listo y cancelado: si el conector ofrece otro para «necesita algo tuyo», úsalo; si no, déjalo en «trabajando» y dile que lo retomáis cuando tenga el archivo.
 4. Cuando el vídeo ya está en `videos/`, pasa el encargo a «listo» (y solo entonces). Nada del vídeo, ni de la tabla de alineación, ni de la referencia se sube a la comunidad: el encargo no lleva receta, cifras ni hojas, solo el enlace y lo del usuario.
-
 ## Reglas
 
 - **Motores**: `drazo_motor` devuelve un comando de una línea que descarga e instala el motor (`curl ... | node ...`). Ejecútalo tal cual con la herramienta Bash (en Windows, Git Bash; nunca en PowerShell) y no copies ni reescribas a mano el código de un motor. Si el comando falla, vuelve a llamar a `drazo_motor` con `ficheros: true` y escribe los ficheros que devuelva, tal cual.
