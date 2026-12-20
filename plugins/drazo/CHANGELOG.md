@@ -2,6 +2,13 @@
 
 Una entrada por versión, la última arriba. Las líneas con `- ` son para el miembro: español llano, de 100 caracteres como mucho, sin nombres de herramientas ni de ficheros. Lo interno va después de `Equipo:`. Lo lee `scripts/paquete/generar.mjs` y lo exige el revisor.
 
+## 0.22.0 · 2026-12-20
+
+- Tu Claude escribe tus guiones y tus ganchos y los guarda en tus vídeos propuestos.
+- Tu Claude revisa tu guion para que suene a ti y saca más piezas de un guion.
+
+Equipo: lote 8a (encargo 16f): skills guion-de-reel, ganchos, revisa-mi-guion y multiplica-tu-guion, finas, con el método servido por el conector; el hub hazlo-viral les cede las frases del guion y los ganchos. Versión provisional: la definitiva la pone quien junte esta rama (el 16d usa la 0.21.0).
+
 ## 0.20.0 · 2026-12-20
 
 - Todos los efectos se piden igual, por su número: del E-01 al E-46.
