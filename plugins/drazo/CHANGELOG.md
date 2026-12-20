@@ -2,6 +2,14 @@
 
 Una entrada por versión, la última arriba. Las líneas con `- ` son para el miembro: español llano, de 100 caracteres como mucho, sin nombres de herramientas ni de ficheros. Lo interno va después de `Equipo:`. Lo lee `scripts/paquete/generar.mjs` y lo exige el revisor.
 
+## 0.20.0 · 2026-12-20
+
+- Todos los efectos se piden igual, por su número: del E-01 al E-46.
+- Tu Claude pone día a tus vídeos y te escribe las historias de cada día.
+- Tu Claude te ayuda con tu estrategia y pone a prueba tus ideas antes de grabarlas.
+
+Equipo: integración para el lanzamiento (integra/editor-lanzamiento). Junta #12, #15, #16, #18, #19, #17, #20, #21 y #10 sobre integra/tramo-5: una sola sección de efectos con la tabla E-01 a E-46 y un apartado por tramo, la cabecera de la skill del editor dentro de los 1.536 caracteres del listado, las skills tus-dias, historias-por-dias, tu-estrategia y pon-a-prueba-tu-idea (lotes 8c y 8b, parte A; su 0.24.0 provisional no llegó a existir) y la skill de la #10 (vídeos con HeyGen, con la cuenta del miembro) en skills/, sin ficha de coste y sin anunciar todavía en las novedades.
+
 ## 0.19.0 · 2026-12-20
 
 - Haz capturas de una web o de una app, con lo privado tapado, para meterlas en tu vídeo.

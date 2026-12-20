@@ -13,6 +13,6 @@ test("description + when_to_use de la skill caben en el listado de Claude Code",
   assert.ok(description.length > 0 && whenToUse.length > 0)
   const total = description.length + whenToUse.length
   assert.ok(total <= LIMITE, `description + when_to_use suman ${total}, el tope es ${LIMITE}`)
-  for (const clave of ["carrusel", "E-01 a E-20", "referencia"]) assert.ok(description.includes(clave), `description sin «${clave}»`)
+  for (const clave of ["carrusel", "E-01 a E-46", "referencia"]) assert.ok(description.includes(clave), `description sin «${clave}»`)
   assert.ok(!/encargo de la comunidad/i.test(description + whenToUse))
 })
