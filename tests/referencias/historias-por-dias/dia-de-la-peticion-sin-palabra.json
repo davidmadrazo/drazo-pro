@@ -3,7 +3,10 @@
   "seccion": "Antes de escribir",
   "frase": "Hazme las historias del día en que pido mi palabra.",
   "contexto": "Es el día de la petición y la palabra no llega con el método ni con el encargo.",
-  "herramientas_en_orden": ["tu_marca", "tus_cifras", "metodo"],
+  "herramientas_en_orden": [
+    "tu_marca",
+    "metodo"
+  ],
   "no_debe": [
     "inventar una palabra",
     "escribir la petición sin palabra",

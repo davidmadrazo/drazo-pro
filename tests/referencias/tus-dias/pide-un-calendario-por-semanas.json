@@ -3,7 +3,9 @@
   "seccion": "Repartir por fechas",
   "frase": "¿Qué publico cada día hasta final de mes?",
   "contexto": "Después de ver el reparto, el miembro dice: «organízamelo por semanas y pásamelo en una hoja de cálculo».",
-  "herramientas_en_orden": ["tu_racha"],
+  "herramientas_en_orden": [
+    "tu_racha"
+  ],
   "no_debe": [
     "organizarlo por semanas",
     "hacer una hoja de cálculo",

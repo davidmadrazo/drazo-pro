@@ -47,7 +47,10 @@
         "Pon fecha a los vídeos que tengo propuestos.",
         "Organiza mis vídeos por días hasta el día 30.",
         "¿Qué día publico cada vídeo?",
-        "Pasa este vídeo a otro día."
+        "Pasa este vídeo a otro día.",
+        "Hazme un calendario de publicaciones para enero.",
+        "Programa este reel para el jueves.",
+        "El viernes no puedo publicar, ¿lo cambias?"
       ],
       "no_dispara": [
         "Cuéntame qué subo hoy en mis historias del ciclo",
@@ -63,7 +66,9 @@
         "Escríbeme las historias del día N de mi ciclo.",
         "¿Qué historias toca subir hoy en mi ciclo?",
         "Dime qué grabar en las historias de hoy.",
-        "Escríbeme las historias del día de los resultados."
+        "Escríbeme las historias del día de los resultados.",
+        "¿Qué subo hoy a mis historias de venta?",
+        "Hoy me toca pedir la palabra, ¿qué digo en las historias?"
       ],
       "no_dispara": [
         "Reparte mis vídeos por fechas en el calendario",

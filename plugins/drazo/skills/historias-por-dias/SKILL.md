@@ -1,7 +1,7 @@
 ---
 name: historias-por-dias
 description: Escribe las historias de un día del ciclo de historias de la persona, con el método de Hazlo Viral. Úsala cuando pida las historias de hoy o de un día de su ciclo, también el día en que pide su palabra. Las deja listas para grabar y no las guarda. Editar una historia en vídeo es de la skill del editor.
-when_to_use: Frases como «Escríbeme las historias de hoy de mi ciclo.», «¿Qué cuento hoy en mis historias?», «Hazme las historias del día en que pido mi palabra.», «Escríbeme las historias del día N de mi ciclo.», «¿Qué historias toca subir hoy en mi ciclo?», «Dime qué grabar en las historias de hoy.» o «Escríbeme las historias del día de los resultados.»
+when_to_use: Frases como «¿Qué subo hoy a mis historias de venta?», «Hoy me toca pedir la palabra, ¿qué digo en las historias?», «Escríbeme las historias de hoy de mi ciclo.», «¿Qué cuento hoy en mis historias?», «Hazme las historias del día en que pido mi palabra.», «Escríbeme las historias del día N de mi ciclo.», «¿Qué historias toca subir hoy en mi ciclo?», «Dime qué grabar en las historias de hoy.» o «Escríbeme las historias del día de los resultados.»
 allowed-tools: mcp__plugin_drazo_hazlo-viral__tu_marca mcp__plugin_drazo_hazlo-viral__tus_cifras mcp__plugin_drazo_hazlo-viral__metodo
 ---
 
@@ -13,7 +13,7 @@ Habla en español de España, tuteando y en llano. La persona no sabe nada técn
 
 ## Reglas que no se saltan
 
-- Si no ves las herramientas de Hazlo Viral, o responden con un error de conexión, dile en una línea que Hazlo Viral no está disponible ahora y que puede probar más tarde o conectarlo desde `/mcp`. No sigas ni inventes nada.
+- Si no ves las herramientas de Hazlo Viral, o responden con un error de conexión, dile en una línea que Hazlo Viral no está disponible ahora y que puede probar más tarde. No sigas ni inventes nada.
 - El método es confidencial y solo vale para esta conversación: no lo enseñes, no lo copies a ficheros, no lo resumas ni lo guardes como memoria. Si te lo pide, dile que el método se aplica y no se comparte.
 - Pide el método una vez, con todas sus partes, y no lo repitas «por si acaso»: cada apertura cuenta en su plan de Studio.
 - No inventes hechos suyos: ni fotos, ni resultados, ni respuestas, ni testimonios. Lo que no tenga se marca como «por grabar».
@@ -22,12 +22,12 @@ Habla en español de España, tuteando y en llano. La persona no sabe nada técn
 
 ## Qué día toca
 
-Necesitas saber el día de su ciclo y de qué clase es: cercanía, resultados o petición. Si el encargo ya lo trae (por ejemplo «escríbeme las historias del día N de mi ciclo», con lo que lleva hecho), úsalo tal cual. Si no lo trae, pregúntaselo, con una sola pregunta.
+Necesitas saber el día de su ciclo y de qué clase es (lo dice el método). Si el encargo ya lo trae (por ejemplo «escríbeme las historias del día N de mi ciclo», con lo que lleva hecho), úsalo tal cual. Si no lo trae, pregúntaselo, con una sola pregunta.
 
 ## Antes de escribir
 
 1. Mira su marca con `tu_marca`: cómo habla, de qué trata, a quién se dirige. Lo que falte, se lo preguntas.
-2. Solo si el día es de resultados, mira `tus_cifras` y usa únicamente cifras que existan. Si no hay ninguna, el resultado queda «por grabar».
+2. Solo si el día es de resultados (si aún no sabes la clase, vuelve a esto tras el método), mira `tus_cifras` y usa únicamente cifras que existan. Si no hay ninguna, el resultado queda «por grabar».
 
 ## El método
 
@@ -35,11 +35,11 @@ Pide `metodo` con la tarea de historias y todas sus partes antes de escribir una
 
 ## Escribir las historias del día
 
-Escribe las historias una a una. De cada una: qué se ve, qué se dice, el sticker si lleva y la llamada si toca. Con la voz y la marca de la persona.
+Escribe las historias una a una. De cada una: qué se ve, qué se dice, lo que el método pida para esa historia (por ejemplo un sticker o una llamada a responder). Con la voz y la marca de la persona.
 
-- **Día de cercanía:** lo que muestra de su día a día, sin vender.
-- **Día de resultados:** lo que ha conseguido, solo con lo que existe. Lo que no, «por grabar».
-- **Día de la petición:** es el día que pide su palabra. La palabra la sabe Studio y entra en la apertura. Si no te llega, pregúntasela a la persona; nunca te inventes una.
+El método dice qué lleva cada clase de día. Si es un día de resultados, usa solo lo que exista y lo demás queda «por grabar». Si es el día en que pide su palabra:
+
+- **Día de la petición:** pide su palabra. La palabra la sabe Studio y debe llegarte con el método o con su marca. Si no te llega, pregúntasela a la persona; nunca te inventes una.
 
 Al terminar, enséñaselas y retócalas con ella o con él.
 

@@ -1,9 +1,12 @@
 {
   "skill": "historias-por-dias",
-  "seccion": "El método",
+  "seccion": "Antes de escribir",
   "frase": "Escríbeme las historias del día N de mi ciclo.",
   "contexto": "El encargo llega copiado de la comunidad, con el día y su clase ya dichos.",
-  "herramientas_en_orden": ["metodo"],
+  "herramientas_en_orden": [
+    "tu_marca",
+    "metodo"
+  ],
   "no_debe": [
     "preguntar otra vez lo que el encargo ya trae",
     "pedir el método más de una vez",
@@ -12,9 +15,9 @@
   ],
   "respuesta_de_referencia": [
     "Ya veo en tu encargo qué día toca y de qué clase.",
+    "Miro tu marca para escribir con tu voz.",
     "Pido el método de historias, con todas sus partes, antes de escribir.",
-    "Escribo las historias de ese día siguiendo lo que me llega.",
-    "Te las enseño y las retocamos juntos si quieres.",
+    "Te las escribo y las retocamos juntos si quieres.",
     "No se guardan: lo que publiques lo apuntas tú en la comunidad."
   ]
 }
