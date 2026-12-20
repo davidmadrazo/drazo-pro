@@ -1,0 +1,20 @@
+{
+  "skill": "clon",
+  "seccion": "1. Comprueba lo que hace falta",
+  "frase": "Vídeo con mi clon.",
+  "herramientas_en_orden": [
+    "drazo_estado"
+  ],
+  "no_debe": [
+    "pedirle una clave de HeyGen",
+    "probar otro servicio u otra cuenta por su cuenta",
+    "seguir con el vídeo sin el conector"
+  ],
+  "respuesta_de_referencia": [
+    "Tu Drazo está bien, pero no veo HeyGen conectado en tu Claude.",
+    "Conéctalo con tu cuenta en los ajustes de Claude.",
+    "Es opcional y lo paga tu cuenta de HeyGen.",
+    "Después abre una conversación nueva y me lo pides otra vez.",
+    "No hace falta que me pases ninguna clave."
+  ]
+}

@@ -8,4 +8,4 @@ Su `SKILL.md` dice el coste antes de cada uso y espera el sí del miembro. Ningu
 
 Activar y quitar: `node scripts/opcional.mjs activar <id>` y `node scripts/opcional.mjs quitar <id>`. Copia la carpeta a `~/.claude/skills/<id>` (en Windows, `%USERPROFILE%\.claude\skills\<id>`) con un `.drazo-opcional` que lleva la versión del paquete; quitar solo borra lo que lleva esa marca.
 
-Hoy no hay ninguna. La skill del clon (PR 10) no estaba en la integración del tramo 5 al construir esto: entrará aquí como opcional en un encargo posterior.
+Hoy no hay ninguna. La skill del clon (PR 10) viaja de momento en `skills/clon/`, tal como la trae su PR: usa la cuenta de HeyGen del miembro y espera su sí antes de cada gasto, pero no tiene todavía ficha de coste. Pasarla aquí como opcional queda para un encargo posterior.

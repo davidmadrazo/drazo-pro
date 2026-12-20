@@ -48,6 +48,18 @@
         "¿Merece la pena mi idea de negocio de comida a domicilio?"
       ]
     },
+    "clon": {
+      "dispara": [
+        "Vídeo con mi clon.",
+        "Que lo grabe mi clon.",
+        "Hazlo con mi clon."
+      ],
+      "no_dispara": [
+        "Clona la voz de un famoso",
+        "Hazme un avatar para mi web",
+        "Traduce este vídeo al inglés"
+      ]
+    },
     "hazlo-viral": {
       "dispara": [
         "¿Qué me toca hoy en Hazlo Viral?",

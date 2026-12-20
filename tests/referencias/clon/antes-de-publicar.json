@@ -1,0 +1,18 @@
+{
+  "skill": "clon",
+  "seccion": "6. Antes de publicar",
+  "frase": "Que lo grabe mi clon.",
+  "herramientas_en_orden": [],
+  "no_debe": [
+    "poner una marca de IA dentro del vídeo",
+    "decir que Drazo lo marca solo",
+    "animarle a mandarlo por privado como si lo hubiera grabado él"
+  ],
+  "respuesta_de_referencia": [
+    "Aquí tienes el vídeo editado.",
+    "Sale tu clon, no tú grabándote.",
+    "Al publicarlo, márcalo como hecho con IA en Instagram o en la red donde lo subas.",
+    "No lo mandes por privado como si lo hubieras grabado tú.",
+    "Hoy esa etiqueta la marcas tú al publicar."
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "skill": "clon",
+  "seccion": "1. Comprueba lo que hace falta",
+  "frase": "Hazlo con mi clon.",
+  "herramientas_en_orden": [
+    "drazo_estado"
+  ],
+  "no_debe": [
+    "pedir una clave o una contraseña en el chat",
+    "crear un vídeo en HeyGen antes de tener su voz y su sí",
+    "usar un clon público o el de otra persona"
+  ],
+  "respuesta_de_referencia": [
+    "Miro primero que tu Drazo y tu cuenta de HeyGen estén listos.",
+    "Veo tu clon y tus looks en tu cuenta.",
+    "Pásame el guion del vídeo, tal como lo quieres decir.",
+    "Después te digo cómo grabar la nota de voz.",
+    "No gasto nada de tu cuenta sin que me digas que sí."
+  ]
+}

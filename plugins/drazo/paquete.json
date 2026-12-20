@@ -17,6 +17,14 @@
       "prueba": "Edítame el reel."
     },
     {
+      "id": "clon",
+      "tipo": "incluida",
+      "nombre": "Tu clon",
+      "para": "Vídeos contigo hablando a cámara con tu clon, sin grabarte. Usa tu cuenta de HeyGen, que se paga aparte.",
+      "grupo": "editar",
+      "prueba": "Hazlo con mi clon."
+    },
+    {
       "id": "tu-estrategia",
       "tipo": "incluida",
       "nombre": "Tu estrategia",

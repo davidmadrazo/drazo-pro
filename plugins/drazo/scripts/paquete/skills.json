@@ -7,6 +7,12 @@
       "grupo": "editar",
       "prueba": "Edítame el reel."
     },
+    "clon": {
+      "nombre": "Tu clon",
+      "para": "Vídeos contigo hablando a cámara con tu clon, sin grabarte. Usa tu cuenta de HeyGen, que se paga aparte.",
+      "grupo": "editar",
+      "prueba": "Hazlo con mi clon."
+    },
     "tu-estrategia": {
       "nombre": "Tu estrategia",
       "para": "Decide de qué hablas: a quién le hablas, tus pilares, tus series y tus formatos, con tu marca y tus cifras.",
