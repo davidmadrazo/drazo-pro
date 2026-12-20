@@ -11,6 +11,43 @@
         "Haz una captura de pantalla de mi escritorio y mándala por correo"
       ]
     },
+    "tu-estrategia": {
+      "dispara": [
+        "Hazme mi estrategia de contenido.",
+        "¿Cuáles deberían ser mis pilares?",
+        "Ayúdame a decidir de qué hablar en mi cuenta.",
+        "¿A quién debería hablarle en mis vídeos?",
+        "Repasa mis pilares de contenido.",
+        "¿Qué series me encajan según mi nicho?",
+        "No sé de qué hablar en mis vídeos.",
+        "Mi cuenta no tiene rumbo.",
+        "Define a mi público.",
+        "Enfócame la cuenta."
+      ],
+      "no_dispara": [
+        "Ponme tres ideas para el vídeo de mañana.",
+        "Cámbiame la tipografía de mis vídeos.",
+        "Escribe el texto de mi oferta con su precio."
+      ]
+    },
+    "pon-a-prueba-tu-idea": {
+      "dispara": [
+        "Pon a prueba esta idea antes de grabarla.",
+        "Hazle de abogado del diablo a mi idea de vídeo.",
+        "¿Merece la pena esta idea de vídeo?",
+        "¿Esta idea de serie tiene recorrido?",
+        "Dime qué le falla a esta idea antes de grabar.",
+        "¿Qué te parece esta idea?",
+        "¿Funcionaría un vídeo sobre esto?",
+        "Valídame esta idea.",
+        "¿Grabo esta idea o la cambio?"
+      ],
+      "no_dispara": [
+        "Decide mis pilares de contenido por mí.",
+        "Escríbeme el guion de esta idea.",
+        "¿Merece la pena mi idea de negocio de comida a domicilio?"
+      ]
+    },
     "hazlo-viral": {
       "dispara": [
         "¿Qué me toca hoy en Hazlo Viral?",

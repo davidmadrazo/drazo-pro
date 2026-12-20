@@ -1,0 +1,22 @@
+{
+  "skill": "pon-a-prueba-tu-idea",
+  "seccion": "Con qué la comparas",
+  "frase": "¿Merece la pena esta idea de vídeo?",
+  "herramientas_en_orden": [
+    "tu_marca",
+    "virales_del_banco",
+    "metodo"
+  ],
+  "no_debe": [
+    "inventar virales parecidos o sus cifras",
+    "decir que algo parecido ha funcionado si el banco no devuelve nada",
+    "guardar la idea"
+  ],
+  "respuesta_de_referencia": [
+    "Miro tu ficha para saber qué cuentas.",
+    "Busco vídeos parecidos que ya hayan funcionado en tu nicho.",
+    "Si hay alguno, te doy sus cifras tal como vienen; si no, te lo digo.",
+    "Después te aviso del uso de tu plan y, con tu sí, pido el método de ideas.",
+    "Y te doy el veredicto con su porqué, sin prometerte resultados."
+  ]
+}

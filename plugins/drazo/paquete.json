@@ -17,6 +17,22 @@
       "prueba": "Edítame el reel."
     },
     {
+      "id": "tu-estrategia",
+      "tipo": "incluida",
+      "nombre": "Tu estrategia",
+      "para": "Decide de qué hablas: a quién le hablas, tus pilares, tus series y tus formatos, con tu marca y tus cifras.",
+      "grupo": "escribir",
+      "prueba": "Hazme mi estrategia de contenido."
+    },
+    {
+      "id": "pon-a-prueba-tu-idea",
+      "tipo": "incluida",
+      "nombre": "Pon a prueba tu idea",
+      "para": "Antes de grabar, tu Claude discute tu idea de vídeo o de serie y te dice si grabarla, cambiarla o dejarla.",
+      "grupo": "escribir",
+      "prueba": "Pon a prueba esta idea antes de grabarla."
+    },
+    {
       "id": "hazlo-viral",
       "tipo": "incluida",
       "nombre": "Hazlo Viral",
