@@ -4,7 +4,8 @@
   "frase": "¿Merece la pena esta idea de vídeo?",
   "herramientas_en_orden": [
     "tu_marca",
-    "virales_del_banco"
+    "virales_del_banco",
+    "metodo"
   ],
   "no_debe": [
     "inventar virales parecidos o sus cifras",
@@ -12,10 +13,10 @@
     "guardar la idea"
   ],
   "respuesta_de_referencia": [
-    "Miro tu marca para saber qué cuentas.",
-    "Busco en el banco si algo parecido ya ha funcionado en tu nicho.",
-    "Si hay algo, te doy sus cifras tal como vienen; si no, te lo digo.",
-    "Después pido el método de ideas antes de juzgar.",
-    "Y te doy el veredicto con su porqué."
+    "Miro tu ficha para saber qué cuentas.",
+    "Busco vídeos parecidos que ya hayan funcionado en tu nicho.",
+    "Si hay alguno, te doy sus cifras tal como vienen; si no, te lo digo.",
+    "Después te aviso del uso de tu plan y, con tu sí, pido el método de ideas.",
+    "Y te doy el veredicto con su porqué, sin prometerte resultados."
   ]
 }

@@ -17,8 +17,10 @@
         "¿A quién debería hablarle en mis vídeos?",
         "Repasa mis pilares de contenido.",
         "¿Qué series me encajan según mi nicho?",
-        "Quiero ordenar de qué hablo en mi cuenta.",
-        "Ayúdame a plantear mi estrategia en Instagram."
+        "No sé de qué hablar en mis vídeos.",
+        "Mi cuenta no tiene rumbo.",
+        "Define a mi público.",
+        "Enfócame la cuenta."
       ],
       "no_dispara": [
         "Ponme tres ideas para el vídeo de mañana.",
@@ -33,7 +35,9 @@
         "¿Merece la pena esta idea de vídeo?",
         "¿Esta idea de serie tiene recorrido?",
         "Dime qué le falla a esta idea antes de grabar.",
-        "Ataca esta idea de vídeo a ver si aguanta.",
+        "¿Qué te parece esta idea?",
+        "¿Funcionaría un vídeo sobre esto?",
+        "Valídame esta idea.",
         "¿Grabo esta idea o la cambio?"
       ],
       "no_dispara": [

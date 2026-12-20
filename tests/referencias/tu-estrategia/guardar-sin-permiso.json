@@ -12,10 +12,10 @@
     "dar por guardado lo que no se ha guardado"
   ],
   "respuesta_de_referencia": [
-    "Me has dicho que sí a los pilares: miro cómo tienes la marca guardada.",
-    "Te enseño el cambio exacto que haría.",
-    "Al intentar guardarlo, me dice que falta el permiso de escribir.",
+    "Te enseño tal cual los pilares que voy a guardar y espero tu sí.",
+    "Con tu sí, miro cómo tienes guardada tu ficha y los guardo.",
+    "Si responde que falta el permiso de escribir, te lo digo tal cual.",
     "Para guardarlo, activa «Escribir» en Tu Claude, en Hazlo Viral.",
-    "Mientras, te dejo los pilares aquí por si quieres copiarlos."
+    "Mientras, te dejo los pilares aquí para que los copies."
   ]
 }

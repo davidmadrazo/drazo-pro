@@ -2,6 +2,12 @@
 
 Una entrada por versión, la última arriba. Las líneas con `- ` son para el miembro: español llano, de 100 caracteres como mucho, sin nombres de herramientas ni de ficheros. Lo interno va después de `Equipo:`. Lo lee `scripts/paquete/generar.mjs` y lo exige el revisor.
 
+## 0.24.0 · 2026-12-20
+
+- Tu Claude te ayuda con tu estrategia y pone a prueba tus ideas antes de grabarlas.
+
+Equipo: lote 8b parte A, las skills tu-estrategia y pon-a-prueba-tu-idea; versión provisional, la definitiva la pone quien junte la rama.
+
 ## 0.14.0 · 2026-12-19
 
 - Una sola instalación para el editor de vídeo y para Hazlo Viral.
