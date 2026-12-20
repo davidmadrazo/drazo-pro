@@ -2,6 +2,12 @@
 
 Una entrada por versión, la última arriba. Las líneas con `- ` son para el miembro: español llano, de 100 caracteres como mucho, sin nombres de herramientas ni de ficheros. Lo interno va después de `Equipo:`. Lo lee `scripts/paquete/generar.mjs` y lo exige el revisor.
 
+## 0.21.0 · 2026-12-20
+
+- Al abrir Claude Code, Drazo mira si tienes encargos de Hazlo Viral y te avisa del primero.
+
+Equipo: encargo 16d. Segundo hook en SessionStart (scripts/aviso-encargos.sh, solo escribe un contexto fijo; no mira la bandeja porque un hook no llega al conector). Por defecto avisa y espera un sí. Conector: tus_encargos y encargo_estado en conector.json, en la skill hazlo-viral y en el allowed-tools de la skill del editor (la cabecera description y when_to_use no cambia). Sección «Cuando hay un encargo de la comunidad» corregida contra el contrato real.
+
 ## 0.20.0 · 2026-12-20
 
 - Todos los efectos se piden igual, por su número: del E-01 al E-46.
