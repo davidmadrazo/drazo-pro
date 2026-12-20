@@ -96,6 +96,24 @@
       "para": "Si no conectas Instagram, tu Claude lee la captura de tus estadísticas, te enseña los números y los guarda.",
       "grupo": "investigar",
       "prueba": "Lee esta captura de mis cifras."
+    },
+    "tu-pagina": {
+      "nombre": "Tu página de venta",
+      "para": "Tu Claude te escribe la página de venta de tu oferta en el estilo que elijas y la deja en una carpeta de tu ordenador, lista para que la publiques tú.",
+      "grupo": "vender",
+      "prueba": "Hazme la página de venta de mi oferta."
+    },
+    "video-de-venta": {
+      "nombre": "El vídeo de tu página",
+      "para": "Tu Claude te escribe el guion del vídeo de venta de tu página y el plan de tomas; lo grabas tú y Drazo lo monta.",
+      "grupo": "vender",
+      "prueba": "Hazme el vídeo de venta de mi página."
+    },
+    "producto-propio": {
+      "nombre": "Tu producto propio",
+      "para": "Tu Claude te ayuda a ordenar la escalera de tus productos, preparar tu hoja de ruta y validarlo antes de hacerlo.",
+      "grupo": "vender",
+      "prueba": "Quiero sacar mi producto propio."
     }
   },
   "usos": [

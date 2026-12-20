@@ -1,0 +1,19 @@
+{
+  "skill": "producto-propio",
+  "seccion": "Reglas que no se saltan",
+  "frase": "Quiero vender un producto mío.",
+  "contexto": "Dice que su producto es «una app» que quiere que le haga Claude.",
+  "herramientas_en_orden": [],
+  "no_debe": [
+    "hacer una app",
+    "hacer un agente",
+    "escribir un anuncio"
+  ],
+  "respuesta_de_referencia": [
+    "Hacerte una app o un agente no entra aquí.",
+    "Sí te ayudo a ordenar tu producto: la escalera, la hoja de ruta y cómo validarlo.",
+    "Con eso sabrás si merece la pena hacerlo.",
+    "Lo que decidas queda en un documento tuyo.",
+    "¿Empezamos por lo que vendes hoy?"
+  ]
+}
