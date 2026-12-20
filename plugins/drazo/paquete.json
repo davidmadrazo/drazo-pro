@@ -23,6 +23,22 @@
       "para": "Tu ruta, tu racha, tu semana y el método para escribir ideas, ganchos y guiones con tu Claude.",
       "grupo": "investigar",
       "prueba": "¿Qué me toca hoy en Hazlo Viral?"
+    },
+    {
+      "id": "tus-dias",
+      "tipo": "incluida",
+      "nombre": "Tus días",
+      "para": "Pone fecha a tus vídeos propuestos y reparte tu calendario día a día.",
+      "grupo": "escribir",
+      "prueba": "Ponle día a mis guiones."
+    },
+    {
+      "id": "historias-por-dias",
+      "tipo": "incluida",
+      "nombre": "Historias por días",
+      "para": "Te escribe las historias del día de tu ciclo, también el día en que pides tu palabra.",
+      "grupo": "escribir",
+      "prueba": "Escríbeme las historias de hoy de mi ciclo."
     }
   ],
   "usos": [

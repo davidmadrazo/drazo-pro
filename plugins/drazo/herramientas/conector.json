@@ -12,6 +12,17 @@
     { "nombre": "metodo", "permiso": "leer" },
     { "nombre": "tu_calendario", "permiso": "leer" },
     { "nombre": "tus_cifras", "permiso": "leer" },
-    { "nombre": "tu_memoria", "permiso": "leer" }
+    { "nombre": "tu_memoria", "permiso": "leer" },
+    { "nombre": "catalogo", "permiso": "leer" },
+    { "nombre": "ficha_del_catalogo", "permiso": "leer" },
+    { "nombre": "virales_del_banco", "permiso": "leer" },
+    { "nombre": "viral_del_banco", "permiso": "leer" },
+    { "nombre": "verificar_guion", "permiso": "leer" },
+    { "nombre": "guardar_marca", "permiso": "escribir" },
+    { "nombre": "guardar_guion", "permiso": "escribir" },
+    { "nombre": "poner_dia", "permiso": "escribir" },
+    { "nombre": "guardar_nota", "permiso": "escribir" },
+    { "nombre": "guardar_favorito", "permiso": "escribir" },
+    { "nombre": "quitar_favorito", "permiso": "escribir" }
   ]
 }
