@@ -1,12 +1,11 @@
 {
   "esquema": 1,
   "nombre": "Drazo Pro",
-  "version": "0.23.0",
+  "version": "0.24.0",
   "publicado_el": "2026-12-20",
   "novedades": [
-    "Tu Claude te ayuda con la entrevista de tu negocio y a contar tu historia en escenas.",
-    "«Hazlo todo por mí»: tu Claude te lleva paso a paso, con tu sí en cada uno.",
-    "Saca ideas de tus comentarios y lee una captura de tus cifras si no conectas Instagram."
+    "Tu Claude puede dejarte programadas tres rutinas: tu nicho, tus comentarios y tus próximos días.",
+    "Las crea con tu sí, a la hora que elijas, y no publican ni mandan nada por ti."
   ],
   "skills": [
     {
@@ -136,6 +135,14 @@
       "para": "Si no conectas Instagram, tu Claude lee la captura de tus estadísticas, te enseña los números y guarda los que confirmas.",
       "grupo": "investigar",
       "prueba": "Lee esta captura de mis cifras."
+    },
+    {
+      "id": "rutinas",
+      "tipo": "incluida",
+      "nombre": "Rutinas solas",
+      "para": "Que tu Claude trabaje solo: te deja el radar de tu nicho, las ideas de tus comentarios y tus próximos días a la hora que elijas.",
+      "grupo": "investigar",
+      "prueba": "Prográmame las rutinas de Hazlo Viral."
     }
   ],
   "usos": [

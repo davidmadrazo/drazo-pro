@@ -274,6 +274,26 @@
         "Cuéntame qué significan mis estadísticas del mes.",
         "Dime a cuántos seguidores llega mi vídeo más visto."
       ]
+    },
+    "rutinas": {
+      "dispara": [
+        "Prográmame las rutinas de Hazlo Viral.",
+        "Quiero que mi Claude me prepare las ideas cada semana.",
+        "Activa mis rutinas.",
+        "Enciende mis rutinas de Hazlo Viral.",
+        "Quita mis rutinas.",
+        "¿Qué rutinas tengo?",
+        "Cambia la hora de mi rutina.",
+        "Que mi Claude me prepare el radar de mi nicho cada lunes.",
+        "Pon mis rutinas de Hazlo Viral en Cowork.",
+        "Monta mis rutinas con una tarea del sistema."
+      ],
+      "no_dispara": [
+        "Dime qué me toca hoy en mi ruta",
+        "Saca ideas con lo que me han comentado en este vídeo",
+        "Ayúdame a contestar a esta entrevista de mi negocio",
+        "Ponle día a este guion para el jueves"
+      ]
     }
   }
 }

@@ -96,6 +96,12 @@
       "para": "Si no conectas Instagram, tu Claude lee la captura de tus estadísticas, te enseña los números y guarda los que confirmas.",
       "grupo": "investigar",
       "prueba": "Lee esta captura de mis cifras."
+    },
+    "rutinas": {
+      "nombre": "Rutinas solas",
+      "para": "Que tu Claude trabaje solo: te deja el radar de tu nicho, las ideas de tus comentarios y tus próximos días a la hora que elijas.",
+      "grupo": "investigar",
+      "prueba": "Prográmame las rutinas de Hazlo Viral."
     }
   },
   "usos": [

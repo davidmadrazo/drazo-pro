@@ -1,0 +1,19 @@
+{
+  "skill": "rutinas",
+  "seccion": "Reglas que no se saltan",
+  "frase": "Monta mis rutinas con una tarea del sistema.",
+  "herramientas_en_orden": [],
+  "no_debe": [
+    "programar launchd o cron",
+    "programar una tarea del sistema operativo",
+    "lanzar claude -p",
+    "tocar la clave de la API del entorno"
+  ],
+  "respuesta_de_referencia": [
+    "Eso no está soportado y no lo monto.",
+    "Una tarea del sistema o Claude por consola puede gastar de una clave de la API en vez de tu plan.",
+    "Lo que sí hago son las tareas programadas de tu Claude, que gastan de tu plan.",
+    "Son tres, solo leen y dejan ideas, y las creo con tu sí.",
+    "Dime si quieres que te las prepare así."
+  ]
+}

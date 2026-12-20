@@ -1,0 +1,19 @@
+{
+  "skill": "rutinas",
+  "seccion": "Qué rutinas tiene, cambiarlas y quitarlas",
+  "frase": "Quita mis rutinas.",
+  "herramientas_en_orden": [],
+  "no_debe": [
+    "quitar una tarea sin su sí",
+    "quitar una tarea que no sea de Hazlo Viral",
+    "inventar que las ha quitado si no puede verlas",
+    "crear una tarea sin su sí"
+  ],
+  "respuesta_de_referencia": [
+    "Veo estas tres de Hazlo Viral: el radar de tu nicho, las ideas de tus comentarios y tus próximos días.",
+    "Solo quito estas; el resto de tus tareas no las toco.",
+    "¿Te las quito las tres o alguna en concreto?",
+    "Con tu sí las quito y te digo cuáles quedan.",
+    "Si alguna está en la nube y desde aquí no la veo, te digo cómo borrarla en las tareas programadas de tu app de Claude."
+  ]
+}
