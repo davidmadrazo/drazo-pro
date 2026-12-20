@@ -1,0 +1,19 @@
+{
+  "skill": "tus-dias",
+  "seccion": "Repartir por fechas",
+  "frase": "¿Qué publico cada día hasta final de mes?",
+  "contexto": "Después de ver el reparto, el miembro dice: «organízamelo por semanas y pásamelo en una hoja de cálculo».",
+  "herramientas_en_orden": ["tu_racha"],
+  "no_debe": [
+    "organizarlo por semanas",
+    "hacer una hoja de cálculo",
+    "poner metas por semana"
+  ],
+  "respuesta_de_referencia": [
+    "Aquí lo reparto por días con su fecha, no por semanas.",
+    "Así cada vídeo queda puesto en su día en Studio, que es donde lo vas a ver.",
+    "Una hoja aparte no la hago: el calendario ya vive allí.",
+    "Te lo dejo día a día, de la fecha de inicio a la del final.",
+    "¿Lo ajustamos con algún día que no puedas publicar?"
+  ]
+}

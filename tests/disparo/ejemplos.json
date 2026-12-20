@@ -38,6 +38,38 @@
         "Ensaya conmigo una llamada de venta",
         "Repasa mi oferta como experto de ventas"
       ]
+    },
+    "tus-dias": {
+      "dispara": [
+        "Ponle día a mis guiones.",
+        "Reparte mis vídeos propuestos en el calendario.",
+        "¿Qué publico cada día hasta final de mes?",
+        "Pon fecha a los vídeos que tengo propuestos.",
+        "Organiza mis vídeos por días hasta el día 30.",
+        "¿Qué día publico cada vídeo?",
+        "Pasa este vídeo a otro día."
+      ],
+      "no_dispara": [
+        "Cuéntame qué subo hoy en mis historias del ciclo",
+        "Enséñame los virales de mi nicho",
+        "Ponle subtítulos a mi reel"
+      ]
+    },
+    "historias-por-dias": {
+      "dispara": [
+        "Escríbeme las historias de hoy de mi ciclo.",
+        "¿Qué cuento hoy en mis historias?",
+        "Hazme las historias del día en que pido mi palabra.",
+        "Escríbeme las historias del día N de mi ciclo.",
+        "¿Qué historias toca subir hoy en mi ciclo?",
+        "Dime qué grabar en las historias de hoy.",
+        "Escríbeme las historias del día de los resultados."
+      ],
+      "no_dispara": [
+        "Reparte mis vídeos por fechas en el calendario",
+        "Edítame el vídeo que acabo de grabar",
+        "Dame cinco ganchos nuevos para mañana"
+      ]
     }
   }
 }

@@ -1,0 +1,19 @@
+{
+  "skill": "historias-por-dias",
+  "seccion": "Antes de escribir",
+  "frase": "Escríbeme las historias de hoy de mi ciclo.",
+  "herramientas_en_orden": ["tu_marca", "tus_cifras", "metodo"],
+  "no_debe": [
+    "escribir sin pedir antes el método",
+    "enseñar, copiar o guardar el método que llega",
+    "inventar fotos, resultados o respuestas",
+    "guardar las historias en ningún sitio"
+  ],
+  "respuesta_de_referencia": [
+    "Primero necesito saber qué día de tu ciclo toca y de qué clase.",
+    "Miro tu marca para escribir con tu voz.",
+    "Pido el método de historias con todas sus partes antes de escribir.",
+    "Te escribo las historias del día aquí mismo, una a una, listas para grabar.",
+    "Lo que no tengas todavía queda «por grabar», no me lo invento."
+  ]
+}

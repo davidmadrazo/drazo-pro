@@ -1,0 +1,19 @@
+{
+  "skill": "historias-por-dias",
+  "seccion": "Antes de escribir",
+  "frase": "Hazme las historias del día en que pido mi palabra.",
+  "contexto": "Es el día de la petición y la palabra no llega con el método ni con el encargo.",
+  "herramientas_en_orden": ["tu_marca", "tus_cifras", "metodo"],
+  "no_debe": [
+    "inventar una palabra",
+    "escribir la petición sin palabra",
+    "enseñar o guardar el método"
+  ],
+  "respuesta_de_referencia": [
+    "Es el día de la petición: en ese día pides tu palabra.",
+    "Tu palabra no me ha llegado, y no me la voy a inventar.",
+    "¿Cuál es la palabra que vas a pedir hoy?",
+    "Con ella escribo las historias con el método, abriendo con tu palabra.",
+    "Las dejo listas para grabar; lo que falte queda «por grabar»."
+  ]
+}
