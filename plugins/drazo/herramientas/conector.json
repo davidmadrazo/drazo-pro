@@ -23,6 +23,8 @@
     { "nombre": "poner_dia", "permiso": "escribir" },
     { "nombre": "guardar_nota", "permiso": "escribir" },
     { "nombre": "guardar_favorito", "permiso": "escribir" },
-    { "nombre": "quitar_favorito", "permiso": "escribir" }
+    { "nombre": "quitar_favorito", "permiso": "escribir" },
+    { "nombre": "tus_encargos", "permiso": "leer" },
+    { "nombre": "encargo_estado", "permiso": "escribir" }
   ]
 }

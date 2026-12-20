@@ -1,12 +1,10 @@
 {
   "esquema": 1,
   "nombre": "Drazo Pro",
-  "version": "0.20.0",
+  "version": "0.21.0",
   "publicado_el": "2026-12-20",
   "novedades": [
-    "Todos los efectos se piden igual, por su número: del E-01 al E-46.",
-    "Tu Claude pone día a tus vídeos y te escribe las historias de cada día.",
-    "Tu Claude te ayuda con tu estrategia y pone a prueba tus ideas antes de grabarlas."
+    "Al abrir Claude Code, Drazo mira si tienes encargos de Hazlo Viral y te avisa del primero."
   ],
   "skills": [
     {
