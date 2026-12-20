@@ -1,11 +1,11 @@
 {
   "esquema": 1,
   "nombre": "Drazo Pro",
-  "version": "0.25.0",
+  "version": "0.27.0",
   "publicado_el": "2026-12-20",
   "novedades": [
-    "Tu Claude te escribe la página de venta de tu oferta y la deja en una carpeta de tu ordenador.",
-    "Te escribe el guion del vídeo de tu página y te ayuda con la escalera de tu producto propio."
+    "Tu Claude te hace la estrategia entera y la pone al día si cambia tu negocio.",
+    "Te saca el informe de tu nicho comparado con otro y aprende cómo hablas, sin subir tus audios."
   ],
   "skills": [
     {
@@ -60,7 +60,7 @@
       "id": "tu-estrategia",
       "tipo": "incluida",
       "nombre": "Tu estrategia",
-      "para": "Decide de qué hablas: a quién le hablas, tus pilares, tus series y tus formatos, con tu marca y tus cifras.",
+      "para": "Decide de qué hablas con tu marca y tus cifras, mira qué funciona en tu nicho y deja escrito cómo hablas.",
       "grupo": "escribir",
       "prueba": "Hazme mi estrategia de contenido."
     },

@@ -5,7 +5,7 @@
       "url": "https://drazo.vercel.app/api/mcp",
       "headers": {
         "Authorization": "Bearer ${user_config.licencia}",
-        "X-Drazo-Plugin": "0.25.0",
+        "X-Drazo-Plugin": "0.27.0",
         "X-Drazo-Instalacion": "${user_config.instalacion}"
       },
       "timeout": 900000
@@ -14,7 +14,7 @@
       "type": "http",
       "url": "${user_config.conector}",
       "headers": {
-        "X-Drazo-Paquete": "0.25.0",
+        "X-Drazo-Paquete": "0.27.0",
         "X-Drazo-Sistema": "${user_config.sistema}"
       }
     }

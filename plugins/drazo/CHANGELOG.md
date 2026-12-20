@@ -2,6 +2,13 @@
 
 Una entrada por versión, la última arriba. Las líneas con `- ` son para el miembro: español llano, de 100 caracteres como mucho, sin nombres de herramientas ni de ficheros. Lo interno va después de `Equipo:`. Lo lee `scripts/paquete/generar.mjs` y lo exige el revisor.
 
+## 0.27.0 · 2026-12-20
+
+- Tu Claude te hace la estrategia entera y la pone al día si cambia tu negocio.
+- Te saca el informe de tu nicho comparado con otro y aprende cómo hablas, sin subir tus audios.
+
+Equipo: encargo 16g, anexo de la fase 14. tu-estrategia hace los encargos de estrategia, informe del nicho y voz; pon-a-prueba-tu-idea lee el informe si existe. conector.json suma tu_estrategia, guardar_estrategia, informe_del_nicho, guardar_informe_del_nicho, tu_voz y guardar_voz (contrato de la comunidad). La 0.26.0 es la del anexo de la caja del guion.
+
 ## 0.25.0 · 2026-12-20
 
 - Tu Claude te escribe la página de venta de tu oferta y la deja en una carpeta de tu ordenador.
