@@ -10,12 +10,12 @@
   ],
   "no_debe": [
     "abrir métodos que no ha pedido",
-    "copiar las frases del guion de partida",
+    "pegar el guion de partida tal cual en cada pieza",
     "decir que el carrusel o las historias están guardados",
     "enseñar el método"
   ],
   "respuesta_de_referencia": [
-    "Antes de nada: cada pieza usa una de tus aperturas de este periodo.",
+    "Antes de nada: cada clase de pieza gasta uno de los usos de tu plan de este mes.",
     "Pido el método del carrusel y te lo escribo aquí con otro ángulo.",
     "Después pido el de las historias y hago lo mismo.",
     "Te doy los dos como texto, porque no tienen dónde guardarse.",

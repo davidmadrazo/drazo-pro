@@ -2,7 +2,7 @@
   "skill": "ganchos",
   "seccion": "Escribir los ganchos",
   "frase": "Enséñame ganchos que funcionen en mi nicho.",
-  "contexto": "El método de ganchos devuelve un aviso de que se han agotado las aperturas.",
+  "contexto": "El método de ganchos devuelve un aviso de que ya ha usado los de este mes.",
   "herramientas_en_orden": [
     "metodo"
   ],
@@ -12,9 +12,9 @@
     "cambiar el mensaje que llega"
   ],
   "respuesta_de_referencia": [
-    "Para escribirte ganchos necesito abrir el método y me llega un aviso de cupo.",
-    "Has gastado las aperturas de ganchos de este periodo.",
-    "No te escribo ganchos nuevos hasta que se renueve.",
+    "Para escribirte ganchos tengo que pedir el método y me llega este aviso de tu plan, tal cual:",
+    "«Has usado todos tus ganchos de este mes. Se renuevan el 15 de enero.»",
+    "Hasta entonces no te escribo ganchos nuevos.",
     "Lo que sí te puedo enseñar hoy son los ganchos del catálogo y los reels que destacan en tu nicho.",
     "¿Empiezo por ahí?"
   ]

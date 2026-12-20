@@ -2,7 +2,7 @@
   "skill": "multiplica-tu-guion",
   "seccion": "Escribir cada pieza",
   "frase": "Saca más piezas de este guion.",
-  "contexto": "La primera pieza se ha escrito; al pedir el método de la segunda, llega un aviso de cupo.",
+  "contexto": "La primera pieza, un guion, ya está escrita; al pedir el método del carrusel llega un aviso de que ya ha usado los carruseles de este mes.",
   "herramientas_en_orden": [
     "metodo"
   ],
@@ -12,10 +12,10 @@
     "cambiar el mensaje que llega"
   ],
   "respuesta_de_referencia": [
-    "Para la segunda pieza me llega un aviso de cupo.",
-    "Has gastado las aperturas de este periodo para esa clase de pieza.",
-    "La primera pieza está hecha; esa no se pierde.",
-    "Las demás tendrán que esperar a que se renueve el periodo.",
-    "¿Quieres que te deje la primera lista para grabar?"
+    "Para el carrusel me llega este aviso de tu plan, tal cual:",
+    "«Has usado todos tus carruseles de este mes. Se renuevan el 15 de enero.»",
+    "El guion nuevo está hecho; ese no se pierde.",
+    "El carrusel tendrá que esperar a que se renueve.",
+    "¿Quieres que te guarde el guion en tus vídeos propuestos?"
   ]
 }
