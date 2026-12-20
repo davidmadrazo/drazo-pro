@@ -14,6 +14,8 @@ La skill del editor lo recuerda en su sección «Propiedad»; esta nota no conce
 | Anton, Caveat, Poppins, Inter, JetBrains Mono | Fuentes de las plantillas de vídeo | SIL OFL | `scripts/fuentes.txt`: salen de la carpeta `ofl/` de google/fonts, fijadas a un commit y con su SHA-256 | El paquete |
 | faster-whisper y el modelo large-v3-turbo | Transcribir en el ordenador | [SIN COMPROBAR] | Solo está nombrado en `scripts/requisitos-python.txt` y en `README.md` | El paquete (Python de Drazo) |
 | numpy, scipy, soundfile, opencv-python-headless, fonttools, librosa, Pillow | Audio e imagen de los motores | [SIN COMPROBAR] | `scripts/requisitos-python.txt` | El paquete (Python de Drazo) |
+| MediaPipe 1.5.0 | Recortar a la persona en el ordenador (pantalla partida, otro fondo, palabra detrás, notitas) | Apache 2.0 | PyPI, metadatos del paquete (licencia y clasificador), 20-dic-2026 | El motor recorte, la primera vez que hace falta |
+| Modelo selfie_multiclass_256x256 de MediaPipe | El modelo del recorte (16 MB, se baja una vez) | Apache 2.0 | Su ficha en Hugging Face (litert-community), enlazada desde la documentación de MediaPipe de Google, 20-dic-2026 | El motor recorte, la primera vez que recorta |
 | playwright-core | Renderizar con el Chrome instalado | [SIN COMPROBAR] | `skills/drazo/SKILL.md`, «En este ordenador» | El paquete |
 | HyperFrames | Motor con el que se montan los vídeos | **Por confirmar:** su repositorio no declara licencia según el plan del tramo 4 | Sin comprobar aquí | El paquete |
 | Tesseract (de Mirage) | Opcional: motor de animación | **Por confirmar:** se rige por las condiciones de uso de Mirage, que acepta quien lo instala | `README.md`, «Qué se instala» | El miembro, si lo pide |
