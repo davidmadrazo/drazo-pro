@@ -2,6 +2,13 @@
 
 Una entrada por versión, la última arriba. Las líneas con `- ` son para el miembro: español llano, de 100 caracteres como mucho, sin nombres de herramientas ni de ficheros. Lo interno va después de `Equipo:`. Lo lee `scripts/paquete/generar.mjs` y lo exige el revisor.
 
+## 0.26.0 · 2026-12-20
+
+- Tu Claude hace los encargos de la caja de guiones: guion, variantes, más piezas y guion por enlace.
+- De un vídeo ajeno coge solo la forma, nunca sus frases; si no lo puede leer, te pide el texto.
+
+Equipo: anexo de la fase 12 de la comunidad al encargo 16f. Sección «Si viene de un encargo» en guion-de-reel, ganchos, multiplica-tu-guion y revisa-mi-guion, con tus_encargos y encargo_estado (ya estaban en conector.json) y tus_cifras en multiplica-tu-guion. Una frase de encargo en las tres primeras. Una línea en el hub para repartir los encargos por su origen. leer_guion no está registrada en el conector todavía: las skills piden que pegue el guion si no la tienen. La 0.27.0 es la del anexo de estrategia.
+
 ## 0.25.0 · 2026-12-20
 
 - Tu Claude te escribe la página de venta de tu oferta y la deja en una carpeta de tu ordenador.

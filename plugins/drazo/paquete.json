@@ -1,11 +1,11 @@
 {
   "esquema": 1,
   "nombre": "Drazo Pro",
-  "version": "0.25.0",
+  "version": "0.26.0",
   "publicado_el": "2026-12-20",
   "novedades": [
-    "Tu Claude te escribe la página de venta de tu oferta y la deja en una carpeta de tu ordenador.",
-    "Te escribe el guion del vídeo de tu página y te ayuda con la escalera de tu producto propio."
+    "Tu Claude hace los encargos de la caja de guiones: guion, variantes, más piezas y guion por enlace.",
+    "De un vídeo ajeno coge solo la forma, nunca sus frases; si no lo puede leer, te pide el texto."
   ],
   "skills": [
     {
