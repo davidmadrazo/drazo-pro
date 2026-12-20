@@ -2,6 +2,14 @@
 
 Una entrada por versión, la última arriba. Las líneas con `- ` son para el miembro: español llano, de 100 caracteres como mucho, sin nombres de herramientas ni de ficheros. Lo interno va después de `Equipo:`. Lo lee `scripts/paquete/generar.mjs` y lo exige el revisor.
 
+## 0.16.0 · 2026-12-20
+
+- Ya puedes montar vídeos de YouTube en horizontal, con el mismo estilo que tus reels.
+- Drazo te prepara la miniatura, el título y los capítulos de cada vídeo de YouTube.
+- Puedes pedir una pizarra dibujada a rotulador para explicar una idea.
+
+Equipo: lienzo horizontal en el servidor (d046), motores en 1920x1080, motor youtube (miniaturas, capítulos, pizarra) y fase empaque (encargo 18d). Sin cambios para los reels.
+
 ## 0.15.0 · 2026-12-20
 
 - Pide un efecto por su número (del E-42 al E-46) y Claude lo pone siguiendo tu mano o una pared.

@@ -17,7 +17,7 @@ El método de edición vive en el servidor de Drazo y llega por sus herramientas
 | `drazo_onboarding` | Conocer al usuario y su estilo antes del primer vídeo, o rehacerlo |
 | `drazo_marca` | Guardar o cambiar sus colores, letras y estilo |
 | `drazo_marca_visual` | Su marca visual: subir su logo (un PNG), proponerle direcciones visuales con su muestra y guardar la que elija con su kit |
-| `drazo_empezar` | Abrir el proyecto de un vídeo y recibir su plan de trabajo |
+| `drazo_empezar` | Abrir el proyecto de un vídeo (reel, historia o vídeo de YouTube) y recibir su plan de trabajo |
 | `drazo_guia` | Instrucciones de la fase en curso |
 | `drazo_motor` | El comando que instala en este ordenador el motor o script que toque (también para leer un enlace: ver «Cuando el usuario pide leer un enlace o un audio»; y para un efecto por su número: ver «Cuando pide un efecto por su número») |
 | `drazo_direccion` | La dirección del vídeo a partir de la transcripción y las notas |
@@ -27,6 +27,12 @@ El método de edición vive en el servidor de Drazo y llega por sus herramientas
 | `drazo_carrusel` | Carruseles de Instagram con su marca: comprueba el texto que has escrito y prepara el motor que dibuja los PNG en este ordenador (ver «Cuando el usuario pide un carrusel») |
 | `drazo_marcas` | Solo con una cuenta de varias marcas: lista sus marcas y lo que le queda a cada una (ver «Cuenta con varias marcas») |
 | `drazo_encargo`, `drazo_entregar` | Solo las usan los ayudantes de Drazo (ver «Cuando `drazo_estado` dice `direccion: "cliente"`»); tú no las llamas |
+
+## Cuando el vídeo es para YouTube
+
+Un vídeo de YouTube es horizontal (1920x1080) y se monta como un reel más: cuenta en el plan del mes como un reel. Si el usuario dice «para YouTube», «horizontal» o «vídeo largo», no preguntes más y abre el proyecto con `drazo_empezar` con `formato` «reel» y `lienzo` «horizontal». Una historia no puede ser horizontal: si lo pide, dile que las historias son verticales y ofrécele un reel o un vídeo de YouTube. Si Drazo contesta que los vídeos de YouTube se montan desde el plan completo, cuéntaselo tal cual y para.
+
+Todo lo demás sigue igual: lo que devuelvan las herramientas, en su orden. Además, con el vídeo ya montado y aprobado, pide `drazo_guia` con la fase `empaque`: el título y la miniatura (de una a tres propuestas) y los capítulos de la descripción, con el motor `youtube` (`drazo_motor`). Enséñale la hoja de miniaturas y deja que elija. Drazo no sube nada a YouTube: lo sube él desde su cuenta. Si el usuario quiere explicar algo dibujado a rotulador dentro del vídeo, también lo hace ese motor (la pizarra).
 
 ## Cuando el usuario saluda o quiere configurar su marca
 
