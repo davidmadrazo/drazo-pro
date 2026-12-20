@@ -1,12 +1,11 @@
 {
   "esquema": 1,
   "nombre": "Drazo Pro",
-  "version": "0.14.0",
-  "publicado_el": "2026-12-19",
+  "version": "0.19.0",
+  "publicado_el": "2026-12-20",
   "novedades": [
-    "Una sola instalación para el editor de vídeo y para Hazlo Viral.",
-    "Tu Claude lee tu ruta, tu racha y tu semana sin que abras Studio.",
-    "Para actualizar, dile a tu Claude «Actualiza el paquete de Hazlo Viral a la última versión»."
+    "Haz capturas de una web o de una app, con lo privado tapado, para meterlas en tu vídeo.",
+    "Tus carruseles pueden usar un estilo guardado en un fichero: cambia cómo se ven, no lo que dicen."
   ],
   "skills": [
     {
