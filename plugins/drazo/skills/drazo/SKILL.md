@@ -164,6 +164,17 @@ Si una entrada falla, cuéntale el `mensaje` de la herramienta con sus palabras 
 
 ## Cuando pide un efecto por su número
 
+Con «ponle el efecto E-22», «quiero el E-23 en este tramo» o cualquier otro número. Cada tramo de números lo hace un motor, en este ordenador:
+
+| Números | Qué son | Motor |
+|---|---|---|
+| E-01 a E-20 | Escenas y transiciones del montaje | `efectos` |
+| E-21 a E-23 | La persona recortada: otro fondo, una palabra detrás y notitas alrededor | `persona` (con `recorte`) |
+| E-24 a E-41 | Los reels sin grabar | el suyo, según su ficha |
+| E-42 a E-46 | Los que siguen la mano, un objeto o una pared | `seguimiento` y `anclar` |
+
+Hay que tener un vídeo abierto con su proyecto y su `proyecto_id`; si no, empieza por «Cuando el usuario pide editar un vídeo». Pide el motor de ese tramo con `drazo_motor` (con el `proyecto_id` del vídeo), ejecuta el comando tal cual y mira la ficha con su orden `ver E-nn`: dice qué se ve, qué necesita y cómo se pide. Enséñale el número, el nombre y qué se ve; nunca los nombres internos. Si ese motor dice que el número no es suyo o no está, díselo con sus palabras. Los pasos de cada tramo están abajo; si los de un tramo dicen otra cosa (por ejemplo, del E-01 al E-20 también se ponen en un vídeo ya entregado), mandan los suyos.
+
 ### E-01 a E-20 (motor `efectos`)
 
 Con «Drazo, ponle el efecto E-07 a mi vídeo en la frase «…»», «ponle el E-12», «¿qué efectos con número hay?» o cualquier frase con un número del E-01 al E-20. Son veinte efectos (animaciones y transiciones) que van encima de su vídeo en un segundo concreto; los hace el motor `efectos`, en este ordenador.
@@ -176,6 +187,10 @@ Con «Drazo, ponle el efecto E-07 a mi vídeo en la frase «…»», «ponle el 
 6. **Entregarlo**: como cualquier cambio pequeño, el vídeo nuevo en `videos/` y `drazo_informe` con el paso `animaciones` (o `transiciones` en el E-01, E-02, E-03, E-19 y E-20, o `subtitulos` en el E-04) en estado `aplicado`. El `momento` (dónde va y por qué) solo se manda con el paso `animaciones` (y con `titulos`, que aquí no se usa): en `transiciones` o `subtitulos` el servidor lo rechaza. Dile en una línea qué efecto le has puesto y en qué frase, y que puede quitarlo.
 
 Como mucho tres efectos por vídeo y cada uno con un motivo en lo que dice; si pide más, díselo y que elija. No inventes efectos que no estén en la lista ni los hagas a mano sin el motor.
+
+### E-21 a E-23 (motor `persona`, con `recorte`)
+
+Para E-21 a E-23: `node motores/persona/persona.mjs ver E-nn`, pide también el motor `recorte` y sigue con «Cuando pide pantalla partida, notitas o un fondo de color liso», porque todos necesitan a la persona en la toma.
 
 ### E-42 a E-46 (motores `seguimiento` y `anclar`)
 
@@ -190,6 +205,19 @@ Con «ponle el efecto E-43», «quiero el E-45 en este tramo» o cualquier núme
 7. **Una muestra** si la pide: `node motores/anclar/anclar.mjs muestra E-nn --salida muestra.mp4` (un render cada vez).
 
 El efecto sigue lo que hay y no lo corrige: si tiembla o se pierde, se ve. Nada de esto sube vídeo ni seguimientos a ningún sitio.
+
+## Cuando pide pantalla partida, notitas o un fondo de color liso
+
+Con «pantalla partida», «ponme notitas alrededor», «ponme sobre otro fondo» o «una palabra detrás de mí». La pantalla partida se pide por su nombre (no tiene número); las notitas son el E-23, el otro fondo el E-21 y la palabra detrás el E-22.
+
+1. **Lo primero, mirar la toma**: abre la hoja de fotogramas de la toma y comprueba que sale una persona y se le ve la cara. Si no, dile en una línea que estos efectos necesitan que salga alguien y para.
+2. **El tramo**: elige con él los segundos (de las palabras con tiempos del vídeo). Por defecto, un tramo, no el vídeo entero.
+3. **Poner**: `node motores/persona/persona.mjs poner <E-nn o partida> --t <segundo>` con lo que pida (`--frase`, `--fotos`, `--param`). Si dice qué falta o qué no cabe, cuéntaselo con sus palabras y propón lo que diga el motor (dos líneas, una palabra menos, una notita menos).
+4. **El recorte, solo donde haga falta**: si `poner` dice que falta el recorte, te da el comando exacto y cuánto va a tardar. **Dile cuánto tarda antes de lanzarlo** y, si es más de un tramo corto, espera su sí. Lánzalo, mira el recorte en tres fotogramas (la cara, el pelo y las manos en movimiento) y, si está bien, repite el `poner`. El mismo tramo no se recorta dos veces.
+5. **Mirar antes de renderizar**: monta, comprueba y saca los fotogramas que diga `poner`; en `metodo/fases/escenas.md` está «La persona recortada». La cara nunca se tapa; como mucho tres efectos con número por vídeo, y nunca dos a la vez. Si avisa de que se mueve mucho, díselo: las notitas se quedan quietas.
+6. **Una muestra** si la pide: `node motores/persona/persona.mjs muestra <E-nn o partida> --salida muestra.mp4` (un render cada vez).
+
+Nada de esto sube vídeo a ningún sitio: el recorte se hace en este ordenador.
 
 ## Cuando el usuario pide un carrusel
 

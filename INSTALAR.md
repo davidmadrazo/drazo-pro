@@ -78,7 +78,7 @@ Di algo como: «Ahora conecto Drazo con tu Claude, guardo tu clave y preparo est
 
 `$PWD` es la carpeta de esta conversación: la que el usuario eligió para Drazo.
 
-El paso `registrar` deja además permitidas en los ajustes del usuario las herramientas de Drazo (`permissions.allow`, sin tocar sus otras reglas, con copia de seguridad). El plugin (0.16.0) trae dos ayudantes internos, `drazo-director` y `drazo-revisor`, que Claude lanza solo cuando hace falta: no hay nada que configurar. El plugin lleva ahora también Hazlo Viral: tu ruta, tu racha, tu semana y el método; la primera vez, Claude Code te pide entrar con tu cuenta de Hazlo Viral. El instalador pasa además el sistema (`mac` o `windows`) al instalar el plugin.
+El paso `registrar` deja además permitidas en los ajustes del usuario las herramientas de Drazo (`permissions.allow`, sin tocar sus otras reglas, con copia de seguridad). El plugin (0.17.0) trae dos ayudantes internos, `drazo-director` y `drazo-revisor`, que Claude lanza solo cuando hace falta: no hay nada que configurar. El plugin lleva ahora también Hazlo Viral: tu ruta, tu racha, tu semana y el método; la primera vez, Claude Code te pide entrar con tu cuenta de Hazlo Viral. El instalador pasa además el sistema (`mac` o `windows`) al instalar el plugin.
 
 Comprobación: `-> [registrar] ok: registrado y descargado`, y en esta carpeta, `videos` y `CLAUDE.md`. Si los ajustes no son JSON válido, el instalador no los toca: díselo al usuario y ofrécele el soporte.
 

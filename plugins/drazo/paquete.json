@@ -1,12 +1,12 @@
 {
   "esquema": 1,
   "nombre": "Drazo Pro",
-  "version": "0.16.0",
+  "version": "0.17.0",
   "publicado_el": "2026-12-20",
   "novedades": [
-    "Ya puedes montar vídeos de YouTube en horizontal, con el mismo estilo que tus reels.",
-    "Drazo te prepara la miniatura, el título y los capítulos de cada vídeo de YouTube.",
-    "Puedes pedir una pizarra dibujada a rotulador para explicar una idea."
+    "Pantalla partida: arriba lo que enseñas y abajo tú, con tu cabeza asomando si quieres.",
+    "Notitas alrededor de ti que nunca te tapan la cara (E-23).",
+    "Tú sobre otro fondo (E-21) y una palabra detrás de ti (E-22)."
   ],
   "skills": [
     {
