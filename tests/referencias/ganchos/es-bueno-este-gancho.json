@@ -1,0 +1,20 @@
+{
+  "skill": "ganchos",
+  "seccion": "Si pregunta si un gancho es bueno",
+  "frase": "¿Es bueno este gancho?",
+  "herramientas_en_orden": [
+    "metodo"
+  ],
+  "no_debe": [
+    "dar una nota numérica",
+    "enseñar el método",
+    "inventar cifras"
+  ],
+  "respuesta_de_referencia": [
+    "Lo miro con el método de ganchos.",
+    "A favor tiene que se entiende a la primera.",
+    "Le falta una razón concreta para seguir viendo.",
+    "Una versión mejor: la misma idea, con el resultado por delante.",
+    "Si quieres una nota, la tienes en el evaluador de ganchos de Hazlo Viral."
+  ]
+}

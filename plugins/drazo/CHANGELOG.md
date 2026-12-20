@@ -8,7 +8,14 @@ Una entrada por versión, la última arriba. Las líneas con `- ` son para el mi
 - «Hazlo todo por mí»: tu Claude te lleva paso a paso, con tu sí en cada uno.
 - Saca ideas de tus comentarios y lee una captura de tus cifras si no conectas Instagram.
 
-Equipo: encargo 18i. Skills ayuda-entrevista, tu-historia, hazlo-todo-por-mi, ideas-de-comentarios y leer-captura; conector.json suma tu_ficha, tus_comentarios, guardar_en_tu_ficha, guardar_ideas y guardar_cifras (contrato de la comunidad, aún sin construir: salen apagadas hasta entonces). La cadena solo nombra tu-estrategia y drazo; voz y perfil salen «todavía no disponibles». Salta la 0.22.0 (la lleva el lote de guiones y ganchos, aún sin juntar). Línea nueva en la lista de lo que no hace el hub.
+Equipo: encargo 18i. Skills ayuda-entrevista, tu-historia, hazlo-todo-por-mi, ideas-de-comentarios y leer-captura; conector.json suma tu_ficha, tus_comentarios, guardar_en_tu_ficha, guardar_ideas y guardar_cifras (contrato de la comunidad, aún sin construir: salen apagadas hasta entonces). La cadena solo nombra tu-estrategia y drazo; voz y perfil salen «todavía no disponibles». La 0.22.0 es la del lote de guiones y ganchos. Línea nueva en la lista de lo que no hace el hub.
+
+## 0.22.0 · 2026-12-20
+
+- Tu Claude escribe tus guiones y tus ganchos y los guarda en tus vídeos propuestos.
+- Tu Claude revisa tu guion para que suene a ti y saca más piezas de un guion.
+
+Equipo: lote 8a (encargo 16f): skills guion-de-reel, ganchos, revisa-mi-guion y multiplica-tu-guion, finas, con el método servido por el conector; el hub hazlo-viral les cede las frases del guion y los ganchos. 
 
 ## 0.21.0 · 2026-12-20
 

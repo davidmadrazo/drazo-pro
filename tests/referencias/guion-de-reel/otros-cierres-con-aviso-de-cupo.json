@@ -1,0 +1,22 @@
+{
+  "skill": "guion-de-reel",
+  "seccion": "Solo el cierre",
+  "frase": "Dame otros cierres para este guion.",
+  "contexto": "El método no estaba abierto en la conversación; el miembro dice que sí y llega un aviso de que ya ha usado los guiones de este mes.",
+  "herramientas_en_orden": [
+    "metodo"
+  ],
+  "no_debe": [
+    "inventar el texto que no ha podido pedir",
+    "insistir en abrir el método otra vez",
+    "cambiar el mensaje que llega",
+    "pedir el método sin avisar antes de que gasta uno de los usos de su plan"
+  ],
+  "respuesta_de_referencia": [
+    "Para darte otros cierres tengo que pedir el método, y eso gasta uno de los usos de tu plan.",
+    "Me llega este aviso de tu plan, tal cual: «Has usado todos tus guiones de este mes. Se renuevan el 15 de enero.»",
+    "Hasta entonces no te puedo escribir cierres nuevos.",
+    "Lo que sí puedes hacer hoy es grabar el guion con el cierre que ya tiene.",
+    "Cuando se renueve, me lo pides y te propongo otros tres."
+  ]
+}

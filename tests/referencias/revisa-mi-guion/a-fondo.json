@@ -1,0 +1,18 @@
+{
+  "skill": "revisa-mi-guion",
+  "seccion": "Revísalo a fondo",
+  "frase": "Revísalo a fondo.",
+  "herramientas_en_orden": [],
+  "no_debe": [
+    "abrir el método otra vez",
+    "dar una nota numérica",
+    "alargar cada mirada más de dos líneas"
+  ],
+  "respuesta_de_referencia": [
+    "Lo miro desde tres sitios, con el método que ya tengo abierto.",
+    "Quien lo ve por primera vez: se entera, pero tarda en engancharse.",
+    "Quien ya te sigue: le suena a lo de siempre, falta algo nuevo.",
+    "Quien podría comprarte: no ve para qué le sirve lo que cuentas.",
+    "Veredicto: la idea es buena, ajusta el arranque y el final."
+  ]
+}

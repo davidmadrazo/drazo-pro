@@ -1,6 +1,30 @@
 {
   "nota": "Única fuente de lo que el miembro ve de cada skill. paquete.json se genera de aquí y del registro de cambios: node scripts/paquete/generar.mjs. Grupos: escribir, editar, investigar, vender.",
   "skills": {
+    "guion-de-reel": {
+      "nombre": "Guion de reel",
+      "para": "Tu Claude te escribe el guion de un reel con el método de Hazlo Viral y lo guarda en tus vídeos propuestos.",
+      "grupo": "escribir",
+      "prueba": "Escríbeme el guion de mi vídeo de hoy."
+    },
+    "ganchos": {
+      "nombre": "Ganchos",
+      "para": "Ganchos para tu próximo vídeo, con ejemplos reales de tu nicho, y tu Claude te dice qué mejorar en los que ya tienes.",
+      "grupo": "escribir",
+      "prueba": "Dame 5 ganchos para mi próximo vídeo."
+    },
+    "revisa-mi-guion": {
+      "nombre": "Revisa mi guion",
+      "para": "Revisa tu guion, le quita el tono de IA y lo deja en tu voz, con lo que ha cambiado a la vista.",
+      "grupo": "escribir",
+      "prueba": "Revisa mi guion."
+    },
+    "multiplica-tu-guion": {
+      "nombre": "Multiplica tu guion",
+      "para": "Saca de un guion tuyo otros guiones con otro ángulo, un carrusel o unas historias.",
+      "grupo": "escribir",
+      "prueba": "Saca más piezas de este guion."
+    },
     "drazo": {
       "nombre": "Drazo",
       "para": "Edita tus vídeos con el método de Drazo: cortes, subtítulos con tu estilo, sonido y render.",
