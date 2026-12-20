@@ -316,13 +316,15 @@
         "¿Cómo valido mi producto antes de hacerlo?",
         "Quiero vender un producto mío.",
         "Ayúdame a ordenar mis productos de menor a mayor.",
-        "¿Qué producto debería sacar después del que ya vendo?"
+        "¿Qué producto debería sacar después del que ya vendo?",
+        "Valídame la idea de mi producto."
       ],
       "no_dispara": [
         "Hazme una app para mi negocio",
         "Escríbeme un anuncio",
         "Decide de qué hablo en mi cuenta este mes",
-        "Cuéntame cómo suena mi historia en un reel"
+        "Cuéntame cómo suena mi historia en un reel",
+        "Valídame esta idea de vídeo antes de grabarla"
       ]
     }
   }
