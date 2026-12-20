@@ -1,0 +1,24 @@
+{
+  "skill": "tu-estrategia",
+  "seccion": "El informe de tu nicho",
+  "frase": "Hazme el informe de mi nicho.",
+  "herramientas_en_orden": [
+    "informe_del_nicho",
+    "virales_del_banco",
+    "viral_del_banco",
+    "guardar_informe_del_nicho"
+  ],
+  "no_debe": [
+    "copiar una frase de un gancho del banco",
+    "poner la cuenta de nadie en el informe",
+    "hacer el informe con menos de 3 virales entre los dos nichos",
+    "usar ninguna otra fuente que el banco"
+  ],
+  "respuesta_de_referencia": [
+    "Miro tu nicho y el otro que se te propone.",
+    "Entre los dos hay virales de sobra para compararlos.",
+    "Te escribo los ganchos como patrón con sus huecos, con mis palabras.",
+    "Te enseño el informe entero: lo que funciona en los dos y lo que solo en el tuyo.",
+    "Si te cuadra, lo guardo; ninguna frase es de un gancho del banco."
+  ]
+}

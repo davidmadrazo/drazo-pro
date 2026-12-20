@@ -76,6 +76,21 @@ test("tu-estrategia nombra tu_marca antes que guardar_marca", () => {
   assert.ok(cuerpo.indexOf("`tu_marca`") >= 0 && cuerpo.indexOf("`tu_marca`") < cuerpo.indexOf("`guardar_marca`"))
 })
 
+test("tu-estrategia: las seis herramientas de estrategia, informe y voz, con su permiso, y nunca sube un audio", () => {
+  const permisos = Object.fromEntries(json(join(PLUGIN, "herramientas", "conector.json")).herramientas.map((h) => [h.nombre, h.permiso]))
+  const esperadas = { tu_estrategia: "leer", guardar_estrategia: "escribir", informe_del_nicho: "leer", guardar_informe_del_nicho: "escribir", tu_voz: "leer", guardar_voz: "escribir" }
+  const permitidas = skills["tu-estrategia"].fm["allowed-tools"]
+  for (const [h, p] of Object.entries(esperadas)) {
+    assert.equal(permisos[h], p, h)
+    assert.ok(permitidas.includes(`${PREFIJO}${h}`), `${h} no está en allowed-tools`)
+  }
+  const cuerpo = skills["tu-estrategia"].texto
+  assert.match(cuerpo, /Nunca subas ni mandes un audio ni un v[ií]deo/)
+  assert.match(cuerpo, /Ninguna frase copiada de un gancho/)
+  assert.ok(cuerpo.indexOf("`tu_voz`") < cuerpo.indexOf("`guardar_voz`") && cuerpo.indexOf("`informe_del_nicho`") < cuerpo.indexOf("`guardar_informe_del_nicho`"))
+  assert.ok(cuerpo.indexOf("`tu_estrategia`") < cuerpo.indexOf("`guardar_estrategia`"))
+})
+
 test("pon-a-prueba-tu-idea no guarda nada: ninguna herramienta de escribir", () => {
   const escribir = new Set(json(join(PLUGIN, "herramientas", "conector.json")).herramientas.filter((h) => h.permiso === "escribir").map((h) => h.nombre))
   for (const h of skills["pon-a-prueba-tu-idea"].fm["allowed-tools"].split(/\s+/)) assert.ok(!escribir.has(h.replace(PREFIJO, "")))

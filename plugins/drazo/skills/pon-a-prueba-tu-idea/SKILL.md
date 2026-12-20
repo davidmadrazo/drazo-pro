@@ -2,7 +2,7 @@
 name: pon-a-prueba-tu-idea
 description: Pon a prueba una idea de vídeo o de serie dentro de Claude antes de grabarla. Úsala cuando la persona quiera saber si una idea que ya tiene merece la pena, que se la discutan o la mejoren antes de grabarla. La juzga desde tres miradas con el método de ideas y da un veredicto sin nota numérica. No escribe el guion y no guarda nada.
 when_to_use: Frases como «Pon a prueba esta idea antes de grabarla.», «Hazle de abogado del diablo a mi idea de vídeo.», «¿Merece la pena esta idea de vídeo?», «¿Esta idea de serie tiene recorrido?», «Dime qué le falla a esta idea antes de grabar.», «¿Qué te parece esta idea?», «¿Funcionaría un vídeo sobre esto?», «Valídame esta idea.» o «¿Grabo esta idea o la cambio?»
-allowed-tools: mcp__plugin_drazo_hazlo-viral__tu_marca mcp__plugin_drazo_hazlo-viral__virales_del_banco mcp__plugin_drazo_hazlo-viral__metodo
+allowed-tools: mcp__plugin_drazo_hazlo-viral__tu_marca mcp__plugin_drazo_hazlo-viral__virales_del_banco mcp__plugin_drazo_hazlo-viral__informe_del_nicho mcp__plugin_drazo_hazlo-viral__metodo
 ---
 
 # Pon a prueba tu idea
@@ -25,7 +25,7 @@ Si no te la ha dado, pídele la idea. Lo que falte (si es de un vídeo o de una 
 
 ## Con qué la comparas
 
-Llama a `tu_marca` para saber quién es y qué cuenta. Si es una idea de vídeo de su nicho, mira con `virales_del_banco` si algo parecido ya ha funcionado, con sus cifras tal como vienen y sin inventar ninguna. Si quiere abrir uno de ellos, que te lo pida aparte.
+Llama a `tu_marca` para saber quién es y qué cuenta. Si es una idea de vídeo de su nicho, mira con `virales_del_banco` si algo parecido ya ha funcionado, con sus cifras tal como vienen y sin inventar ninguna. Si quiere abrir uno de ellos, que te lo pida aparte. Si ya tiene hecho el informe de su nicho (`informe_del_nicho`), úsalo también: mira si la idea va con lo que ahí se dice que funciona o contra ello, citándolo tal cual y sin añadir nada. Si no tiene informe, sigue sin él y no se lo pidas aquí.
 
 ## El método
 
