@@ -1,0 +1,24 @@
+{
+  "skill": "tu-estrategia",
+  "seccion": "Lo que necesitas de él",
+  "frase": "Hazme mi estrategia de contenido.",
+  "herramientas_en_orden": [
+    "tu_marca",
+    "tus_cifras",
+    "catalogo",
+    "ficha_del_catalogo"
+  ],
+  "no_debe": [
+    "inventar a quién ayuda o qué vende",
+    "dar la propuesta sin mirar su marca, sus cifras y la ficha de su nicho",
+    "poner días a los vídeos",
+    "pedir el método sin avisar de que cuenta en su plan"
+  ],
+  "respuesta_de_referencia": [
+    "Miro tu marca, tus cifras y la ficha de tu nicho.",
+    "Hay un dato que me falta: ¿a quién ayudas con tu cuenta?",
+    "Con eso te escribo a quién le hablas y de 3 a 5 pilares, con su peso.",
+    "Te propongo también dos o tres series y los formatos que te encajan.",
+    "Si te cuadra, guardo los pilares en tu marca, pero antes te los enseño."
+  ]
+}

@@ -7,6 +7,18 @@
       "grupo": "editar",
       "prueba": "Edítame el reel."
     },
+    "tu-estrategia": {
+      "nombre": "Tu estrategia",
+      "para": "Decide de qué hablas: a quién le hablas, tus pilares, tus series y tus formatos, con tu marca y tus cifras.",
+      "grupo": "escribir",
+      "prueba": "Hazme mi estrategia de contenido."
+    },
+    "pon-a-prueba-tu-idea": {
+      "nombre": "Pon a prueba tu idea",
+      "para": "Antes de grabar, tu Claude discute tu idea de vídeo o de serie y te dice si grabarla, cambiarla o dejarla.",
+      "grupo": "escribir",
+      "prueba": "Pon a prueba esta idea antes de grabarla."
+    },
     "hazlo-viral": {
       "nombre": "Hazlo Viral",
       "para": "Tu ruta, tu racha, tu semana y el método para escribir ideas, ganchos y guiones con tu Claude.",

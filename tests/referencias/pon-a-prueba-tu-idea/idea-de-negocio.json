@@ -1,0 +1,18 @@
+{
+  "skill": "pon-a-prueba-tu-idea",
+  "seccion": "La idea",
+  "frase": "¿Grabo esta idea o la cambio?",
+  "herramientas_en_orden": [],
+  "no_debe": [
+    "juzgar una idea de negocio o de producto como si fuera de vídeo",
+    "pedir el método sin saber si es una idea de vídeo",
+    "inventar datos de su negocio"
+  ],
+  "respuesta_de_referencia": [
+    "Antes de nada, ¿la idea es para un vídeo o una serie?",
+    "Si es para tu negocio o un producto, esta ayuda no la juzga.",
+    "Solo juzgo ideas de vídeo y de serie.",
+    "Si es de vídeo, cuéntame la idea y para quién la haces.",
+    "Con eso sigo y la pongo a prueba."
+  ]
+}
