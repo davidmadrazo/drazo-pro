@@ -1,12 +1,12 @@
 {
   "esquema": 1,
   "nombre": "Drazo Pro",
-  "version": "0.14.0",
-  "publicado_el": "2026-12-19",
+  "version": "0.18.0",
+  "publicado_el": "2026-12-20",
   "novedades": [
-    "Una sola instalación para el editor de vídeo y para Hazlo Viral.",
-    "Tu Claude lee tu ruta, tu racha y tu semana sin que abras Studio.",
-    "Para actualizar, dile a tu Claude «Actualiza el paquete de Hazlo Viral a la última versión»."
+    "Reels sin grabarte: grabas solo tu voz y Drazo monta el reel con tu personaje.",
+    "Crea tu personaje eligiendo su pelo, su ropa y su cara, y mira su hoja antes de darlo por bueno.",
+    "Los reels sin grabar son gratis y no cuentan en tu plan de vídeos."
   ],
   "skills": [
     {

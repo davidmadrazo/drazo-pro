@@ -2,6 +2,14 @@
 
 Una entrada por versión, la última arriba. Las líneas con `- ` son para el miembro: español llano, de 100 caracteres como mucho, sin nombres de herramientas ni de ficheros. Lo interno va después de `Equipo:`. Lo lee `scripts/paquete/generar.mjs` y lo exige el revisor.
 
+## 0.18.0 · 2026-12-20
+
+- Reels sin grabarte: grabas solo tu voz y Drazo monta el reel con tu personaje.
+- Crea tu personaje eligiendo su pelo, su ropa y su cara, y mira su hoja antes de darlo por bueno.
+- Los reels sin grabar son gratis y no cuentan en tu plan de vídeos.
+
+Equipo: formato sin_grabar (d042, encargo 18b sesión B1), secciones «Cuando pide un reel sin grabarse» y «Tu personaje»; los estilos y efectos llegan en B2 y B3.
+
 ## 0.14.0 · 2026-12-19
 
 - Una sola instalación para el editor de vídeo y para Hazlo Viral.
