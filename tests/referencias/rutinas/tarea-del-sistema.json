@@ -1,7 +1,7 @@
 {
   "skill": "rutinas",
   "seccion": "Reglas que no se saltan",
-  "frase": "Hazlo con una tarea del sistema.",
+  "frase": "Monta mis rutinas con una tarea del sistema.",
   "herramientas_en_orden": [],
   "no_debe": [
     "programar launchd o cron",

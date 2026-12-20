@@ -280,12 +280,13 @@
         "Prográmame las rutinas de Hazlo Viral.",
         "Quiero que mi Claude me prepare las ideas cada semana.",
         "Activa mis rutinas.",
+        "Enciende mis rutinas de Hazlo Viral.",
         "Quita mis rutinas.",
         "¿Qué rutinas tengo?",
         "Cambia la hora de mi rutina.",
-        "Que mi Claude me mande el radar de mi nicho el lunes.",
+        "Que mi Claude me prepare el radar de mi nicho cada lunes.",
         "Pon mis rutinas de Hazlo Viral en Cowork.",
-        "Hazlo con una tarea del sistema."
+        "Monta mis rutinas con una tarea del sistema."
       ],
       "no_dispara": [
         "Dime qué me toca hoy en mi ruta",
