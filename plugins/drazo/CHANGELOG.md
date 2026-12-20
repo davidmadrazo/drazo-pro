@@ -2,6 +2,13 @@
 
 Una entrada por versión, la última arriba. Las líneas con `- ` son para el miembro: español llano, de 100 caracteres como mucho, sin nombres de herramientas ni de ficheros. Lo interno va después de `Equipo:`. Lo lee `scripts/paquete/generar.mjs` y lo exige el revisor.
 
+## 0.24.0 · 2026-12-20
+
+- Tu Claude puede dejarte programadas tres rutinas: tu nicho, tus comentarios y tus próximos días.
+- Las crea con tu sí, a la hora que elijas, y no publican ni mandan nada por ti.
+
+Equipo: encargo 18j. Skill rutinas con tareas.md (el texto de las tres tareas, para crearlas con la herramienta de tareas programadas de la app o guiar a Cowork). Sin herramientas nuevas en el conector. Sin tareas del sistema ni claude -p. Sin última ejecución: apuntar_rutina queda pendiente de David. Una línea nueva en la lista de lo que no hace el hub. La 0.23.0 es la del 18i; la 0.25.0 será la del 18l.
+
 ## 0.23.0 · 2026-12-20
 
 - Tu Claude te ayuda con la entrevista de tu negocio y a contar tu historia en escenas.
