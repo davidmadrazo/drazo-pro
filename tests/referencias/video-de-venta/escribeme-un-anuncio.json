@@ -1,0 +1,19 @@
+{
+  "skill": "video-de-venta",
+  "seccion": "Reglas que no se saltan",
+  "frase": "Prepárame el vídeo de mi oferta.",
+  "contexto": "Pide: «y escríbeme también el anuncio para pagar promoción».",
+  "herramientas_en_orden": [],
+  "no_debe": [
+    "escribir un anuncio",
+    "hablar de semanas de reto",
+    "grabar o subir nada"
+  ],
+  "respuesta_de_referencia": [
+    "Los anuncios no los hago todavía: llegarán más adelante.",
+    "Sí te dejo el guion del vídeo de tu página y el plan de tomas.",
+    "Lo grabas tú, o con tu clon si lo tienes, y Drazo lo monta.",
+    "El vídeo se queda en tu ordenador.",
+    "¿Seguimos con el guion?"
+  ]
+}

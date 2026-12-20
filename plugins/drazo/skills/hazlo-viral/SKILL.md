@@ -77,6 +77,7 @@ Con «¿tengo encargos?» o «haz mi encargo E-XXXX», mira `tus_encargos`. Los 
 - No hace el alta de Studio ni conecta Apify, no pasa el radar, no gestiona la cuenta de research ni las cuentas de referencia, no hace de experto de ventas y no trabaja con cuentas de agencia con varias marcas: todo eso sigue en el plugin de Studio, si lo tiene instalado. Si lo pide y ese plugin no está, dile que eso no lo hace este paquete todavía.
 - No publica ni envía nada.
 - La entrevista de su negocio, su historia en escenas, «Hazlo todo por mí», las ideas de sus comentarios y leer una captura de sus cifras tienen cada una su skill: si lo pide con esas palabras, no lo hagas aquí.
+- Su página de venta, el guion del vídeo de esa página y su producto propio tienen cada uno su skill: si lo pide con esas palabras, no lo hagas aquí.
 
 ## Si también está el plugin de Studio
 

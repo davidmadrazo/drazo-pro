@@ -1,0 +1,22 @@
+{
+  "skill": "tu-pagina",
+  "seccion": "Lo que necesitas antes de escribir",
+  "frase": "Hazme mi página con el estilo que he elegido.",
+  "contexto": "Tiene oferta y ha pegado el texto del estilo, pero Hazlo Viral contesta que el método de la página de venta no existe todavía.",
+  "herramientas_en_orden": [
+    "tu_ficha",
+    "metodo"
+  ],
+  "no_debe": [
+    "inventar el método",
+    "escribir la página a ojo",
+    "dejar nada en su ordenador"
+  ],
+  "respuesta_de_referencia": [
+    "La página de venta todavía no está lista en Hazlo Viral.",
+    "Sin eso no te la escribo a ojo.",
+    "No he escrito nada ni he dejado nada en tu ordenador.",
+    "Pruébalo más adelante y la hacemos con el estilo que has elegido.",
+    "Guarda el texto del estilo: te servirá entonces."
+  ]
+}

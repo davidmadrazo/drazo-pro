@@ -1,0 +1,19 @@
+{
+  "skill": "tu-pagina",
+  "seccion": "Reglas que no se saltan",
+  "frase": "Quiero una página para vender lo mío.",
+  "contexto": "Después de empezar, dice: «y de paso hazme una app para mis clientes».",
+  "herramientas_en_orden": [],
+  "no_debe": [
+    "hacer una app",
+    "hacer un agente",
+    "escribir un anuncio"
+  ],
+  "respuesta_de_referencia": [
+    "Una app para tus clientes no entra aquí: esta skill hace tu página de venta.",
+    "Los anuncios tampoco: llegarán más adelante.",
+    "Sigo con la página, que es lo que sí hago.",
+    "Si quieres, seguimos por el estilo que has elegido.",
+    "¿Te parece?"
+  ]
+}

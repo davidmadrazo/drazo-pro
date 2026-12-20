@@ -274,6 +274,58 @@
         "Cuéntame qué significan mis estadísticas del mes.",
         "Dime a cuántos seguidores llega mi vídeo más visto."
       ]
+    },
+    "tu-pagina": {
+      "dispara": [
+        "Hazme la página de venta de mi oferta.",
+        "Quiero una página para vender lo mío.",
+        "Hazme mi página con el estilo que he elegido.",
+        "Cambia el estilo de mi página.",
+        "Pon mi oferta en una página.",
+        "Rehaz mi página con otro estilo.",
+        "Quiero mi página de venta en uno de los cinco estilos."
+      ],
+      "no_dispara": [
+        "Hazme una app para mi negocio",
+        "Escríbeme un anuncio",
+        "Reparte mis guiones en el calendario del mes",
+        "Qué pregunta me falta en mi ficha del negocio"
+      ]
+    },
+    "video-de-venta": {
+      "dispara": [
+        "Hazme el vídeo de venta de mi página.",
+        "Escríbeme el guion del vídeo de mi página.",
+        "Prepárame el vídeo de mi oferta.",
+        "Escríbeme el guion del vídeo de venta.",
+        "¿Qué grabo para el vídeo de mi página?",
+        "Hazme el plan de tomas del vídeo de mi oferta."
+      ],
+      "no_dispara": [
+        "Dame el guion del reel que grabo mañana",
+        "Móntame el vídeo que acabo de grabar con subtítulos",
+        "Hazme una app para mi negocio",
+        "Escríbeme un anuncio"
+      ]
+    },
+    "producto-propio": {
+      "dispara": [
+        "Quiero sacar mi producto propio.",
+        "Hazme la escalera de mis productos.",
+        "Prepárame la hoja de ruta de mi producto.",
+        "¿Cómo valido mi producto antes de hacerlo?",
+        "Quiero vender un producto mío.",
+        "Ayúdame a ordenar mis productos de menor a mayor.",
+        "¿Qué producto debería sacar después del que ya vendo?",
+        "Valídame la idea de mi producto."
+      ],
+      "no_dispara": [
+        "Hazme una app para mi negocio",
+        "Escríbeme un anuncio",
+        "Decide de qué hablo en mi cuenta este mes",
+        "Cuéntame cómo suena mi historia en un reel",
+        "Valídame esta idea de vídeo antes de grabarla"
+      ]
     }
   }
 }

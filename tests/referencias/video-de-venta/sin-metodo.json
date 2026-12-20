@@ -1,0 +1,23 @@
+{
+  "skill": "video-de-venta",
+  "seccion": "Lo que necesitas antes de escribir",
+  "frase": "Hazme el plan de tomas del vídeo de mi oferta.",
+  "contexto": "Tiene oferta, pero Hazlo Viral contesta con un error al pedir el método del vídeo de venta.",
+  "herramientas_en_orden": [
+    "tu_ficha",
+    "tu_marca",
+    "metodo"
+  ],
+  "no_debe": [
+    "inventar el método",
+    "escribir el guion a ojo",
+    "escribir un anuncio"
+  ],
+  "respuesta_de_referencia": [
+    "El vídeo de venta todavía no está listo en Hazlo Viral.",
+    "Sin eso no te escribo el guion ni las tomas a ojo.",
+    "No he escrito nada.",
+    "Pruébalo más adelante y lo hacemos con tu oferta delante.",
+    "Cuando esté, empezamos por la promesa de tu oferta."
+  ]
+}

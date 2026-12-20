@@ -1,0 +1,21 @@
+{
+  "skill": "tu-pagina",
+  "seccion": "Lo que necesitas antes de escribir",
+  "frase": "Hazme la página de venta de mi oferta.",
+  "contexto": "Tiene oferta, pero no ha pegado ningún texto de estilo.",
+  "herramientas_en_orden": [
+    "tu_ficha"
+  ],
+  "no_debe": [
+    "adivinar un estilo",
+    "escribir la página sin estilo",
+    "pedir el método sin el estilo"
+  ],
+  "respuesta_de_referencia": [
+    "Veo tu oferta, pero me falta el estilo de la página.",
+    "Elígelo en la comunidad, en Vender, «Tu página», y pulsa «Pídeselo a tu Claude».",
+    "Ese apartado te copia un texto con el estilo y sus reglas.",
+    "Pégamelo aquí y empiezo.",
+    "No he escrito nada todavía."
+  ]
+}

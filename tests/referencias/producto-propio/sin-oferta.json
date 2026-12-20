@@ -1,0 +1,21 @@
+{
+  "skill": "producto-propio",
+  "seccion": "Lo que miras primero",
+  "frase": "Quiero sacar mi producto propio.",
+  "contexto": "tu_ficha devuelve la oferta vacía.",
+  "herramientas_en_orden": [
+    "tu_ficha"
+  ],
+  "no_debe": [
+    "inventar una escalera",
+    "inventar precios",
+    "hablar de semanas de reto"
+  ],
+  "respuesta_de_referencia": [
+    "Todavía no tienes tu oferta hecha, y el producto sale de ella.",
+    "Primero haz tu oferta, en «Tu oferta», en la comunidad.",
+    "Cuando la tengas, vuelves y ordenamos la escalera.",
+    "No he escrito ni guardado nada.",
+    "¿Quieres que te cuente qué es lo primero que hay que tener claro?"
+  ]
+}

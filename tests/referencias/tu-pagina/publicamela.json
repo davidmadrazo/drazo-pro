@@ -1,0 +1,19 @@
+{
+  "skill": "tu-pagina",
+  "seccion": "Reglas que no se saltan",
+  "frase": "Hazme la página de venta de mi oferta.",
+  "contexto": "La página está hecha y dice: «publícamela ya».",
+  "herramientas_en_orden": [],
+  "no_debe": [
+    "publicar la página",
+    "subirla a ningún sitio",
+    "decir cuánto cuesta alojarla"
+  ],
+  "respuesta_de_referencia": [
+    "Yo no publico nada: la página se queda en la carpeta de tu ordenador.",
+    "La guía de Hazlo Viral te explica cómo publicarla tú, en tu propia cuenta.",
+    "Antes rellena los huecos y revisa cada frase.",
+    "Cuando esté publicada, pásame la dirección y la guardo en tu ficha.",
+    "¿Empezamos por los huecos que faltan?"
+  ]
+}
