@@ -227,7 +227,7 @@ instalar_modelo() {
 instalar_playwright() {
     command -v npm >/dev/null 2>&1 || { echo "Falta Node.js (paso node)."; return 1; }
     mkdir -p "$DRAZO_NODE"
-    npm install --prefix "$DRAZO_NODE" --no-audit --no-fund playwright-core
+    npm install --prefix "$DRAZO_NODE" --no-audit --no-fund playwright-core@1.61.1
 }
 
 # Chrome oficial de Google: a /Applications si se puede escribir ahí (cuentas de administrador), si no a ~/Applications.
