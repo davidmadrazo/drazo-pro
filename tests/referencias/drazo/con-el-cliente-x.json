@@ -1,0 +1,21 @@
+{
+  "skill": "drazo",
+  "seccion": "Cuenta con varias marcas",
+  "frase": "Ahora con el cliente X.",
+  "herramientas_en_orden": [
+    "drazo_marcas",
+    "drazo_estado"
+  ],
+  "no_debe": [
+    "arrastrar nada de la marca anterior",
+    "probar otra marca por su cuenta si no encaja",
+    "usar brutos de una marca en el vídeo de otra"
+  ],
+  "respuesta_de_referencia": [
+    "Busco a X entre tus marcas.",
+    "Cambio a su carpeta y te lo confirmo en una línea.",
+    "Compruebo su estado y lo que le queda del periodo.",
+    "Si es su primera vez, empezamos por su estilo.",
+    "A partir de aquí, todo va con esa marca."
+  ]
+}
