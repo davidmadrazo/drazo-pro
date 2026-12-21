@@ -1,11 +1,12 @@
 {
   "esquema": 1,
   "nombre": "Drazo Pro",
-  "version": "0.28.0",
-  "publicado_el": "2026-12-20",
+  "version": "0.29.0",
+  "publicado_el": "2026-12-21",
   "novedades": [
-    "En «Hazlo todo por mí», tu Claude ya hace también tu voz.",
-    "Tu página y el guion de tu vídeo de venta pasan la verificación del método antes de enseñártelos."
+    "Tu Claude lee entero el guion de tu vídeo antes de revisarlo, multiplicarlo o cambiar su gancho.",
+    "Si algo aún no está abierto en tu Hazlo Viral, tu Claude te lo dice, sin mandarte a reconectar.",
+    "«Hazlo todo por mí» mira tu estrategia y tu voz directamente para saber por qué paso vas."
   ],
   "skills": [
     {
@@ -116,7 +117,7 @@
       "id": "hazlo-todo-por-mi",
       "tipo": "incluida",
       "nombre": "Hazlo todo por mí",
-      "para": "Tu Claude te lleva paso a paso por tu estrategia y tu identidad visual, con tu sí en cada uno. La voz y el perfil, todavía no.",
+      "para": "Tu Claude te lleva paso a paso por tu estrategia, tu voz y tu identidad visual, con tu sí en cada uno. El perfil, todavía no.",
       "grupo": "escribir",
       "prueba": "Hazlo todo por mí."
     },

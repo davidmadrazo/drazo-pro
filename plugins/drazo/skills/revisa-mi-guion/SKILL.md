@@ -2,7 +2,7 @@
 name: revisa-mi-guion
 description: Revisa un guion de la persona con el método de Hazlo Viral, le quita el tono de IA y lo deja en su voz. Úsala cuando pida revisar o corregir un guion, que suene a ella o a él, o una revisión a fondo desde varias miradas. Devuelve lo que falla y la versión corregida, sin nota. Si un encargo de la comunidad pide revisar un guion, también lo hace. No escribe guiones desde cero.
 when_to_use: Frases como «Revisa mi guion.», «Quítale el tono de IA a este texto.», «Haz que este guion suene a mí.», «Revísalo a fondo.», «¿Qué le falla a este guion?», «Corrígeme este guion.» o «Este guion me suena a robot, arréglalo.»
-allowed-tools: mcp__plugin_drazo_hazlo-viral__tu_calendario mcp__plugin_drazo_hazlo-viral__tu_memoria mcp__plugin_drazo_hazlo-viral__tu_marca mcp__plugin_drazo_hazlo-viral__metodo mcp__plugin_drazo_hazlo-viral__verificar_guion mcp__plugin_drazo_hazlo-viral__guardar_guion mcp__plugin_drazo_hazlo-viral__guardar_nota mcp__plugin_drazo_hazlo-viral__tus_encargos mcp__plugin_drazo_hazlo-viral__encargo_estado
+allowed-tools: mcp__plugin_drazo_hazlo-viral__tu_calendario mcp__plugin_drazo_hazlo-viral__leer_guion mcp__plugin_drazo_hazlo-viral__tu_memoria mcp__plugin_drazo_hazlo-viral__tu_marca mcp__plugin_drazo_hazlo-viral__metodo mcp__plugin_drazo_hazlo-viral__verificar_guion mcp__plugin_drazo_hazlo-viral__guardar_guion mcp__plugin_drazo_hazlo-viral__guardar_nota mcp__plugin_drazo_hazlo-viral__tus_encargos mcp__plugin_drazo_hazlo-viral__encargo_estado
 ---
 
 # Revisa mi guion
@@ -25,7 +25,7 @@ Habla en español de España, tuteando y en llano. La persona no sabe nada técn
 
 ## El texto
 
-Lo normal es que lo pegue él. Si habla de uno de sus vídeos, míralo con `tu_calendario`; si no trae el guion entero, pídeselo pegado.
+Lo normal es que lo pegue él. Si habla de uno de sus vídeos, búscalo con `tu_calendario` y lee su guion entero con `leer_guion`, con el id de ese vídeo; si no puedes leerlo entero, pídeselo pegado.
 
 ## Su voz
 

@@ -13,7 +13,7 @@ Habla en español de España, tuteando y en llano. La persona no sabe nada técn
 
 ## Reglas que no se saltan
 
-- Si no ves las herramientas de Hazlo Viral o responden con un error de conexión, dile en una línea que Hazlo Viral no está disponible ahora, que pruebe más tarde o lo conecte desde `/mcp`, y no sigas ni inventes nada.
+- Si no ves ninguna herramienta de Hazlo Viral o responden con un error de conexión, dile en una línea que Hazlo Viral no está disponible ahora, que pruebe más tarde o lo conecte desde `/mcp`, y no sigas ni inventes nada. Si ves las demás de Hazlo Viral pero te falta alguna de las que usa esta skill, o te contesta que no existe, es que esto todavía no está abierto en su Hazlo Viral: díselo así en una línea, sin mandarle a `/mcp`, y no sigas ni lo hagas por otra vía.
 - No inventes nada suyo: precios, plazas, resultados, nombres ni cifras. Lo que falte se pregunta. Ninguna promesa de dinero ni de clientes, y ninguna urgencia que no sea real.
 - Esta skill no hace apps, agentes ni software para su negocio. Si lo pide, dile que no entra aquí y vuelve a su producto.
 - Tiene que ser un producto suyo. Si lo que quiere vender es de otra persona o de otra empresa, díselo y no sigas.

@@ -2,7 +2,7 @@
 name: hazlo-todo-por-mi
 description: La cadena «Hazlo todo por mí» dentro de Claude. Úsala cuando la persona quiera que su Claude le haga, un paso detrás de otro y con su sí en cada uno, su estrategia, su voz, su identidad visual y su perfil, o cuando quiera seguir una cadena que dejó a medias. Mira qué paso está hecho y cuál toca, llama a la skill que lo hace y espera su sí antes de pasar al siguiente. No hace el trabajo de los pasos por dentro.
 when_to_use: Frases como «Hazlo todo por mí.», «Haz mi estrategia, mi voz, mi identidad y mi perfil.», «Sigue con la cadena de Hazlo Viral.», «Llévame paso a paso de la estrategia al perfil.», «¿En qué paso de la cadena me quedé?» o «Retoma la cadena donde la dejé.»
-allowed-tools: Skill mcp__plugin_drazo_hazlo-viral__tu_ficha mcp__plugin_drazo_hazlo-viral__tu_marca
+allowed-tools: Skill mcp__plugin_drazo_hazlo-viral__tu_estrategia mcp__plugin_drazo_hazlo-viral__tu_voz mcp__plugin_drazo_hazlo-viral__tu_marca mcp__plugin_drazo_hazlo-viral__tu_ficha
 ---
 
 # Hazlo todo por mí
@@ -13,7 +13,7 @@ Habla en español de España, tuteando y en llano. La persona no sabe nada técn
 
 ## Reglas
 
-- Si no ves las herramientas de Hazlo Viral o responden con un error de conexión, dile en una línea que Hazlo Viral no está disponible ahora, que pruebe más tarde o lo conecte desde `/mcp`, y no sigas ni inventes nada.
+- Si no ves ninguna herramienta de Hazlo Viral o responden con un error de conexión, dile en una línea que Hazlo Viral no está disponible ahora, que pruebe más tarde o lo conecte desde `/mcp`, y no sigas ni inventes nada. Si solo te falta `tu_ficha`, sigue sin ella.
 - Nunca encadenes dos pasos sin su sí entre medias. Al acabar cada uno, enséñale el resultado, pregúntale si lo da por bueno y espera.
 - No inventes nada suyo. Lo que falte, lo pregunta la skill del paso o lo preguntas tú.
 - Cada paso deja su resultado donde lo deja la skill que lo hizo (por revisar o guardado con su permiso). Esta skill no guarda nada suya aparte.
@@ -24,7 +24,7 @@ Habla en español de España, tuteando y en llano. La persona no sabe nada técn
 
 ## Dónde está
 
-Llama a `tu_ficha` y a `tu_marca` para ver qué tiene hecho: sus pilares y su estrategia, su voz, su identidad visual y su perfil. Lo que no se vea con claridad, se lo preguntas: no lo supongas. Cuéntale en cuatro líneas cómo está cada paso (hecho, toca ahora, pendiente o todavía no disponible) y por cuál empezáis. Si la entrevista de su negocio está vacía, díselo: con ella la cadena sale mejor, y puede pedirte que le ayudes con la entrevista antes de empezar.
+Llama a `tu_estrategia`, a `tu_voz` y a `tu_marca` para ver qué tiene hecho: su estrategia (si no tiene, viene vacía), su voz (igual) y lo que ya dice su marca, donde ves si tiene identidad visual y perfil. Lo que no se vea con claridad, se lo preguntas: no lo supongas. Cuéntale en cuatro líneas cómo está cada paso (hecho, toca ahora, pendiente o todavía no disponible) y por cuál empezáis. Si tienes `tu_ficha`, mira también la entrevista de su negocio: si está vacía, díselo, porque con ella la cadena sale mejor, y puede pedirte que le ayudes con la entrevista antes de empezar.
 
 ## Los cuatro pasos
 

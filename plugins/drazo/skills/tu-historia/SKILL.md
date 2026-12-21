@@ -13,7 +13,7 @@ Habla en español de España, tuteando y en llano. La persona no sabe nada técn
 
 ## Reglas
 
-- Si no ves las herramientas de Hazlo Viral o responden con un error de conexión, dile en una línea que Hazlo Viral no está disponible ahora, que pruebe más tarde o lo conecte desde `/mcp`, y no sigas ni inventes nada.
+- Si no ves ninguna herramienta de Hazlo Viral o responden con un error de conexión, dile en una línea que Hazlo Viral no está disponible ahora, que pruebe más tarde o lo conecte desde `/mcp`, y no sigas ni inventes nada. Si ves las demás de Hazlo Viral pero te falta alguna de las que usa esta skill, o te contesta que no existe, es que esto todavía no está abierto en su Hazlo Viral: díselo así en una línea, sin mandarle a `/mcp`, y no sigas ni lo hagas por otra vía.
 - Solo cosas que le ocurrieron de verdad. Si no sabes un dato, se pregunta. Si no se acuerda de una fecha, ese campo se queda vacío.
 - Nada de convertirlo en un cuento de éxito ni de prometer lo que no sabe: ni dinero, ni clientes, ni resultados.
 - Antes de guardar nada, enséñale lo que vas a guardar y espera su sí. Lo que guardas queda como propuesta por revisar: lo suyo ya aceptado no se toca.

@@ -2,6 +2,14 @@
 
 Una entrada por versión, la última arriba. Las líneas con `- ` son para el miembro: español llano, de 100 caracteres como mucho, sin nombres de herramientas ni de ficheros. Lo interno va después de `Equipo:`. Lo lee `scripts/paquete/generar.mjs` y lo exige el revisor.
 
+## 0.29.0 · 2026-12-21
+
+- Tu Claude lee entero el guion de tu vídeo antes de revisarlo, multiplicarlo o cambiar su gancho.
+- Si algo aún no está abierto en tu Hazlo Viral, tu Claude te lo dice, sin mandarte a reconectar.
+- «Hazlo todo por mí» mira tu estrategia y tu voz directamente para saber por qué paso vas.
+
+Equipo: leer_guion entra en conector.json (leer; la comunidad lo registra cuando Studio despliegue el 16j, contra leer_propuesta) y lo usan revisa-mi-guion, multiplica-tu-guion, ganchos y guion-de-reel, con la salida de pegarlo si no está. Las ocho skills que usan tu_ficha, guardar_en_tu_ficha, tus_comentarios, guardar_ideas o guardar_cifras (sin registrar en la comunidad a 21-dic) distinguen «sin conexión» (a /mcp) de «falta esta herramienta» (todavía no abierto). hazlo-todo-por-mi lee el estado con tu_estrategia, tu_voz y tu_marca; tu_ficha solo para avisar de la entrevista si existe. Texto del paquete de hazlo-todo-por-mi al día: la voz ya la hace.
+
 ## 0.28.0 · 2026-12-20
 
 - En «Hazlo todo por mí», tu Claude ya hace también tu voz.

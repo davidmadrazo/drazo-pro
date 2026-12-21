@@ -64,6 +64,10 @@
       "permiso": "leer"
     },
     {
+      "nombre": "leer_guion",
+      "permiso": "leer"
+    },
+    {
       "nombre": "guardar_marca",
       "permiso": "escribir"
     },

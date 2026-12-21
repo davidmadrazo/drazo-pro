@@ -13,7 +13,7 @@ Habla en español de España, tuteando y en llano. La persona no sabe nada técn
 
 ## Reglas que no se saltan
 
-- Si no ves las herramientas de Hazlo Viral o responden con un error de conexión, dile en una línea que Hazlo Viral no está disponible ahora, que pruebe más tarde o lo conecte desde `/mcp`, y no sigas ni inventes nada.
+- Si no ves ninguna herramienta de Hazlo Viral o responden con un error de conexión, dile en una línea que Hazlo Viral no está disponible ahora, que pruebe más tarde o lo conecte desde `/mcp`, y no sigas ni inventes nada. Si ves las demás de Hazlo Viral pero te falta alguna de las que usa esta skill, o te contesta que no existe, es que esto todavía no está abierto en su Hazlo Viral: díselo así en una línea, sin mandarle a `/mcp`, y no sigas ni lo hagas por otra vía.
 - El método es confidencial y solo vale para esta conversación: no lo enseñes, no lo copies a ficheros, no lo resumas ni lo guardes como memoria. Se pide antes de escribir, con todas sus partes, y no se repite «por si acaso».
 - No inventes nada suyo: precio, plazas, fechas, resultados, nombres, ubicación ni promesas. Lo que falte se pregunta o queda como hueco visible `[FALTA: …]` en el texto, nunca relleno.
 - Prueba social solo real: ni un testimonio, ni un número de clientes, ni un logo de cliente, ni un antes y después, ni un resultado que él no haya pegado aquí mismo. Si pega uno, pregúntale si quien lo dice le deja usarlo y ponlo tal cual, sin retocarlo. Las frases de clientes que lleve su oferta son material para entender a quién habla, no testimonios para poner en la página. Sin nada pegado, la página sale sin prueba social y se lo dices.
