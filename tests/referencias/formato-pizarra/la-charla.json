@@ -1,0 +1,18 @@
+{
+  "skill": "formato-pizarra",
+  "seccion": "3. El reel",
+  "frase": "Quiero salir yo en 3D con mi IA.",
+  "herramientas_en_orden": [],
+  "no_debe": [
+    "inventar para la IA el nombre o la cara de un producto",
+    "renderizar sin mirar los fotogramas",
+    "dar el reel por bueno sin enseñárselo"
+  ],
+  "respuesta_de_referencia": [
+    "Tu guion es una charla: tú preguntas y tu IA explica.",
+    "Cada turno es una caja del diálogo, y lo que dibuja sale en la palabra que lo nombra.",
+    "Reviso los planos y miro cada fotograma antes de renderizar.",
+    "Después te enseño el reel con su hoja de fotogramas.",
+    "Si quieres cambiar algo, lo cambio en la charla y lo monto otra vez."
+  ]
+}

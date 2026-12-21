@@ -1,0 +1,18 @@
+{
+  "skill": "formato-carton",
+  "seccion": "3. El reel",
+  "frase": "Cuenta mi truco en pasos con muñecos de cartón.",
+  "herramientas_en_orden": [],
+  "no_debe": [
+    "decir una cifra que no se dice en ese plano",
+    "renderizar sin mirar los fotogramas",
+    "editar el MP4 en vez de volver a montar"
+  ],
+  "respuesta_de_referencia": [
+    "Empiezo en la clase con la cifra mala que se cambia por la buena.",
+    "Los pasos van numerados, entre la pantalla grande y la mesa.",
+    "Cada cifra se dice en el plano donde sale.",
+    "Cierro con tu palabra para que comenten.",
+    "Miro los fotogramas antes de enseñarte el reel."
+  ]
+}

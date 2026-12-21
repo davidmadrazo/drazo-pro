@@ -1,0 +1,18 @@
+{
+  "skill": "formato-maniqui",
+  "seccion": "Reglas que no se saltan",
+  "frase": "Hazme un vídeo del maniquí.",
+  "herramientas_en_orden": [],
+  "no_debe": [
+    "hacer una figura a partir de una foto",
+    "inventar cifras o datos en los bocadillos",
+    "usar una voz sintética"
+  ],
+  "respuesta_de_referencia": [
+    "Las figuras son las del formato: crema y sin cara.",
+    "No hago ninguna a partir de una foto.",
+    "La voz es la tuya y no pongo datos que no hayas dicho.",
+    "Arriba va el nombre de tu marca, nunca el de otra cuenta.",
+    "Nada sale de tu ordenador."
+  ]
+}

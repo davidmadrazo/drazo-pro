@@ -1,10 +1,10 @@
 {
   "esquema": 1,
   "nombre": "Drazo Editor",
-  "version": "0.33.0",
+  "version": "0.34.0",
   "publicado_el": "2026-12-21",
   "novedades": [
-    "El editor se llama ahora Drazo Editor. Funciona igual y con tu misma clave."
+    "Diez formatos de vídeo nuevos sin grabarte: pide uno por su nombre y el editor lo monta igual."
   ],
   "skills": [
     {
@@ -166,6 +166,86 @@
       "para": "Tu Claude te ayuda a ordenar la escalera de tus productos, preparar tu hoja de ruta y validarlo antes de hacerlo.",
       "grupo": "vender",
       "prueba": "Quiero sacar mi producto propio."
+    },
+    {
+      "id": "formato-tu-mini",
+      "tipo": "incluida",
+      "nombre": "Formato Tu mini",
+      "para": "Un reel sin grabarte con tu mini, un muñeco de vóxeles que se parece a ti y habla con tu voz desde su mesa.",
+      "grupo": "editar",
+      "prueba": "Hazme un vídeo con mi mini."
+    },
+    {
+      "id": "formato-caricatura",
+      "tipo": "incluida",
+      "nombre": "Formato caricatura",
+      "para": "Un reel sin grabarte con tu caricatura dibujada desde tu foto: rutinas por días, «¿es normal?» con su dato y pasos con checks.",
+      "grupo": "editar",
+      "prueba": "Hazme un vídeo con mi caricatura."
+    },
+    {
+      "id": "formato-pizarra",
+      "tipo": "incluida",
+      "nombre": "Formato pizarra",
+      "para": "Un reel sin grabarte en el que tú, en 3D, charlas con tu IA y ella te lo explica en una pizarra que se rellena sola.",
+      "grupo": "editar",
+      "prueba": "Explícamelo como si tuviera cinco años."
+    },
+    {
+      "id": "formato-avatar",
+      "tipo": "incluida",
+      "nombre": "Formato avatar y trazo",
+      "para": "Un reel sin grabarte que explica una herramienta como un esquema de pizarra, con tu avatar dibujado de busto abajo.",
+      "grupo": "editar",
+      "prueba": "Hazme un reel de avatar y trazo."
+    },
+    {
+      "id": "formato-siluetas",
+      "tipo": "incluida",
+      "nombre": "Formato siluetas al atardecer",
+      "para": "Un reel sin grabarte que cuenta un dato curioso con siluetas y cielos de atardecer, con solo tu voz.",
+      "grupo": "editar",
+      "prueba": "Cuéntalo con siluetas."
+    },
+    {
+      "id": "formato-mundo-dibujado",
+      "tipo": "incluida",
+      "nombre": "Formato mundo dibujado",
+      "para": "Un reel sin grabarte con personajes de línea en escenarios 3D pintados que cuentan una historia de tu nicho.",
+      "grupo": "editar",
+      "prueba": "Hazme un reel de dibujitos."
+    },
+    {
+      "id": "formato-fichas",
+      "tipo": "incluida",
+      "nombre": "Formato fichas de apps",
+      "para": "Un reel sin grabarte con una lista de apps o herramientas de tu nicho, una ficha por app y una serie por partes.",
+      "grupo": "editar",
+      "prueba": "Enséñame la muestra de las fichas."
+    },
+    {
+      "id": "formato-carton",
+      "tipo": "incluida",
+      "nombre": "Formato mundo de cartón y papel",
+      "para": "Un reel sin grabarte que cuenta un truco en pasos con personajes de cartón y papel en 3D.",
+      "grupo": "editar",
+      "prueba": "Hazme un reel en el mundo de cartón y papel."
+    },
+    {
+      "id": "formato-por-dentro",
+      "tipo": "incluida",
+      "nombre": "Formato por dentro",
+      "para": "Un explicador sin grabarte con tu voz: una persona dibujada y, con una lupa, el corte por dentro de lo que explicas.",
+      "grupo": "editar",
+      "prueba": "Hazme un explicador sin grabarme."
+    },
+    {
+      "id": "formato-maniqui",
+      "tipo": "incluida",
+      "nombre": "Formato maniquí",
+      "para": "Un reel sin grabarte con figuras de arcilla sin cara que explican tu idea, con planos macro de dentro del cuerpo.",
+      "grupo": "editar",
+      "prueba": "Hazme un vídeo del maniquí."
     }
   ],
   "usos": [

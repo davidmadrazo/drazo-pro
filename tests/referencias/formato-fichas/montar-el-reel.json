@@ -1,0 +1,18 @@
+{
+  "skill": "formato-fichas",
+  "seccion": "3. El reel",
+  "frase": "Enséñame la muestra de las fichas.",
+  "herramientas_en_orden": [],
+  "no_debe": [
+    "dejar una ficha más de seis segundos y medio sin cambiar",
+    "renderizar sin mirar el gancho, las fichas y el cierre",
+    "dar el reel por bueno sin enseñárselo"
+  ],
+  "respuesta_de_referencia": [
+    "Cada app entra en la palabra que la nombra.",
+    "Ninguna ficha se queda quieta más de seis segundos y medio.",
+    "Miro el gancho, cada ficha y el cierre antes de renderizar.",
+    "Después te enseño el reel y su hoja de fotogramas.",
+    "Si cambias una app o una etiqueta, lo monto otra vez."
+  ]
+}

@@ -2,6 +2,12 @@
 
 Una entrada por versión, la última arriba. Las líneas con `- ` son para el miembro: español llano, de 100 caracteres como mucho, sin nombres de herramientas ni de ficheros. Lo interno va después de `Equipo:`. Lo lee `scripts/paquete/generar.mjs` y lo exige el revisor.
 
+## 0.34.0 · 2026-12-21
+
+- Diez formatos de vídeo nuevos sin grabarte: pide uno por su nombre y el editor lo monta igual.
+
+Equipo: diez skills nuevas, una por formato de reel sin grabar (formato-tu-mini, formato-caricatura, formato-pizarra, formato-avatar, formato-siluetas, formato-mundo-dibujado, formato-fichas, formato-carton, formato-por-dentro y formato-maniqui), con el método del apartado 6 del plan del reel sin grabar. La skill drazo manda a ellas cuando el usuario nombra un formato; su cabecera no cambia. Cada una con sus frases de ejemplo, su ficha en skills.json y tres casos de referencia.
+
 ## 0.33.0 · 2026-12-21
 
 - El editor se llama ahora Drazo Editor. Funciona igual y con tu misma clave.

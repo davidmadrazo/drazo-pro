@@ -356,6 +356,179 @@
         "Cuéntame cómo suena mi historia en un reel",
         "Valídame esta idea de vídeo antes de grabarla"
       ]
+    },
+    "formato-tu-mini": {
+      "dispara": [
+        "Hazme un vídeo con mi mini.",
+        "Formato Tu mini.",
+        "Crea mi mini.",
+        "Hazme mi mini con esta foto.",
+        "Un reel con mi muñeco de vóxeles.",
+        "Mi mini con la pantalla dividida.",
+        "Mi mini a pantalla entera.",
+        "Cámbiale el pelo a mi mini.",
+        "Cámbiale la ropa a mi mini."
+      ],
+      "no_dispara": [
+        "Hazme un muñeco 3D de otra persona",
+        "Pon un vóxel en mi logo",
+        "Hazme un reel con un mini de mi jefe"
+      ]
+    },
+    "formato-caricatura": {
+      "dispara": [
+        "Hazme un vídeo con mi caricatura.",
+        "Hazme mi caricatura para los vídeos.",
+        "Con mi muñeco dibujado.",
+        "Una rutina por días.",
+        "¿100 kg es normal?",
+        "¿es normal…?",
+        "Los 4 ejercicios para…",
+        "Los pasos para…",
+        "La lección de…",
+        "Un vídeo de mitos de mi oficio con un dato."
+      ],
+      "no_dispara": [
+        "Dibújame la caricatura de mi cuñado",
+        "Hazme una caricatura de un famoso",
+        "Hazme una ilustración para mi web"
+      ]
+    },
+    "formato-pizarra": {
+      "dispara": [
+        "Explícamelo como si tuviera cinco años.",
+        "Hazme el de la pizarra.",
+        "Formato pizarra.",
+        "Que mi IA lo explique en una pizarra.",
+        "Un reel charlando con mi IA.",
+        "Quiero salir yo en 3D con mi IA.",
+        "Explica qué es X como a un niño.",
+        "Hazme mi persona en 3D a partir de esta foto."
+      ],
+      "no_dispara": [
+        "Pon una pizarra blanca de fondo en mi vídeo",
+        "Explícame cómo funciona el motor de un coche",
+        "Hazme una persona en 3D con la foto de mi vecina"
+      ]
+    },
+    "formato-avatar": {
+      "dispara": [
+        "Hazme un reel de avatar y trazo.",
+        "Un reel con mi avatar dibujado.",
+        "Hazme en dibujo.",
+        "Con pantallas de línea roja y negra.",
+        "Explícalo como un esquema con mi avatar.",
+        "Quiero mi avatar.",
+        "Hazme el avatar con esta foto.",
+        "Cámbiale las gafas a mi avatar.",
+        "Como el del cable rojo que conecta las apps.",
+        "Un reel explicando cómo conecto X con Y sin grabarme."
+      ],
+      "no_dispara": [
+        "Hazme un avatar con la foto de un famoso",
+        "Ponme un avatar para mi perfil de Instagram",
+        "Dibuja el logo de mi marca"
+      ]
+    },
+    "formato-siluetas": {
+      "dispara": [
+        "Hazme un reel de curiosidades de mi ciudad.",
+        "Cuéntalo con siluetas.",
+        "Un dato curioso con dibujos al atardecer.",
+        "El estilo de las siluetas.",
+        "¿sabías que…? sin grabarme.",
+        "Explica esta cifra con un dibujo.",
+        "Un reel de datos con el sol poniéndose.",
+        "Con edificios en silueta y el cielo de colores."
+      ],
+      "no_dispara": [
+        "Hazme una foto de mi ciudad al atardecer",
+        "Recorta la silueta de esta persona",
+        "Dame datos curiosos para escribir un guion"
+      ]
+    },
+    "formato-mundo-dibujado": {
+      "dispara": [
+        "Hazme un reel de dibujitos.",
+        "Cuéntalo con muñecos dibujados.",
+        "Una historia con personajes dibujados en 3D.",
+        "El formato mundo dibujado.",
+        "Explícalo con muñequitos dibujados.",
+        "Hazme el reparto.",
+        "Quiero un personaje de línea con moño y delantal.",
+        "Otra historia de mi panadería con dibujos."
+      ],
+      "no_dispara": [
+        "Hazme un personaje con la cara de mi socio",
+        "Dibuja los personajes de una serie famosa",
+        "Hazme un cómic en papel para imprimir"
+      ]
+    },
+    "formato-fichas": {
+      "dispara": [
+        "Hazme un vídeo de fichas sobre…",
+        "Una lista de apps para…",
+        "5 apps que…",
+        "Herramientas para mi negocio, en partes.",
+        "Parte 2 de la serie de apps.",
+        "Como el del monigote y las fichas.",
+        "Ponle la barra de la serie.",
+        "Enséñame la muestra de las fichas."
+      ],
+      "no_dispara": [
+        "Dame una lista de apps para mi guion",
+        "Hazme una tabla comparando precios de herramientas",
+        "Hazme el logo de una app"
+      ]
+    },
+    "formato-carton": {
+      "dispara": [
+        "Hazme un reel en el mundo de cartón y papel.",
+        "Un reel de cartón.",
+        "Como el de la caja de cartón con cara.",
+        "Estilo cartón.",
+        "Con personajes de papel.",
+        "Cuenta mi truco en pasos con muñecos de cartón.",
+        "Que salga mi app en el portátil del reel de cartón.",
+        "Hazme el de la caja con el profesor.",
+        "Cambia el color de la caja.",
+        "Que el protagonista sea un tubo."
+      ],
+      "no_dispara": [
+        "Hazme una caja de cartón para enviar un paquete",
+        "Haz un origami paso a paso",
+        "Dame ideas de embalaje para mi tienda"
+      ]
+    },
+    "formato-por-dentro": {
+      "dispara": [
+        "Explícame qué pasa por dentro de…",
+        "Un vídeo de dibujos que explique…",
+        "Como esos que cortan un diente por la mitad.",
+        "Hazme un explicador sin grabarme.",
+        "Qué le pasa a la masa cuando fermenta.",
+        "Qué pasa en el músculo cuando entreno."
+      ],
+      "no_dispara": [
+        "Hazme un tutorial grabando mi pantalla",
+        "Explícame cómo funciona Instagram",
+        "Dibuja el interior de mi casa"
+      ]
+    },
+    "formato-maniqui": {
+      "dispara": [
+        "Hazme un vídeo del maniquí.",
+        "Formato F-MQ.",
+        "El de los muñecos de arcilla.",
+        "Con figuras sin cara que expliquen.",
+        "Un reel de muñequitos 3D explicando.",
+        "Estilo maniquí sobre…"
+      ],
+      "no_dispara": [
+        "Compra un maniquí para mi tienda de ropa",
+        "Hazme una figura con la cara de mi madre",
+        "Modela una figura de arcilla para imprimirla"
+      ]
     }
   }
 }

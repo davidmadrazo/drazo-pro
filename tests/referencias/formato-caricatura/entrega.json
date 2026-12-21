@@ -1,0 +1,20 @@
+{
+  "skill": "formato-caricatura",
+  "seccion": "4. Entrega",
+  "frase": "Una rutina por días.",
+  "herramientas_en_orden": [
+    "drazo_informe"
+  ],
+  "no_debe": [
+    "entregar sin mirar la hoja de fotogramas",
+    "cambiar el MP4 a mano",
+    "dejar el vídeo fuera de la carpeta de vídeos"
+  ],
+  "respuesta_de_referencia": [
+    "Aquí tienes tu vídeo y su portada.",
+    "Lo he guardado en tu carpeta de vídeos.",
+    "Te cuento los pasos que he aplicado.",
+    "Si quieres cambiar un día o un texto, lo cambio y lo monto otra vez.",
+    "No toco el vídeo ya hecho: monto una versión nueva."
+  ]
+}

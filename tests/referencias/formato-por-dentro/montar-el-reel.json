@@ -1,0 +1,18 @@
+{
+  "skill": "formato-por-dentro",
+  "seccion": "2. El reel",
+  "frase": "Qué pasa en el músculo cuando entreno.",
+  "herramientas_en_orden": [],
+  "no_debe": [
+    "enseñarle los ids de los cortes o de las poses",
+    "dejar un plano más de seis segundos y medio sin que cambie nada",
+    "renderizar sin mirar los fotogramas"
+  ],
+  "respuesta_de_referencia": [
+    "Empiezo en tu sitio de cada día mientras planteas el tema.",
+    "Con la lupa abro el corte y cuento una cosa cada vez.",
+    "Cada etiqueta entra en la palabra que la nombra.",
+    "Miro los fotogramas de cada plano antes de renderizar.",
+    "Después te enseño el reel y su hoja de fotogramas."
+  ]
+}

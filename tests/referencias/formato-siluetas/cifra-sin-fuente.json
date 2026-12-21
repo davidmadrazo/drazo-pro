@@ -1,0 +1,18 @@
+{
+  "skill": "formato-siluetas",
+  "seccion": "Reglas que no se saltan",
+  "frase": "Explica esta cifra con un dibujo.",
+  "herramientas_en_orden": [],
+  "no_debe": [
+    "usar una cifra que no sale de su voz o de sus datos",
+    "pedir el motor del personaje",
+    "añadir música sin que la pida"
+  ],
+  "respuesta_de_referencia": [
+    "Esa cifra no sale en tu audio ni en tus datos.",
+    "Si no es tuya y cierta, no entra en el reel.",
+    "Dime de dónde sale o la quitamos.",
+    "Este formato va solo con tu voz, sin música.",
+    "Las personas del dibujo son siluetas, no tú."
+  ]
+}

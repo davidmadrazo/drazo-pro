@@ -88,6 +88,8 @@ Si no hay ninguna marca activa, enséñale las que hay con su estado, díselo ta
 
 Con «hazme un reel sin grabarme», «un reel sin salir yo», «con mi personaje» o un reel en 3D, en píxel, en papel o en un mundo ilustrado. El usuario no se graba: **graba solo el audio** de su guion con el móvil, y Drazo monta el reel en este ordenador con su personaje o el estilo que elija.
 
+**Si nombra un formato, pásalo a su skill.** Hay 10 formatos con su skill, que sigue el apartado 6 del plan: `formato-tu-mini` (su mini), `formato-caricatura`, `formato-pizarra`, `formato-avatar` (avatar y trazo), `formato-siluetas`, `formato-mundo-dibujado`, `formato-fichas`, `formato-carton`, `formato-por-dentro` y `formato-maniqui`. Si no nombra ninguno, sigue con los pasos de aquí.
+
 1. Llama a `drazo_estado` como siempre (licencia, onboarding y marca).
 2. Llama a `drazo_empezar` con `formato` «sin_grabar» y sigue exactamente el plan que devuelva: la voz, el plano a plano, el montaje, el sonido y el render, con `drazo_guia` y `drazo_motor` cuando lo diga.
 3. El guion lo trae de Drazo Studio; si no lo tiene, que lo escriba allí. Pídele el audio original (sin reenviarlo por WhatsApp) y, si se equivoca al leer, que repita la frase entera: las repeticiones se regraban o se cortan a mano.

@@ -1,0 +1,18 @@
+{
+  "skill": "formato-maniqui",
+  "seccion": "3. El reel",
+  "frase": "Estilo maniquí sobre…",
+  "herramientas_en_orden": [],
+  "no_debe": [
+    "renderizar sin avisar de lo que tarda",
+    "dar el reel por bueno sin mirar los fotogramas",
+    "editar el MP4 en vez de volver a montar"
+  ],
+  "respuesta_de_referencia": [
+    "Un plano por idea, de uno a tres segundos.",
+    "Cada emoción con su pose y cada consejo en un bocadillo.",
+    "Miro un fotograma de cada plano antes de seguir.",
+    "El render pinta en 3D: unos tres minutos por cada treinta segundos en un Mac con chip M.",
+    "Después te enseño el reel y lo que puedes cambiar."
+  ]
+}
