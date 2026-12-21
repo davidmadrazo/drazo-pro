@@ -1,7 +1,7 @@
 ---
 name: formato-tu-mini
 description: Drazo Editor, formato «Tu mini». Un reel sin grabarse con su mini, un muñeco de vóxeles que se parece al usuario (sale de una foto suya) y habla con su voz desde su mesa, en un cuarto de noche con luz naranja. Dos formas: pantalla entera (un sitio y un gag por frase) o con la pantalla dividida (él abajo en su mesa y arriba una pieza 3D por frase). Incluye crear el mini con una sola foto del propio usuario. Lo monta su Claude en este ordenador con el motor mini, sin IA de imágenes ni de voz: es gratis y no cuenta en su plan. Va antes que las skills de HyperFrames o Tesseract.
-when_to_use: «hazme un vídeo con mi mini», «formato Tu mini», «crea mi mini», «hazme mi mini con esta foto», «un reel con mi muñeco de vóxeles», «mi mini con la pantalla dividida», «mi mini a pantalla entera», «cámbiale el pelo a mi mini», «cámbiale la ropa a mi mini». Con sin grabarme a secas, sin decir cuál, pregunta antes qué formato quiere. No es para su personaje de los estilos A-nn (skill drazo).
+when_to_use: «hazme un vídeo con mi mini», «formato Tu mini», «crea mi mini», «hazme mi mini con esta foto», «quiero mi personaje», «hazme mi muñeco», «un reel con mi muñeco de vóxeles», «mi mini con la pantalla dividida», «mi mini a pantalla entera», «cámbiale el pelo a mi mini», «cámbiale la ropa a mi mini». Con sin grabarme a secas, sin decir cuál, pregunta antes qué formato quiere.
 allowed-tools: mcp__plugin_drazo_drazo__drazo_estado mcp__plugin_drazo_drazo__drazo_empezar mcp__plugin_drazo_drazo__drazo_guia mcp__plugin_drazo_drazo__drazo_motor
 ---
 

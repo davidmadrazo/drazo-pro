@@ -1,7 +1,7 @@
 ---
 name: drazo
-description: Drazo Editor. Para editar o montar un vídeo, un reel, una historia o un vídeo de YouTube en horizontal; un reel sin grabarse, con su personaje; un carrusel de Instagram con su marca o un estilo (H-nn); un efecto por su número (E-01 a E-46), pantalla partida u otro fondo; una música por su número (M-nn); una captura de una web o una app; o un vídeo como una referencia. También variantes o cambios, cuántos vídeos quedan, varias marcas, su marca o el onboarding, leer un enlace o un audio y errores de Drazo. Va antes que las skills de HyperFrames o Tesseract.
-when_to_use: «Hola Drazo», «Edítame el reel», «monta este vídeo», «edítame esta historia», «edítamelo viral», «modo prueba», «sin música», «deshaz la música», «cámbiale el título por…», «hazme variantes para reels de prueba», «¿cuántos vídeos me quedan?», «ahora con el cliente X», «configura mi marca», «mi logo», «léeme este reel», «transcríbeme este audio», «¿qué dice este vídeo?», un enlace pegado solo, «Drazo no funciona», «quítale los títulos», «¿qué le has hecho al vídeo?», «hazme mi vídeo como este», «copia la edición de este», «hazme un carrusel de Instagram», «pásalo a imágenes», «carrusel con el estilo H-07», «ponle el efecto E-07», «que el texto siga mi mano», «pantalla partida», «ponme notitas alrededor», «un vídeo para YouTube», «hazme la miniatura», «ponle capítulos», «hazme un reel sin grabarme», «quiero mi personaje», «un reel en el estilo A-03», «ponle la música M-12», «haz una captura de mi web», «guárdalo como mi cierre», «ponle mi cierre».
+description: Drazo Editor. Para editar o montar un vídeo, un reel, una historia o un vídeo de YouTube en horizontal; un reel sin grabarse, en uno de sus diez formatos; un carrusel de Instagram con su marca o un estilo (H-nn); un efecto por su número (E-01 a E-46), pantalla partida u otro fondo; una música por su número (M-nn); una captura de una web o una app; o un vídeo como una referencia. También variantes o cambios, cuántos vídeos quedan, varias marcas, su marca o el onboarding, leer un enlace o un audio y errores de Drazo. Va antes que las skills de HyperFrames o Tesseract.
+when_to_use: «Hola Drazo», «Edítame el reel», «monta este vídeo», «edítame esta historia», «edítamelo viral», «modo prueba», «sin música», «deshaz la música», «cámbiale el título por…», «hazme variantes para reels de prueba», «¿cuántos vídeos me quedan?», «ahora con el cliente X», «configura mi marca», «mi logo», «léeme este reel», «transcríbeme este audio», «¿qué dice este vídeo?», un enlace pegado solo, «Drazo no funciona», «quítale los títulos», «¿qué le has hecho al vídeo?», «hazme mi vídeo como este», «copia la edición de este», «hazme un carrusel de Instagram», «pásalo a imágenes», «carrusel con el estilo H-07», «ponle el efecto E-07», «que el texto siga mi mano», «pantalla partida», «ponme notitas alrededor», «un vídeo para YouTube», «hazme la miniatura», «ponle capítulos», «hazme un reel sin grabarme», «ponle la música M-12», «haz una captura de mi web», «guárdalo como mi cierre», «ponle mi cierre».
 allowed-tools: mcp__plugin_drazo_drazo__drazo_estado mcp__plugin_drazo_drazo__drazo_onboarding mcp__plugin_drazo_drazo__drazo_marca mcp__plugin_drazo_drazo__drazo_empezar mcp__plugin_drazo_drazo__drazo_guia mcp__plugin_drazo_drazo__drazo_motor mcp__plugin_drazo_drazo__drazo_direccion mcp__plugin_drazo_drazo__drazo_revisar mcp__plugin_drazo_drazo__drazo_variantes mcp__plugin_drazo_drazo__drazo_marcas mcp__plugin_drazo_drazo__drazo_marca_visual mcp__plugin_drazo_drazo__drazo_informe mcp__plugin_drazo_drazo__drazo_carrusel mcp__plugin_drazo_hazlo-viral__tus_encargos mcp__plugin_drazo_hazlo-viral__encargo_estado
 ---
 
@@ -86,25 +86,15 @@ Si no hay ninguna marca activa, enséñale las que hay con su estado, díselo ta
 
 ## Cuando pide un reel sin grabarse
 
-Con «hazme un reel sin grabarme», «un reel sin salir yo», «con mi personaje» o un reel en 3D, en píxel, en papel o en un mundo ilustrado. El usuario no se graba: **graba solo el audio** de su guion con el móvil, y Drazo monta el reel en este ordenador con su personaje o el estilo que elija.
+Con «hazme un reel sin grabarme», «un reel sin salir yo» o uno de los formatos de abajo. El usuario no se graba: **graba solo el audio** de su guion con el móvil, y Drazo monta el reel en este ordenador en el formato que elija.
 
-**Si nombra un formato, pásalo a su skill.** Hay 10 formatos con su skill, que sigue el apartado 6 del plan: `formato-tu-mini` (su mini), `formato-caricatura`, `formato-pizarra`, `formato-avatar` (avatar y trazo), `formato-siluetas`, `formato-mundo-dibujado`, `formato-fichas`, `formato-carton`, `formato-por-dentro` y `formato-maniqui`. Si no nombra ninguno, sigue con los pasos de aquí.
+**Si nombra un formato, pásalo a su skill.** Hay 10 formatos con su skill, que sigue el apartado 6 del plan: `formato-tu-mini` (su mini), `formato-caricatura`, `formato-pizarra`, `formato-avatar` (avatar y trazo), `formato-siluetas`, `formato-mundo-dibujado`, `formato-fichas`, `formato-carton`, `formato-por-dentro` y `formato-maniqui`. Si pide su personaje o su muñeco, es su mini: `formato-tu-mini`. Si no nombra ninguno, sigue con los pasos de aquí.
 
 1. Llama a `drazo_estado` como siempre (licencia, onboarding y marca).
 2. Llama a `drazo_empezar` con `formato` «sin_grabar» y sigue exactamente el plan que devuelva: la voz, el plano a plano, el montaje, el sonido y el render, con `drazo_guia` y `drazo_motor` cuando lo diga.
 3. El guion lo trae de Drazo Studio; si no lo tiene, que lo escriba allí. Pídele el audio original (sin reenviarlo por WhatsApp) y, si se equivoca al leer, que repita la frase entera: las repeticiones se regraban o se cortan a mano.
 
 Es gratis y no cuenta en su plan de vídeos: Drazo lo monta sin su IA (sin dirección, revisión ni variantes del servidor). Si el usuario quiere la dirección de Drazo sobre un vídeo grabado, es un reel normal. Si Drazo responde que en la prueba gratis no se puede, díselo con esas palabras y para. Su voz, su guion, su personaje y el reel no salen de este ordenador.
-
-## Tu personaje
-
-Con «quiero mi personaje», «hazme mi muñeco» o «cámbiale el pelo a mi personaje». Su personaje sale en sus reels sin grabar y se hace una vez: queda guardado en su carpeta para todos.
-
-1. Pide el motor `personaje` con `drazo_motor` (con el `proyecto_id` del reel en el que estéis) e instálalo como cualquier motor.
-2. Pregúntale los rasgos en una conversación corta, uno por mensaje y solo de las listas del motor: cuerpo, piel, pelo y su color, ropa y su color (y si lleva el logo de su marca en el pecho), hasta tres accesorios y la cara (ojos, cejas, boca). Si no sabe, propón tú en una línea.
-3. Crea el personaje y su hoja (poses, caras, bocas al hablar y vistas). **Mira la hoja tú primero**; después enséñasela. Si dice «vale», queda así; si quiere cambiar algo, se cambia ese rasgo y se hace otra hoja.
-
-Nunca se hace a partir de una foto ni para que se parezca a él o a otra persona: si lo pide, dile que el personaje se elige de las listas y ofrécele los rasgos más cercanos. La boca se mueve sola con su voz.
 
 ## Al entregar un vídeo
 
@@ -216,31 +206,23 @@ Como mucho tres efectos por vídeo y cada uno con un motivo en lo que dice; si p
 
 Para E-21 a E-23: `node motores/persona/persona.mjs ver E-nn`, pide también el motor `recorte` y sigue con «Cuando pide pantalla partida, notitas o un fondo de color liso», porque todos necesitan a la persona en la toma.
 
-### E-24 a E-41 y los estilos A-nn (motores `reel-3d`, `reel-pixel` y `reel-mundo`)
+### E-24 a E-41 (motores `reel-3d`, `reel-pixel` y `reel-mundo`)
 
-Con «ponle el efecto E-27», «quiero el E-24 en la frase…» o «hazme un reel en el estilo A-03». Cada efecto y cada
-estilo tiene su número, su nombre, lo que se ve y su comando, y su motor los trae en su catálogo: pide el motor con
-`drazo_motor` y léelo de ahí, nunca de memoria. Al usuario se le enseñan el número, el nombre, qué se ve y lo que
-necesita; nunca el nombre interno. Un número que no está en el catálogo no existe: díselo y enséñale la lista.
+Con «ponle el efecto E-27» o «quiero el E-24 en la frase…». Cada efecto tiene su número, su nombre, lo que se ve y
+su comando, y su motor los trae en su catálogo: pide el motor con `drazo_motor` y léelo de ahí, nunca de memoria. Al
+usuario se le enseñan el número, el nombre, qué se ve y lo que necesita; nunca el nombre interno. Un número que no
+está en el catálogo no existe: díselo y enséñale la lista.
 
 - **E-24 a E-29 y E-40** (motor `reel-3d`): lista con visto bueno, línea que despega, fotos descartadas, columnas
-  que crecen, marcador que sube, ficha con trayectoria y collage de papel. Van dentro de un reel sin grabar o
-  encima de su vídeo de siempre; sobre su vídeo salen abajo, sin taparle la cara, con los colores y las letras de su
-  marca. Lo que falte (la frase, la cifra, las fotos, los puntos de la lista) se pide de uno en uno, y el segundo
-  sale de las palabras con tiempo del vídeo.
+  que crecen, marcador que sube, ficha con trayectoria y collage de papel. Van encima de su vídeo de siempre:
+  salen abajo, sin taparle la cara, con los colores y las letras de su marca. Lo que falte (la frase, la cifra, las
+  fotos, los puntos de la lista) se pide de uno en uno, y el segundo sale de las palabras con tiempo del vídeo.
 - **E-30 a E-39** (motor `reel-pixel`): dentro del móvil, chat que cambia, lista de cierre, comentario con
   palabra, antes y después, chispas en la caja, niveles, panel de progreso, mosaico final y terminal de una línea.
   Ventanas genéricas: si quiere enseñar una app o una web de verdad, que sea con su captura en E-30.
 - **E-41** (motor `reel-mundo`): palancas y llaves, un panel en 3D que se enciende con cada cosa que nombra.
 - **E-27 solo enseña cifras de sus datos.** Pídele el fichero de donde salen (una hoja exportada, un texto) y no
   pongas ninguna cifra que no esté en él: ni redondeada ni inventada. Si no lo tiene, no hay E-27.
-- **Los estilos A-nn** son el aspecto de un reel sin grabar (peluche, papel, holograma, plano, cine con datos,
-  low-poly, juguete, collage de papel y los pintados: pincel, trazo vivo, apertura tipográfica y acuarela). Se
-  eligen al empezar el reel sin grabar y se cambian en su plano a plano; los pintados no llevan personaje. Si el
-  usuario quiere verlos antes, enséñale la muestra de cada uno.
-- **A-08 rollo código** (motor `reel-pixel`: ventanas donde se teclea lo que dice) y **A-09 mundo ilustrado**
-  (motor `reel-mundo`: su personaje viaja por cinco mundos de juguete). Los dos piden también el motor `reel-3d`, y
-  se pueden mezclar plano a plano en el mismo reel. El contador del rollo código solo cuenta una cifra que se dice.
 - Como mucho tres efectos por vídeo y nunca dos a la vez; cada uno con un motivo en lo que se dice. Después de
   ponerlo, mira sus fotogramas antes de renderizar.
 

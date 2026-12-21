@@ -2,6 +2,12 @@
 
 Una entrada por versión, la última arriba. Las líneas con `- ` son para el miembro: español llano, de 100 caracteres como mucho, sin nombres de herramientas ni de ficheros. Lo interno va después de `Equipo:`. Lo lee `scripts/paquete/generar.mjs` y lo exige el revisor.
 
+## 0.35.0 · 2026-12-21
+
+- Los reels sin grabar se hacen con los diez formatos; si pides tu muñeco, es tu mini.
+
+Equipo: fuera de la skill drazo los 14 estilos A-nn y la sección «Tu personaje» (decisión de David del 21-dic). «Quiero mi personaje» y «hazme mi muñeco» pasan a formato-tu-mini, con dos casos de disparo nuevos. Los efectos E-24 a E-41 van solo sobre el vídeo de siempre. El editor quita lo mismo del plan del reel sin grabar y de las fichas de sus motores.
+
 ## 0.34.0 · 2026-12-21
 
 - Diez formatos de vídeo nuevos sin grabarte: pide uno por su nombre y el editor lo monta igual.

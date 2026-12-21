@@ -1,10 +1,10 @@
 {
   "esquema": 1,
   "nombre": "Drazo Editor",
-  "version": "0.34.0",
+  "version": "0.35.0",
   "publicado_el": "2026-12-21",
   "novedades": [
-    "Diez formatos de vídeo nuevos sin grabarte: pide uno por su nombre y el editor lo monta igual."
+    "Los reels sin grabar se hacen con los diez formatos; si pides tu muñeco, es tu mini."
   ],
   "skills": [
     {
