@@ -1,6 +1,6 @@
-# Drazo Pro
+# Drazo Editor
 
-Drazo Pro edita tus vídeos dentro de Claude, en tu propio ordenador. Le dices «edítame el vídeo» y Claude lo monta siguiendo el método de Drazo: cortes, subtítulos con tu estilo, ritmo, sonido y render final.
+Drazo Editor edita tus vídeos dentro de Claude, en tu propio ordenador. Le dices «edítame el vídeo» y Claude lo monta siguiendo el método de Drazo: cortes, subtítulos con tu estilo, ritmo, sonido y render final.
 
 ## Qué necesitas
 
@@ -15,7 +15,7 @@ Drazo Pro edita tus vídeos dentro de Claude, en tu propio ordenador. Le dices �
 2. En la app, abre la pestaña **Code** y elige una carpeta, por ejemplo una carpeta «Drazo» dentro de Documentos.
 3. Pega este mensaje en el chat, con tu clave al final:
 
-   > Instala Drazo Pro siguiendo https://raw.githubusercontent.com/davidmadrazo/drazo-pro/main/INSTALAR.md. Mi clave de licencia es drz_…
+   > Instala Drazo Editor siguiendo https://raw.githubusercontent.com/davidmadrazo/drazo-pro/main/INSTALAR.md. Mi clave de licencia es drz_…
 
 4. Claude lo instala todo sin preguntarte. Tú solo aceptas los permisos que te pida en el chat. En Windows verás también ventanas «¿Quieres permitir que esta aplicación haga cambios?»: pulsa **Sí**. En Mac puede abrirse una ventana de Apple para instalar las herramientas de desarrollo: pulsa **Instalar**.
 5. Cuando Claude te lo diga, **cierra la app del todo y vuelve a abrirla**.
@@ -48,9 +48,9 @@ Si quieres cambiar un vídeo que no es el último, dile cuál.
 
 ### Vídeos con tu clon (opcional)
 
-Drazo Pro trae la skill `clon`: hace vídeos con tu cara y tu voz hablando a cámara, sin que te grabes, a partir de un guion tuyo, y después Drazo los edita con tu marca. Pídelo con «con mi clon», «que lo grabe mi clon» o pegando el encargo de «Tu clon» en la comunidad.
+Drazo Editor trae la skill `clon`: hace vídeos con tu cara y tu voz hablando a cámara, sin que te grabes, a partir de un guion tuyo, y después Drazo los edita con tu marca. Pídelo con «con mi clon», «que lo grabe mi clon» o pegando el encargo de «Tu clon» en la comunidad.
 
-Es opcional y pide cuentas tuyas, que se pagan aparte de Drazo Pro:
+Es opcional y pide cuentas tuyas, que se pagan aparte de Drazo Editor:
 
 - **HeyGen**, que hace el clon. Lo conectas en tu Claude con tu cuenta, y el clon lo creas una vez en HeyGen con tu permiso: solo puedes clonarte a ti. Los vídeos gastan créditos de tu cuenta de HeyGen, y Claude te dice antes qué gastará y espera tu sí.
 - **ElevenLabs**, solo si quieres tu voz clonada. Con tu nota de voz, que es lo que mejor pasa por ti, no hace falta.
@@ -84,7 +84,7 @@ La transcripción, el montaje y el render se hacen en tu equipo. Los reels que n
 - HyperFrames, el motor con el que se montan los vídeos (su navegador y sus guías).
 - Las fuentes libres de las plantillas: Anton, Caveat, Poppins, Inter y JetBrains Mono (de Google Fonts, licencia OFL).
 - Opcional: Tesseract, de Mirage. Si lo instalas, aceptas sus condiciones de uso.
-- El plugin de Drazo para Claude (versión 0.32.0), conectado con tu clave. Incluye dos ayudantes internos, `drazo-director` y `drazo-revisor`, que Claude lanza solo cuando hace falta; el instalador también deja permitidas en tu configuración de Claude las herramientas de Drazo. Con esta versión, el paquete lleva ahora también la ayuda de la entrevista, tu historia, las ideas de tus comentarios y la lectura de capturas. Lleva también tu página de venta, su vídeo y tu producto propio: tu Claude los escribe en tu ordenador y los publicas tú, en tu propia cuenta.
+- El plugin de Drazo para Claude (versión 0.33.0), conectado con tu clave. Incluye dos ayudantes internos, `drazo-director` y `drazo-revisor`, que Claude lanza solo cuando hace falta; el instalador también deja permitidas en tu configuración de Claude las herramientas de Drazo. Con esta versión, el paquete lleva ahora también la ayuda de la entrevista, tu historia, las ideas de tus comentarios y la lectura de capturas. Lleva también tu página de venta, su vídeo y tu producto propio: tu Claude los escribe en tu ordenador y los publicas tú, en tu propia cuenta.
 - El paquete lleva ahora también Hazlo Viral: tu ruta, tu racha, tu semana y el método; la primera vez, Claude Code te pide entrar con tu cuenta de Hazlo Viral. Es un solo paquete con un solo registro de cambios (`plugins/drazo/CHANGELOG.md`). Las licencias de lo que instala están en [`plugins/drazo/LICENCIAS.md`](plugins/drazo/LICENCIAS.md).
 
 Lo de Drazo se guarda en su propia carpeta: `%LOCALAPPDATA%\Drazo` en Windows y `~/.local/share/drazo` en Mac.
@@ -108,7 +108,7 @@ Soporte de **ProfimaxIA**: escríbenos a davidmadrazo@profimaxia.com o por el Wh
 
 ## Desinstalar
 
-Pídele a Claude: «Desinstala Drazo Pro: quita sus entradas de mis ajustes de Claude (extraKnownMarketplaces.drazo, enabledPlugins drazo@drazo y pluginConfigs drazo@drazo) con copia de seguridad, y borra la carpeta de Drazo». En Mac, que quite también las líneas «Drazo Pro» de `~/.zshenv`, `~/.zprofile` y `~/.zshrc`.
+Pídele a Claude: «Desinstala Drazo Editor: quita sus entradas de mis ajustes de Claude (extraKnownMarketplaces.drazo, enabledPlugins drazo@drazo y pluginConfigs drazo@drazo) con copia de seguridad, y borra la carpeta de Drazo». En Mac, que quite también las líneas «Drazo Editor» de `~/.zshenv`, `~/.zprofile` y `~/.zshrc`.
 
 ## Alternativa: instalar desde la terminal
 

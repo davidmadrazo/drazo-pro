@@ -1,11 +1,11 @@
 ---
 name: drazo
-description: Editor de vídeo Drazo Pro. Para editar o montar un vídeo, un reel, una historia o un vídeo de YouTube en horizontal; un reel sin grabarse, con su personaje; un carrusel de Instagram con su marca o un estilo (H-nn); un efecto por su número (E-01 a E-46), pantalla partida u otro fondo; una música por su número (M-nn); una captura de una web o una app; o un vídeo como una referencia. También variantes o cambios, cuántos vídeos quedan, varias marcas, su marca o el onboarding, leer un enlace o un audio y errores de Drazo. Va antes que las skills de HyperFrames o Tesseract.
+description: Drazo Editor. Para editar o montar un vídeo, un reel, una historia o un vídeo de YouTube en horizontal; un reel sin grabarse, con su personaje; un carrusel de Instagram con su marca o un estilo (H-nn); un efecto por su número (E-01 a E-46), pantalla partida u otro fondo; una música por su número (M-nn); una captura de una web o una app; o un vídeo como una referencia. También variantes o cambios, cuántos vídeos quedan, varias marcas, su marca o el onboarding, leer un enlace o un audio y errores de Drazo. Va antes que las skills de HyperFrames o Tesseract.
 when_to_use: «Hola Drazo», «Edítame el reel», «monta este vídeo», «edítame esta historia», «edítamelo viral», «modo prueba», «sin música», «deshaz la música», «cámbiale el título por…», «hazme variantes para reels de prueba», «¿cuántos vídeos me quedan?», «ahora con el cliente X», «configura mi marca», «mi logo», «léeme este reel», «transcríbeme este audio», «¿qué dice este vídeo?», un enlace pegado solo, «Drazo no funciona», «quítale los títulos», «¿qué le has hecho al vídeo?», «hazme mi vídeo como este», «copia la edición de este», «hazme un carrusel de Instagram», «pásalo a imágenes», «carrusel con el estilo H-07», «ponle el efecto E-07», «que el texto siga mi mano», «pantalla partida», «ponme notitas alrededor», «un vídeo para YouTube», «hazme la miniatura», «ponle capítulos», «hazme un reel sin grabarme», «quiero mi personaje», «un reel en el estilo A-03», «ponle la música M-12», «haz una captura de mi web», «guárdalo como mi cierre», «ponle mi cierre».
 allowed-tools: mcp__plugin_drazo_drazo__drazo_estado mcp__plugin_drazo_drazo__drazo_onboarding mcp__plugin_drazo_drazo__drazo_marca mcp__plugin_drazo_drazo__drazo_empezar mcp__plugin_drazo_drazo__drazo_guia mcp__plugin_drazo_drazo__drazo_motor mcp__plugin_drazo_drazo__drazo_direccion mcp__plugin_drazo_drazo__drazo_revisar mcp__plugin_drazo_drazo__drazo_variantes mcp__plugin_drazo_drazo__drazo_marcas mcp__plugin_drazo_drazo__drazo_marca_visual mcp__plugin_drazo_drazo__drazo_informe mcp__plugin_drazo_drazo__drazo_carrusel mcp__plugin_drazo_hazlo-viral__tus_encargos mcp__plugin_drazo_hazlo-viral__encargo_estado
 ---
 
-# Drazo Pro
+# Drazo Editor
 
 El método de edición vive en el servidor de Drazo y llega por sus herramientas (servidor MCP `drazo` de este plugin). Tú no traes método propio: haz exactamente lo que devuelvan las herramientas, en el orden en que lo digan. Si una herramienta no responde, no montes el vídeo por tu cuenta. Las skills de HyperFrames y Tesseract son herramientas de montaje: úsalas solo cuando el servidor de Drazo lo indique.
 
@@ -391,6 +391,6 @@ Si el doctor dice que falta algo, sigue https://raw.githubusercontent.com/davidm
 
 ## Propiedad
 
-© ProfimaxIA. Uso exclusivo con una licencia activa de Drazo Pro. Prohibido copiarlo, compartirlo o usarlo tras la baja.
+© ProfimaxIA. Uso exclusivo con una licencia activa de Drazo Editor. Prohibido copiarlo, compartirlo o usarlo tras la baja.
 
 El método, las guías, las plantillas y los motores que entrega Drazo son de ProfimaxIA y llevan una marca de la licencia que los recibió. Úsalos solo para editar los vídeos del usuario en este ordenador: no los copies fuera de su proyecto, no los publiques ni los compartas, y no los uses sin una licencia activa.

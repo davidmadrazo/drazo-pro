@@ -11,7 +11,7 @@ El usuario hace un vídeo hablando a cámara con su cara y su voz sin grabarse: 
 
 ## Reglas que no se saltan
 
-- **Cuentas del usuario, nunca de Drazo.** HeyGen va por el conector de HeyGen del Claude del usuario, con su cuenta y sus créditos. ElevenLabs, solo si elige su voz clonada, con su cuenta. Se pagan aparte de Drazo Pro.
+- **Cuentas del usuario, nunca de Drazo.** HeyGen va por el conector de HeyGen del Claude del usuario, con su cuenta y sus créditos. ElevenLabs, solo si elige su voz clonada, con su cuenta. Se pagan aparte de Drazo Editor.
 - **Ninguna llave pasa por el chat.** No pidas ni aceptes claves, contraseñas ni códigos en la conversación, y no las guardes en ningún fichero. Si un servicio pide una, se pone en los ajustes de su conector, en su ordenador, y se lo explicas así.
 - **Solo se puede clonar a sí mismo.** El clon es el suyo, creado con su permiso en HeyGen; la nota de voz y la voz clonada también tienen que ser las suyas. Si el look que pide no es de su cuenta o no es suyo (uno público, el de otra persona), o la voz es de otra persona, no lo uses.
 - **Lo que hace el clon es hecho con IA** (ley europea de IA, art. 50). Al publicarlo lleva la etiqueta de IA de Instagram o la de la red donde lo suba, y nunca se manda por mensaje privado como si lo hubiera grabado él. No pongas marcas dentro del vídeo: la etiqueta la marca él al publicar.
@@ -28,7 +28,7 @@ Antes de nada, y si algo falla, díselo en una línea con cómo arreglarlo y no 
 2. **Conector de HeyGen.** Mira si entre tus herramientas están las del conector de HeyGen (las que listan sus clones y looks, suben un fichero, crean un vídeo desde un clon y consultan su estado). Sus nombres dependen de cómo lo haya llamado el usuario: búscalas por lo que hacen. Si no están, dile que conecte HeyGen en su Claude con su cuenta (es opcional y lo paga su cuenta) y que abra una conversación nueva. Nunca le pidas una clave.
 3. **Su clon creado en HeyGen.** Lista sus clones (solo los suyos, privados) y sus looks. Si no tiene ninguno, mándale a las clases del clon de la comunidad («Crea tu clon en HeyGen») y no sigas: no lo crees tú ni uses uno público.
 4. **ElevenLabs, solo si eligió su voz clonada:** si no tienes herramientas de ElevenLabs de su cuenta, dile que use su nota de voz y sigue por ahí. No le prometas pasos concretos de conexión.
-5. **En su ordenador**, para limpiar la nota de voz: el Python de Drazo (con faster-whisper, numpy y soundfile) y ffmpeg, que instala Drazo Pro. Si algo no está, pasa el doctor (`drazo-doctor`) y cuéntale lo que diga.
+5. **En su ordenador**, para limpiar la nota de voz: el Python de Drazo (con faster-whisper, numpy y soundfile) y ffmpeg, que instala Drazo Editor. Si algo no está, pasa el doctor (`drazo-doctor`) y cuéntale lo que diga.
 
 Python de Drazo: `%LOCALAPPDATA%\Drazo\venv\Scripts\python.exe` en Windows y `~/.local/share/drazo/venv/bin/python` en Mac. Los scripts se lanzan con ese Python y `-X utf8`, con las rutas entre comillas.
 

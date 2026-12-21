@@ -96,9 +96,9 @@ export function registrar(a, { licencia, fuenteLocal }) {
 
 // Lo lee cualquier conversación abierta en la carpeta de Drazo, también si el plugin no ha cargado.
 const BLOQUE_CARPETA = `<!-- drazo -->
-# Carpeta de Drazo Pro
+# Carpeta de Drazo Editor
 
-Aquí se editan los vídeos con Drazo Pro.
+Aquí se editan los vídeos con Drazo Editor.
 
 - \`videos/\`: los vídeos editados. Cada versión que le enseñes al usuario y el vídeo final se guardan aquí.
 - \`proyectos/\`: el trabajo de cada vídeo, una carpeta por vídeo. La crea Drazo; el usuario no necesita abrirla.

@@ -1,6 +1,6 @@
-# Instalar Drazo Pro — instrucciones para Claude
+# Instalar Drazo Editor — instrucciones para Claude
 
-Este documento es para ti, Claude. Un cliente de Drazo Pro te ha pegado este enlace y su clave de licencia (empieza por `drz_`, o por `drzc_` si es una cuenta de agencia con varias marcas). Lo instalas tú con tus herramientas; la persona solo aprueba los permisos en el chat.
+Este documento es para ti, Claude. Un cliente de Drazo Editor te ha pegado este enlace y su clave de licencia (empieza por `drz_`, o por `drzc_` si es una cuenta de agencia con varias marcas). Lo instalas tú con tus herramientas; la persona solo aprueba los permisos en el chat.
 
 Si lo has leído con una herramienta que resume, descárgalo entero con la terminal (`Invoke-WebRequest` en Windows, `curl` en Mac) y léelo completo antes de empezar: las órdenes tienen que ir exactas.
 
@@ -21,7 +21,7 @@ Una cuenta de agencia se instala igual: el mensaje es «Instala Drazo siguiendo 
 
 - **Windows 10 u 11**: usa la herramienta PowerShell para todo este documento.
 - **macOS 13 o superior**: usa la terminal Bash.
-- **Otro (Linux, WSL)**: dile que Drazo Pro funciona en Windows y en Mac, y para.
+- **Otro (Linux, WSL)**: dile que Drazo Editor funciona en Windows y en Mac, y para.
 
 ## 2. Descarga el instalador
 
@@ -78,7 +78,7 @@ Di algo como: «Ahora conecto Drazo con tu Claude, guardo tu clave y preparo est
 
 `$PWD` es la carpeta de esta conversación: la que el usuario eligió para Drazo.
 
-El paso `registrar` deja además permitidas en los ajustes del usuario las herramientas de Drazo (`permissions.allow`, sin tocar sus otras reglas, con copia de seguridad). El plugin (0.32.0) trae dos ayudantes internos, `drazo-director` y `drazo-revisor`, que Claude lanza solo cuando hace falta: no hay nada que configurar. Con esta versión, el paquete lleva ahora también la ayuda de la entrevista, tu historia, las ideas de tus comentarios y la lectura de capturas. Lleva también tu página de venta, su vídeo y tu producto propio: tu Claude los escribe en tu ordenador y los publicas tú, en tu propia cuenta. El plugin lleva ahora también Hazlo Viral: tu ruta, tu racha, tu semana y el método; la primera vez, Claude Code te pide entrar con tu cuenta de Hazlo Viral. El instalador pasa además el sistema (`mac` o `windows`) al instalar el plugin. Trae también la skill opcional `clon` (vídeos con su clon de HeyGen): no se configura aquí. Si el usuario la quiere, necesita su propia cuenta de HeyGen conectada en su Claude (y la de ElevenLabs solo para su voz clonada), que se pagan aparte, y nunca se le pide una clave en el chat.
+El paso `registrar` deja además permitidas en los ajustes del usuario las herramientas de Drazo (`permissions.allow`, sin tocar sus otras reglas, con copia de seguridad). El plugin (0.33.0) trae dos ayudantes internos, `drazo-director` y `drazo-revisor`, que Claude lanza solo cuando hace falta: no hay nada que configurar. Con esta versión, el paquete lleva ahora también la ayuda de la entrevista, tu historia, las ideas de tus comentarios y la lectura de capturas. Lleva también tu página de venta, su vídeo y tu producto propio: tu Claude los escribe en tu ordenador y los publicas tú, en tu propia cuenta. El plugin lleva ahora también Hazlo Viral: tu ruta, tu racha, tu semana y el método; la primera vez, Claude Code te pide entrar con tu cuenta de Hazlo Viral. El instalador pasa además el sistema (`mac` o `windows`) al instalar el plugin. Trae también la skill opcional `clon` (vídeos con su clon de HeyGen): no se configura aquí. Si el usuario la quiere, necesita su propia cuenta de HeyGen conectada en su Claude (y la de ElevenLabs solo para su voz clonada), que se pagan aparte, y nunca se le pide una clave en el chat.
 
 Comprobación: `-> [registrar] ok: registrado y descargado`, y en esta carpeta, `videos` y `CLAUDE.md`. Si los ajustes no son JSON válido, el instalador no los toca: díselo al usuario y ofrécele el soporte.
 

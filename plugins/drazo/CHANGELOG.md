@@ -2,6 +2,12 @@
 
 Una entrada por versión, la última arriba. Las líneas con `- ` son para el miembro: español llano, de 100 caracteres como mucho, sin nombres de herramientas ni de ficheros. Lo interno va después de `Equipo:`. Lo lee `scripts/paquete/generar.mjs` y lo exige el revisor.
 
+## 0.33.0 · 2026-12-21
+
+- El editor se llama ahora Drazo Editor. Funciona igual y con tu misma clave.
+
+Equipo: «Drazo Pro» pasa a «Drazo Editor» en todo lo que ve el usuario (README, INSTALAR, instaladores, doctor, avisos, plugin.json, marketplace.json, paquete y skills). No cambian el repo davidmadrazo/drazo-pro, el identificador drazo@drazo, las licencias drz_ ni las rutas de instalación. Lo decidió David el 21-dic («se llama drazo editor para todos»).
+
 ## 0.32.0 · 2026-12-21
 
 - Graba una vez tu cierre y Drazo lo pega al final de los vídeos que piden algo.

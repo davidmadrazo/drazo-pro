@@ -1,10 +1,10 @@
 {
   "esquema": 1,
-  "nombre": "Drazo Pro",
-  "version": "0.32.0",
+  "nombre": "Drazo Editor",
+  "version": "0.33.0",
   "publicado_el": "2026-12-21",
   "novedades": [
-    "Graba una vez tu cierre y Drazo lo pega al final de los vídeos que piden algo."
+    "El editor se llama ahora Drazo Editor. Funciona igual y con tu misma clave."
   ],
   "skills": [
     {

@@ -1,5 +1,5 @@
 {
-  "description": "Drazo Pro: al arrancar, avisa si el Node.js del equipo no tiene el último parche de seguridad y pide a Claude mirar si hay encargos de Hazlo Viral. Nunca bloquea.",
+  "description": "Drazo Editor: al arrancar, avisa si el Node.js del equipo no tiene el último parche de seguridad y pide a Claude mirar si hay encargos de Hazlo Viral. Nunca bloquea.",
   "hooks": {
     "SessionStart": [
       {
