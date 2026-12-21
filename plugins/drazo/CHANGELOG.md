@@ -2,6 +2,12 @@
 
 Una entrada por versión, la última arriba. Las líneas con `- ` son para el miembro: español llano, de 100 caracteres como mucho, sin nombres de herramientas ni de ficheros. Lo interno va después de `Equipo:`. Lo lee `scripts/paquete/generar.mjs` y lo exige el revisor.
 
+## 0.31.0 · 2026-12-21
+
+- Pide la música por su número («ponle la música M-12») y suena esa pista exacta.
+
+Equipo: el motor sonido del editor reparte musica-numeros.json y mezcla.py --musica-pista acepta M-nn (drazo 826e549); la skill drazo ya no pide musica-lista.json, que no se reparte. Si el número no existe, la mezcla avisa y no suena otra. Lo pidió la Terminal para «Montar» (tramo 6, fase 6).
+
 ## 0.30.0 · 2026-12-21
 
 - Las escenas de tu historia se guardan en tu ficha en cuanto les das tu sí.

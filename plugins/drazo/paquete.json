@@ -1,10 +1,10 @@
 {
   "esquema": 1,
   "nombre": "Drazo Pro",
-  "version": "0.30.0",
+  "version": "0.31.0",
   "publicado_el": "2026-12-21",
   "novedades": [
-    "Las escenas de tu historia se guardan en tu ficha en cuanto les das tu sí."
+    "Pide la música por su número («ponle la música M-12») y suena esa pista exacta."
   ],
   "skills": [
     {

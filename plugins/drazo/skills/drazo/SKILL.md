@@ -281,13 +281,12 @@ Con «hazme un carrusel», «carrusel de Instagram» o «pásalo a imágenes»: 
 
 ## Música por número
 
-Con «ponle la música M-12» o «pon la pista M-05»: el usuario elige una pista de la lista de música por su número `M-nn`. La lista es el fichero `musica-lista.json` (versión 1: por pista `id`, `numero`, `animos`, `bpm`, `dur_s`, `licencia`, `fuente`, `autor` si lo hay y `tiene_golpe_final`); no lleva ficheros ni enlaces, y las pistas están ya en este ordenador, con la biblioteca de sonido de Drazo.
+Con «ponle la música M-12» o «pon la pista M-05»: el usuario elige una pista del catálogo de música de la comunidad por su número `M-nn`. Las pistas ya están en este ordenador, con la biblioteca de sonido de Drazo, y el reparto de números (`musica-numeros.json`) llega con el motor `sonido`.
 
-1. **Buscar el número**: léelo en `musica-lista.json` (en la carpeta de Drazo o donde el usuario te diga). Si no tienes el fichero, pídeselo en una línea (la lista aún no se reparte sola: si no la tiene, díselo y no inventes números). Si el número no está, díselo y no elijas otra por tu cuenta.
-2. **Ponerla**: con el `id` de esa pista, en la mezcla del vídeo con el motor `sonido`: `mezcla.py --musica-pista <id>` (si el `id` no existe, avisa y no suena otra). Sigue igual que siempre: la música baja bajo la voz y, si `tiene_golpe_final` es `true`, acaba en el golpe final de la pista (`--musica-sin-final` para que no lo busque).
-3. **Contarlo**: dile cuál ha sonado (número, ánimo, duración) y apunta en el `LEEME.md` del vídeo el `id`, la licencia y la fuente de la pista.
+1. **Ponerla**: en la mezcla del vídeo, con el motor `sonido`: `mezcla.py --musica-pista M-12`, con el número tal cual te lo ha dicho. Si la mezcla dice que ese número no existe, díselo en una línea y no elijas otra por tu cuenta. Sigue igual que siempre: la música baja bajo la voz y, si la pista tiene golpe final, acaba en él (`--musica-sin-final` para que no lo busque).
+2. **Contarlo**: dile qué pista ha sonado, con el número que da la mezcla, y apunta en el `LEEME.md` del vídeo el número, el `id`, la licencia y la fuente que dice la mezcla.
 
-La música solo suena si el usuario la pide. «Sin música» y «deshaz la música» funcionan como siempre. La lista no cambia nunca el número de una pista.
+La música solo suena si el usuario la pide. «Sin música» y «deshaz la música» funcionan como siempre. Una pista no cambia nunca de número.
 
 ## Capturas de una web o una app
 
