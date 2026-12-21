@@ -2,6 +2,12 @@
 
 Una entrada por versión, la última arriba. Las líneas con `- ` son para el miembro: español llano, de 100 caracteres como mucho, sin nombres de herramientas ni de ficheros. Lo interno va después de `Equipo:`. Lo lee `scripts/paquete/generar.mjs` y lo exige el revisor.
 
+## 0.32.0 · 2026-12-21
+
+- Graba una vez tu cierre y Drazo lo pega al final de los vídeos que piden algo.
+
+Equipo: motor nuevo cierre en el editor (guardar, ver, pegar y borrar sobre marca/cierre/, con ffmpeg) y sección «Tu cierre» en la skill drazo, con sus frases en when_to_use. Se pregunta una vez al empezar un reel o un vídeo de YouTube si hay cierre guardado y se pega en la entrega, tras la versión aprobada y masterizada. Lo enseña la clase de vender 4.4 (EMB-147).
+
 ## 0.31.0 · 2026-12-21
 
 - Pide la música por su número («ponle la música M-12») y suena esa pista exacta.
