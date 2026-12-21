@@ -2,6 +2,12 @@
 
 Una entrada por versión, la última arriba. Las líneas con `- ` son para el miembro: español llano, de 100 caracteres como mucho, sin nombres de herramientas ni de ficheros. Lo interno va después de `Equipo:`. Lo lee `scripts/paquete/generar.mjs` y lo exige el revisor.
 
+## 0.30.0 · 2026-12-21
+
+- Las escenas de tu historia se guardan en tu ficha en cuanto les das tu sí.
+
+Equipo: la comunidad guarda la historia directa con guardar_historia de Studio, sin propuesta (por_revisar_en: null), como acordamos con la Terminal el 21-dic. tu-historia no quita ni cambia escenas que ya tenía salvo que él lo pida y dice dónde verla según la respuesta: si trae dónde revisarla, como propuesta; si no, ya guardada. La entrevista sigue como propuesta por revisar.
+
 ## 0.29.0 · 2026-12-21
 
 - Tu Claude lee entero el guion de tu vídeo antes de revisarlo, multiplicarlo o cambiar su gancho.

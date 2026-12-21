@@ -75,7 +75,7 @@
     },
     "tu-historia": {
       "nombre": "Tu historia en escenas",
-      "para": "Sacas hasta diez escenas verdaderas de tu historia y las dejas propuestas para que las revises.",
+      "para": "Sacas hasta diez escenas verdaderas de tu historia y, con tu sí, se guardan en tu ficha.",
       "grupo": "escribir",
       "prueba": "Ayúdame a contar mi historia en escenas."
     },

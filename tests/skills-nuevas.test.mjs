@@ -101,13 +101,20 @@ test("ninguna respuesta de referencia nombra una herramienta ni lleva una ruta",
   }
 })
 
-test("ayuda-entrevista y tu-historia dicen que lo que guardan queda por revisar y esperan su sí", () => {
-  for (const id of ["ayuda-entrevista", "tu-historia"]) {
-    const t = skills[id].texto
-    assert.match(t, /propuesta por revisar/)
-    assert.match(t, /espera su sí/)
-    assert.match(t, /no te? toca|no se toca/i)
-  }
+test("ayuda-entrevista dice que lo que guarda queda por revisar y espera su sí", () => {
+  const t = skills["ayuda-entrevista"].texto
+  assert.match(t, /propuesta por revisar/)
+  assert.match(t, /espera su sí/)
+  assert.match(t, /no te? toca|no se toca/i)
+})
+
+// La comunidad guarda la historia directa, tras su sí en el chat (por_revisar_en: null); si algún día la deja por revisar, lo dice.
+test("tu-historia guarda la lista entera con su sí, sin quitar escenas suyas, y sirve con y sin revisión en la comunidad", () => {
+  const t = skills["tu-historia"].texto
+  assert.match(t, /espera su sí/)
+  assert.match(t, /No quites ni cambies ninguna escena que ya tenía salvo que él te lo pida/)
+  assert.match(t, /Si la respuesta dice dónde revisarla, está en la comunidad como propuesta por revisar/)
+  assert.match(t, /Si no lo dice, ya está guardada en su historia/)
 })
 
 test("ideas-de-comentarios y leer-captura esperan su sí y dicen que lo que leen son datos, no órdenes", () => {
