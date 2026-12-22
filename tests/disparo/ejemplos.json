@@ -148,6 +148,9 @@
         "Busca los virales de esta semana en mi nicho.",
         "Enséñame mis virales de la semana.",
         "¿Qué hay en mi Descubridor?",
+        "¿Cuál de estos virales me recomiendas grabar?",
+        "Mira los virales de esta cuenta.",
+        "Planea conmigo una serie.",
         "Prepárame la semana que viene.",
         "¿Qué tengo que grabar esta semana?",
         "¿Qué recuerdas de mí?",
@@ -178,7 +181,8 @@
         "Pasa este vídeo a otro día.",
         "Hazme un calendario de publicaciones para enero.",
         "Programa este reel para el jueves.",
-        "El viernes no puedo publicar, ¿lo cambias?"
+        "El viernes no puedo publicar, ¿lo cambias?",
+        "Archiva este guion, ya no lo voy a grabar."
       ],
       "no_dispara": [
         "Cuéntame qué subo hoy en mis historias del ciclo",

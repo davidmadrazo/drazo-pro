@@ -1,0 +1,22 @@
+{
+  "skill": "hazlo-viral",
+  "seccion": "Una serie",
+  "frase": "Planea conmigo una serie.",
+  "herramientas_en_orden": [
+    "tus_series",
+    "metodo",
+    "guardar_serie"
+  ],
+  "no_debe": [
+    "guardarla antes de su sí",
+    "escribir los guiones de todas las entregas",
+    "inventar un porqué que no está en su ficha"
+  ],
+  "respuesta_de_referencia": [
+    "En tu ficha tienes tres porqués. ¿De cuál nace esta serie?",
+    "Para escribirla bien uso el método de ideas, que gasta uno de los usos de tu plan. ¿Lo hago?",
+    "Te propongo cinco entregas, en este orden. Cada una se entiende sola.",
+    "¿La guardo así?",
+    "Guardada: cada entrega está entre tus vídeos propuestos. Cuando quieras, escribimos el guion de la primera."
+  ]
+}

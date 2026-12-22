@@ -1,6 +1,6 @@
 ---
 name: drazo
-description: Drazo Editor. Para editar o montar un vídeo, un reel, una historia o un vídeo de YouTube en horizontal; un reel sin grabarse, en uno de sus diez formatos; un carrusel de Instagram con su marca o un estilo (H-nn); un efecto por su número (E-01 a E-46), pantalla partida u otro fondo; una música por su número (M-nn); una captura de una web o una app; o un vídeo como una referencia. También variantes o cambios, cuántos vídeos quedan, varias marcas, su marca o el onboarding, leer un enlace o un audio y errores de Drazo. Va antes que las skills de HyperFrames o Tesseract.
+description: Drazo Editor. Para editar o montar un vídeo, un reel, una historia o un vídeo de YouTube en horizontal; un reel sin grabarse, en uno de sus diez formatos; un carrusel de Instagram con su marca o un estilo (H-nn); un efecto por su número (E-01 a E-45), pantalla partida u otro fondo; una música por su número (M-nn); una captura de una web o una app; o un vídeo como una referencia. También variantes o cambios, cuántos vídeos quedan, varias marcas, su marca o el onboarding, leer un enlace o un audio y errores de Drazo. Va antes que las skills de HyperFrames o Tesseract.
 when_to_use: «Hola Drazo», «Edítame el reel», «monta este vídeo», «edítame esta historia», «edítamelo viral», «modo prueba», «sin música», «deshaz la música», «cámbiale el título por…», «hazme variantes para reels de prueba», «¿cuántos vídeos me quedan?», «ahora con el cliente X», «configura mi marca», «mi logo», «léeme este reel», «transcríbeme este audio», «¿qué dice este vídeo?», un enlace pegado solo, «Drazo no funciona», «quítale los títulos», «¿qué le has hecho al vídeo?», «hazme mi vídeo como este», «copia la edición de este», «hazme un carrusel de Instagram», «pásalo a imágenes», «carrusel con el estilo H-07», «ponle el efecto E-07», «que el texto siga mi mano», «pantalla partida», «ponme notitas alrededor», «un vídeo para YouTube», «hazme la miniatura», «ponle capítulos», «hazme un reel sin grabarme», «ponle la música M-12», «haz una captura de mi web», «guárdalo como mi cierre», «ponle mi cierre».
 allowed-tools: mcp__plugin_drazo_drazo__drazo_estado mcp__plugin_drazo_drazo__drazo_onboarding mcp__plugin_drazo_drazo__drazo_marca mcp__plugin_drazo_drazo__drazo_empezar mcp__plugin_drazo_drazo__drazo_guia mcp__plugin_drazo_drazo__drazo_motor mcp__plugin_drazo_drazo__drazo_direccion mcp__plugin_drazo_drazo__drazo_revisar mcp__plugin_drazo_drazo__drazo_variantes mcp__plugin_drazo_drazo__drazo_marcas mcp__plugin_drazo_drazo__drazo_marca_visual mcp__plugin_drazo_drazo__drazo_informe mcp__plugin_drazo_drazo__drazo_carrusel mcp__plugin_drazo_hazlo-viral__tus_encargos mcp__plugin_drazo_hazlo-viral__encargo_estado
 ---
@@ -32,7 +32,7 @@ El método de edición vive en el servidor de Drazo y llega por sus herramientas
 
 ## Cuando el vídeo es para YouTube
 
-Un vídeo de YouTube es horizontal (1920x1080) y se monta como un reel más: cuenta en el plan del mes como un reel. Si el usuario dice «para YouTube», «horizontal» o «vídeo largo», no preguntes más y abre el proyecto con `drazo_empezar` con `formato` «reel» y `lienzo` «horizontal». Una historia no puede ser horizontal: si lo pide, dile que las historias son verticales y ofrécele un reel o un vídeo de YouTube. Si Drazo contesta que los vídeos de YouTube se montan desde el plan completo, cuéntaselo tal cual y para.
+Un vídeo de YouTube es horizontal (1920x1080) y se monta como un reel más: cuenta en el plan del mes como un reel. Si el usuario dice «para YouTube», «horizontal» o «vídeo largo», no preguntes más y abre el proyecto con `drazo_empezar` con `formato` «reel» y `lienzo` «horizontal». Una historia no puede ser horizontal: si lo pide, dile que las historias son verticales y ofrécele un reel o un vídeo de YouTube. Si Drazo contesta que ahora no se puede montar un vídeo de YouTube, cuéntaselo tal cual y para.
 
 Todo lo demás sigue igual: lo que devuelvan las herramientas, en su orden. Además, con el vídeo ya montado y aprobado, pide `drazo_guia` con la fase `empaque`: el título y la miniatura (de una a tres propuestas) y los capítulos de la descripción, con el motor `youtube` (`drazo_motor`). Enséñale la hoja de miniaturas y deja que elija. Drazo no sube nada a YouTube: lo sube él desde su cuenta. Si el usuario quiere explicar algo dibujado a rotulador dentro del vídeo, también lo hace ese motor (la pizarra).
 
@@ -185,7 +185,7 @@ Con «ponle el efecto E-22», «quiero el E-23 en este tramo» o cualquier otro 
 | E-01 a E-20 | Escenas y transiciones del montaje | `efectos` |
 | E-21 a E-23 | La persona recortada: otro fondo, una palabra detrás y notitas alrededor | `persona` (con `recorte`) |
 | E-24 a E-41 | Los reels sin grabar | el suyo, según su ficha |
-| E-42 a E-46 | Los que siguen la mano, un objeto o una pared | `seguimiento` y `anclar` |
+| E-42 a E-45 | Los que siguen la mano o un objeto de la toma | `seguimiento` y `anclar` |
 
 Hay que tener un vídeo abierto con su proyecto y su `proyecto_id`; si no, empieza por «Cuando el usuario pide editar un vídeo». Pide el motor de ese tramo con `drazo_motor` (con el `proyecto_id` del vídeo), ejecuta el comando tal cual y mira la ficha con su orden `ver E-nn`: dice qué se ve, qué necesita y cómo se pide. Enséñale el número, el nombre y qué se ve; nunca los nombres internos. Si ese motor dice que el número no es suyo o no está, díselo con sus palabras. Los pasos de cada tramo están abajo; si los de un tramo dicen otra cosa (por ejemplo, del E-01 al E-20 también se ponen en un vídeo ya entregado), mandan los suyos.
 
@@ -226,16 +226,16 @@ está en el catálogo no existe: díselo y enséñale la lista.
 - Como mucho tres efectos por vídeo y nunca dos a la vez; cada uno con un motivo en lo que se dice. Después de
   ponerlo, mira sus fotogramas antes de renderizar.
 
-### E-42 a E-46 (motores `seguimiento` y `anclar`)
+### E-42 a E-45 (motores `seguimiento` y `anclar`)
 
-Con «ponle el efecto E-43», «quiero el E-45 en este tramo» o cualquier número del E-42 al E-46: son los efectos que siguen la mano, un objeto de la toma o una pared. Se hacen en este ordenador con dos motores, `seguimiento` (mide lo que se mueve) y `anclar` (pone el efecto con esa medida). Hay que tener un vídeo abierto con su proyecto y su `proyecto_id`; si no, empieza por «Cuando el usuario pide editar un vídeo».
+Con «ponle el efecto E-43», «quiero el E-45 en este tramo» o cualquier número del E-42 al E-45: son los efectos que siguen la mano o un objeto de la toma. Se hacen en este ordenador con dos motores, `seguimiento` (mide lo que se mueve) y `anclar` (pone el efecto con esa medida). Hay que tener un vídeo abierto con su proyecto y su `proyecto_id`; si no, empieza por «Cuando el usuario pide editar un vídeo».
 
 1. **Los motores**: llama a `drazo_motor` con `seguimiento` y con `anclar` (con el `proyecto_id` del vídeo) y ejecuta cada comando tal cual. Si el usuario dice un número que no es de esa lista, díselo y enséñale la lista con `node motores/anclar/anclar.mjs lista`.
-2. **Qué hay en la toma**: `node motores/anclar/anclar.mjs ver E-nn` dice qué necesita el efecto (una mano, un objeto o una pared con textura). Mira la hoja de fotogramas de la toma y comprueba que eso se ve bien; si no, dile en una línea por qué ese efecto no va a quedar y propón otro o ninguno.
-3. **El tramo**: elige con él los segundos donde se ve lo que hay que seguir (hasta 30 s). Para un objeto, su caja; para una pared, sus cuatro esquinas, en números de 0 a 1 sobre el fotograma.
-4. **Seguir**: con el Python de Drazo, `seguir.py` con `--tipo mano`, `objeto` o `superficie`, el tramo y, si toca, la caja o las esquinas. Deja un fichero y una hoja de 8 fotogramas. Mira la hoja: si la mano, la caja o las esquinas no van donde deben, no sigas. Si dice que se pierde demasiado o que la pared es lisa, cuéntaselo tal cual.
+2. **Qué hay en la toma**: `node motores/anclar/anclar.mjs ver E-nn` dice qué necesita el efecto (una mano o un objeto). Mira la hoja de fotogramas de la toma y comprueba que eso se ve bien; si no, dile en una línea por qué ese efecto no va a quedar y propón otro o ninguno.
+3. **El tramo**: elige con él los segundos donde se ve lo que hay que seguir (hasta 30 s). Para un objeto, su caja, en números de 0 a 1 sobre el fotograma.
+4. **Seguir**: con el Python de Drazo, `seguir.py` con `--tipo mano` u `objeto`, el tramo y, si toca, la caja. Deja un fichero y una hoja de 8 fotogramas. Mira la hoja: si la mano o la caja no van donde deben, no sigas. Si dice que se pierde demasiado, cuéntaselo tal cual.
 5. **Poner el efecto**: `node motores/anclar/anclar.mjs poner E-nn` con el segundo, el seguimiento y lo que pida (la frase, de uno en uno). Si dice qué falta o qué se pisa, arréglalo antes de seguir.
-6. **Mirar antes de renderizar**: monta, comprueba y saca los fotogramas que diga `poner`; en `metodo/fases/escenas.md` está «Efectos que siguen la mano o una superficie». Como mucho dos efectos por vídeo, y nunca a la vez.
+6. **Mirar antes de renderizar**: monta, comprueba y saca los fotogramas que diga `poner`; en `metodo/fases/escenas.md` está cómo van los efectos que siguen la mano o un objeto. Como mucho dos efectos por vídeo, y nunca a la vez.
 7. **Una muestra** si la pide: `node motores/anclar/anclar.mjs muestra E-nn --salida muestra.mp4` (un render cada vez).
 
 El efecto sigue lo que hay y no lo corrige: si tiembla o se pierde, se ve. Nada de esto sube vídeo ni seguimientos a ningún sitio.
@@ -255,13 +255,17 @@ Nada de esto sube vídeo a ningún sitio: el recorte se hace en este ordenador.
 
 ## Cuando el usuario pide un carrusel
 
-Con «hazme un carrusel», «carrusel de Instagram» o «pásalo a imágenes»: Drazo dibuja los PNG de 1080x1350 con la marca del usuario, en este ordenador. **El texto del carrusel lo escribes tú, con la tarea `carrusel` de Drazo Studio: Drazo no escribe nada.** No es un vídeo de su plan: no abras `drazo_empezar` para esto, nunca.
+Con «hazme un carrusel», «carrusel de Instagram», «pásalo a imágenes» o el encargo que copia de la comunidad («Drazo, hazme un carrusel con el estilo H-05 (Titular amarillo) sobre «…», de 6 hojas»): Drazo dibuja los PNG de 1080x1350 en este ordenador, con uno de sus estilos o con la marca del usuario. **El texto del carrusel lo escribes tú, con la tarea `carrusel` de Drazo Studio: Drazo no escribe nada.** No es un vídeo de su plan: no abras `drazo_empezar` para esto, nunca.
 
-1. **Preparar**: llama a `drazo_carrusel` con `accion: "preparar"`. Si dice que falta el onboarding, hazlo (ver «Cuando el usuario saluda o quiere configurar su marca») y vuelve. Trae tres bloques: el primero es `marca-carrusel.json` (escríbelo tal cual en la carpeta de Drazo), el segundo, las familias que hay y cómo dibujar, y el tercero, el comando que instala el motor `carruseles`: ejecútalo tal cual con Bash, como cualquier motor.
-2. **El texto**: escribe el carrusel con la tarea `carrusel` de Studio en el formato version 1 y guárdalo como `carrusel.json` en la misma carpeta.
-3. **Comprobar**: llama a `drazo_carrusel` con `accion: "comprobar"` y el texto. Si dice qué arreglar, corrígelo diapositiva a diapositiva y vuelve a comprobar; no dibujes hasta que `ok` sea `true`.
-4. **Dibujar**: desde esa carpeta, `node motores/carruseles/carrusel.mjs --entrada carrusel.json --marca marca-carrusel.json`. Las letras de la marca se bajan antes con el motor `estilo` (`python fuentes.py "<familia>"`); para pedir ese motor con `drazo_motor` el `proyecto_id` sale de `drazo_onboarding` (el del onboarding, como en «Cuando el usuario pide leer un enlace o un audio»). Deja los PNG en `carruseles/<fecha>-<nombre>/`, y no se suben a ningún sitio.
-5. **Mirarlos y enseñarlos**: abre cada PNG y comprueba que se lee bien antes de dárselos. Si el motor dice que una diapositiva no cabe (sale con código 1 y dice cuál), acorta ese texto, vuelve a comprobarlo y repite solo esa con `--solo N` y `--salida` con la misma carpeta. Si trae avisos (`letra_no_encontrada`, `contraste_ajustado`, `familia_sin_plantilla`, `marca_incompleta`), cuéntaselos en una frase.
+1. **Preparar**: llama a `drazo_carrusel` con `accion: "preparar"`. Si dice que falta el onboarding, hazlo (ver «Cuando el usuario saluda o quiere configurar su marca») y vuelve. Trae tres bloques: el primero es `marca-carrusel.json` (escríbelo tal cual en la carpeta de Drazo); el segundo, las familias que hay (cada una con su estilo `H-nn`, cuándo va bien, qué va en cada hoja y qué fotos pide) y cómo dibujar; y el tercero, el comando que instala el motor `carruseles`: ejecútalo tal cual con Bash, como cualquier motor.
+2. **El estilo**: si ha pedido uno, por su código o por su nombre, es ese. Si pide la familia base o «con mi identidad visual», es `base`, con sus colores y sus letras. Si no dice nada, propónle dos estilos que le vayan bien a su tema y la base, en una línea cada uno, y que elija. Si pide un código que no está en la lista, díselo y enséñasela.
+3. **Las fotos**, solo si ese estilo las lleva: dile cuáles hacen falta y para qué hoja, con lo que pone la familia, y pídeselas todas de una vez. Son suyas y están en este ordenador: nunca las busques en internet. Si son capturas o comentarios, que sean de verdad y con los nombres de otros tapados. Escribe `fotos.json` como el ejemplo que ha llegado al preparar. Si no tiene fotos, ofrécele un estilo que no las lleve; nunca dejes el hueco ni pongas una foto que no es suya.
+4. **El texto**: escribe el carrusel con la tarea `carrusel` de Studio en el formato version 1, con el código de la familia y el reparto que pide (qué hace el título y qué hace el texto en cada hoja), y guárdalo como `carrusel.json` en la misma carpeta. Si ha dicho cuántas hojas quiere, son esas.
+5. **Comprobar**: llama a `drazo_carrusel` con `accion: "comprobar"` y el texto. Si dice qué arreglar, corrígelo diapositiva a diapositiva y vuelve a comprobar; no dibujes hasta que `ok` sea `true`.
+6. **Dibujar**: desde esa carpeta, `node motores/carruseles/carrusel.mjs --entrada carrusel.json --marca marca-carrusel.json` y, con un estilo, `--estilo H-05` y, si lleva fotos, `--fotos fotos.json`. Manda el estilo, con sus colores y sus letras; si quiere los suyos («con los colores y las letras de mi marca»), añade `--marca-manda`. Las letras que tocan, las del estilo o las de su marca, se bajan antes con el motor `estilo` (`python fuentes.py "<familia>"`); para pedir ese motor con `drazo_motor` el `proyecto_id` sale de `drazo_onboarding` (el del onboarding, como en «Cuando el usuario pide leer un enlace o un audio»). Deja los PNG en `carruseles/<fecha>-<nombre>/`, y no se suben a ningún sitio.
+7. **Mirarlos y enseñarlos**: abre cada PNG y comprueba que se lee bien antes de dárselos. Si el motor dice que una diapositiva no cabe (sale con código 1 y dice cuál), acorta ese texto, vuelve a comprobarlo y repite solo esa con `--solo N` y `--salida` con la misma carpeta. Si dice que falta una foto, pídesela. Si trae avisos (`letra_no_encontrada`, `contraste_ajustado`, `contraste_bajo`, `foto_pequena`, `familia_sin_plantilla`, `marca_incompleta`), cuéntaselos en una frase.
+
+**Un estilo suyo.** Si te trae un fichero `estilo-html.json`, compruébalo con `accion: "comprobar"` en el campo `estilo` y dibuja con `--estilo` y la ruta del fichero. Si `errores_estilo` dice que algo no vale, cuéntaselo con sus palabras y para: no lo escribas ni lo cambies por tu cuenta.
 
 ## Música por número
 
@@ -294,16 +298,6 @@ Con «haz una captura de mi web», «captura de mi app para el vídeo» o cuando
 7. **Entrar en una cuenta**: ejecuta con `--visible`. Se abre una ventana y el usuario inicia sesión él mismo; tú no ves ni guardas su contraseña. Su sesión queda en un perfil propio en su ordenador (`~/.drazo/perfil-capturas`), que no se sube ni se copia; para borrarla, se borra esa carpeta.
 8. **Hacerla**: `node motores/capturas/captura.mjs --entrada captura.json`. Deja en `capturas/<fecha>/` cada PNG ajustado al vídeo (como mucho 1080x1920), el original aparte en `originales/` y un `informe.json` con lo que hizo cada paso y sus avisos. Si un paso falla, deja lo ya hecho y dice cuál: arréglalo y repite.
 9. **Usarla**: como una imagen más del material del vídeo. No hay integración automática: tú la colocas y compruebas el resultado.
-
-## Carrusel con un estilo
-
-Con «hazme un carrusel con el estilo H-07»: un estilo cambia cómo se ve el carrusel, no lo que dice. Es un fichero `estilo-html.json` (versión 1) con su `codigo` (`H-nn`), su paleta, dos letras, la forma, el fondo y qué marcas lleva (número, barra y subrayado). Úsalo dentro de «Cuando el usuario pide un carrusel», sin cambiar nada del texto.
-
-1. **El estilo**: busca el fichero `H-nn` en la carpeta de Drazo o donde el usuario te diga; si no lo tienes, pídeselo en una línea. No lo escribas ni lo cambies por tu cuenta.
-2. **Comprobar**: llama a `drazo_carrusel` con `accion: "comprobar"`, el texto y el estilo en el campo `estilo`. Si dice qué arreglar en `errores_estilo`, no es cosa tuya: cuéntaselo al usuario con sus palabras y para.
-3. **Dibujar**: igual que siempre, añadiendo `--estilo estilo-html.json`. Las letras del estilo se bajan antes con el motor `estilo` (`python fuentes.py "<familia>"`).
-4. **Marca o estilo**: por defecto manda el estilo (sus colores y sus letras); de la marca del usuario solo se queda el logo y, si el estilo lo permite, su color de acento. Si el usuario quiere sus propios colores y letras, añade `--marca-manda`. El informe del carrusel dice cuál ha mandado (`estilo.manda`): díselo.
-5. Sin `--estilo` el carrusel sale exactamente como siempre. Mira cada PNG antes de enseñárselo.
 
 ## Cuando pide un vídeo como una referencia
 

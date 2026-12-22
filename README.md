@@ -59,14 +59,14 @@ Ninguna clave pasa por el chat: si un servicio la pide, se pone en los ajustes d
 
 ### Lo que incluye tu plan
 
-Tu plan tiene un número de vídeos al mes (se renueva el día 1). Cada vídeo incluye:
+Con Hazlo Viral editas hasta tres vídeos nuevos al día y, aparte, hasta siete reels sin grabarte. Si tu plan es uno de los de antes, solo del editor, sigues con tus vídeos al mes. Cada vídeo incluye:
 
 - cambios pequeños sin límite;
 - dos cambios grandes;
 - cuatro revisiones de Drazo;
 - dos tandas de variantes para reels de prueba, de hasta 6 cada una.
 
-Si agotas algo de un vídeo, Drazo te lo dice y puedes empezar ese vídeo de nuevo, que cuenta como otro vídeo de tu plan. Pregunta «¿cuántos vídeos me quedan?» para ver los números de tu plan.
+Si agotas algo de un vídeo, Drazo te lo dice y puedes empezar ese vídeo de nuevo, que cuenta como otro vídeo. Pregunta «¿cuántos vídeos me quedan?» para ver los números de tu plan.
 
 Las historias no cuentan en tu plan: Drazo las edita en tu ordenador con tu estilo, sin su dirección ni sus revisiones.
 

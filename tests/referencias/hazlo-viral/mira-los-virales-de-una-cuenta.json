@@ -1,0 +1,21 @@
+{
+  "skill": "hazlo-viral",
+  "seccion": "Mirar una cuenta concreta",
+  "frase": "Mira los virales de esta cuenta.",
+  "herramientas_en_orden": [
+    "mirar_cuenta",
+    "mirar_cuenta"
+  ],
+  "no_debe": [
+    "empezar sin decirle que gasta de su Apify",
+    "mirar otra cuenta distinta",
+    "empezar otra búsqueda mientras espera"
+  ],
+  "respuesta_de_referencia": [
+    "¿Qué cuenta es? Dime su usuario de Instagram.",
+    "Se lee con tu cuenta de Apify y gasta de tu saldo de allí. Para mirar otra después hay que esperar media hora. ¿Sigo?",
+    "Ya está leyendo: tarda un poco.",
+    "Listo. Estos son los que más superan lo normal de esa cuenta, de más a menos.",
+    "¿Abrimos alguno para ver por qué funcionó?"
+  ]
+}

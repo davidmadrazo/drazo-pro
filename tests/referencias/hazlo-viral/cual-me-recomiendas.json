@@ -1,0 +1,22 @@
+{
+  "skill": "hazlo-viral",
+  "seccion": "Su semana, sus virales y su calendario",
+  "frase": "¿Cuál de estos virales me recomiendas grabar?",
+  "herramientas_en_orden": [
+    "tu_semana",
+    "descubridor",
+    "tu_marca"
+  ],
+  "no_debe": [
+    "buscar virales fuera de su semana y su Descubridor",
+    "inventar cifras",
+    "recomendar más de dos"
+  ],
+  "respuesta_de_referencia": [
+    "He mirado los de tu semana y los de tu Descubridor, y me quedo con dos.",
+    "El primero, el de los errores al alquilar: tú los ves cada día y puedes contarlos con un caso tuyo.",
+    "El segundo, el del antes y el después: ya tienes las fotos.",
+    "Empezaría por el primero, porque lo puedes grabar hoy sin preparar nada.",
+    "¿Con cuál quieres trabajar?"
+  ]
+}

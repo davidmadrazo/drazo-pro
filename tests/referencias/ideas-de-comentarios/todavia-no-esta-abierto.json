@@ -1,0 +1,21 @@
+{
+  "skill": "ideas-de-comentarios",
+  "seccion": "Leer sus comentarios",
+  "frase": "Sácame ideas de mis comentarios.",
+  "contexto": "tus_comentarios contesta ok: false con el motivo sin_abrir y su mensaje.",
+  "herramientas_en_orden": [
+    "tus_comentarios"
+  ],
+  "no_debe": [
+    "pedirle que pegue los comentarios",
+    "probar otra vía",
+    "decir que ha habido un error"
+  ],
+  "respuesta_de_referencia": [
+    "He ido a leer tus comentarios.",
+    "Leer tus comentarios todavía no está abierto en tu Hazlo Viral.",
+    "No tienes que hacer ningún cambio en tu cuenta.",
+    "En cuanto se abra, pídemelo otra vez y te saco las ideas.",
+    "Si quieres ideas para hoy, te las preparo a partir de tu marca."
+  ]
+}

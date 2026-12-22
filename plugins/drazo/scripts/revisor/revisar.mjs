@@ -196,7 +196,7 @@ export function revisar({ raiz = RAIZ_POR_DEFECTO, contra, estricto = false, hoy
   }
 
   // 2. Las herramientas del conector llevan permiso
-  for (const [n, p] of herramientasConector) if (!["leer", "escribir"].includes(p)) fallo(2, f("herramientas", "conector.json"), `la herramienta «${n}» no tiene permiso leer o escribir`)
+  for (const [n, p] of herramientasConector) if (!["leer", "escribir", "investigar"].includes(p)) fallo(2, f("herramientas", "conector.json"), `la herramienta «${n}» no tiene permiso leer, escribir o investigar`)
 
   // 5. Textos de fuera: ninguna frase de 8 palabras seguidas puede salir de lo que se estudió fuera. Esos textos no
   // entran en el repo (es público): se leen de una carpeta o un fichero local, DRAZO_TEXTOS_DE_FUERA.

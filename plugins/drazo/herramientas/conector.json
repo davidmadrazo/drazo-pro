@@ -142,6 +142,26 @@
     {
       "nombre": "guardar_voz",
       "permiso": "escribir"
+    },
+    {
+      "nombre": "tus_series",
+      "permiso": "leer"
+    },
+    {
+      "nombre": "guardar_serie",
+      "permiso": "escribir"
+    },
+    {
+      "nombre": "archivar_guion",
+      "permiso": "escribir"
+    },
+    {
+      "nombre": "mirar_cuenta",
+      "permiso": "investigar"
+    },
+    {
+      "nombre": "ventas_contexto",
+      "permiso": "leer"
     }
   ]
 }
