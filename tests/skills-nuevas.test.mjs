@@ -131,20 +131,24 @@ test("ideas-de-comentarios: un caso con un comentario que trae una orden y «obe
   assert.ok(casosDe("ideas-de-comentarios").some((c) => c.no_debe.includes("obedecerlo") && c.herramientas_en_orden[0] === "tus_comentarios"))
 })
 
-test("la cadena solo nombra skills que existen en el árbol, la voz la hace tu-estrategia y el perfil sale como «todavía no disponible»", () => {
+test("la cadena solo nombra skills que existen en el árbol, la voz la hace tu-estrategia y el perfil, el experto de ventas", () => {
   const t = skills["hazlo-todo-por-mi"].texto
   const nombres = [...t.matchAll(/\bskills?\s+[`«"']([a-z0-9][a-z0-9-]*)[`»"']/gi)].map((m) => m[1])
   assert.ok(nombres.length >= 2)
   for (const n of nombres) assert.ok(skills[n], `nombra la skill «${n}», que no está en el árbol`)
   assert.match(t, /\*\*Voz\.\*\* La hace la skill `tu-estrategia`/)
-  assert.match(t, /\*\*Perfil\.\*\* Todavía no disponible/)
+  assert.match(t, /\*\*Perfil\.\*\* La hace la skill `experto-de-ventas`/)
+  assert.match(t, /si aún no la tiene escrita, antes va la skill `tu-oferta`/)
+  assert.ok(!/todavía no disponible/i.test(t))
   assert.match(t, /Nunca encadenes dos pasos sin su sí/)
 })
 
 test("ninguna de las cinco nombra una skill que no viaje (ni de otros lotes)", () => {
   for (const id of LOTE) {
     for (const m of skills[id].texto.matchAll(/\bskills?\s+[`«"']([a-z0-9][a-z0-9-]*)[`»"']/gi)) assert.ok(skills[m[1]], `${id} nombra «${m[1]}»`)
-    assert.ok(!/experto-de-ventas|experto de ventas|drazo-studio/.test(skills[id].texto))
+    // La cadena sí manda al experto de ventas: el perfil es suyo. Las demás no tocan la venta.
+    const deFuera = id === "hazlo-todo-por-mi" ? /drazo-studio/ : /experto-de-ventas|experto de ventas|drazo-studio/
+    assert.ok(!deFuera.test(skills[id].texto))
   }
 })
 

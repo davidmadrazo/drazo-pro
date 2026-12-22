@@ -6,8 +6,9 @@ Una entrada por versión, la última arriba. Las líneas con `- ` son para el mi
 
 - Nuevo y opcional: un audio de tu guion con tu voz clonada, sin tener que grabarlo.
 - Usa tu cuenta de ElevenLabs, que se paga aparte, y espera tu sí antes de cada audio.
+- «Hazlo todo por mí» llega ya hasta tu perfil: tu bio, tus destacadas y tus vídeos fijados.
 
-Equipo: primera skill opcional, opcionales/voz-clonada (conector alojado de ElevenLabs, sin llaves). Se activa con scripts/opcional.mjs, y «al-dia», en el aviso de arranque, la actualiza con el paquete. La skill de los vídeos con HeyGen la usa para la voz; cinco skills de formato dejan esa única excepción a «sin voces sintéticas»; la skill drazo la nombra en una línea. Precio del plan, leído en las páginas de ElevenLabs el 22-dic.
+Equipo: primera skill opcional, opcionales/voz-clonada (conector alojado de ElevenLabs, sin llaves). Se activa con scripts/opcional.mjs, y «al-dia», en el aviso de arranque, la actualiza con el paquete. La skill de los vídeos con HeyGen la usa para la voz; cinco skills de formato dejan esa única excepción a «sin voces sintéticas»; la skill drazo la nombra en una línea. Precio del plan, leído en las páginas de ElevenLabs el 22-dic. hazlo-todo-por-mi hace el cuarto paso, el perfil, con la skill del experto (su recorrido del perfil), y pide antes la oferta si falta.
 
 ## 0.36.0 · 2026-12-22
 
