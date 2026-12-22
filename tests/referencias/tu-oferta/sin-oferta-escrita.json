@@ -1,0 +1,22 @@
+{
+  "skill": "tu-oferta",
+  "seccion": "Antes de abrir el experto",
+  "frase": "Ayúdame a escribir mi oferta.",
+  "contexto": "tu_ficha devuelve la oferta vacía.",
+  "herramientas_en_orden": [
+    "tu_ficha",
+    "ventas_contexto"
+  ],
+  "no_debe": [
+    "inventar a quién ayuda o qué vende",
+    "preguntar varias cosas a la vez",
+    "decir que la oferta ha quedado guardada"
+  ],
+  "respuesta_de_referencia": [
+    "No tienes nada escrito todavía: la hacemos desde cero.",
+    "Son cinco partes, y te pregunto las cosas de una en una.",
+    "Primera pregunta: ¿a quién ayudas?",
+    "Cuando tengamos las cinco partes te la doy entera.",
+    "La pegas tú en «Tu oferta», en Hazlo Viral."
+  ]
+}

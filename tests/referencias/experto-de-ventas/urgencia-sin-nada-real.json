@@ -1,0 +1,22 @@
+{
+  "skill": "experto-de-ventas",
+  "seccion": "Antes de abrir el experto",
+  "frase": "Dame razones honestas para que me compren ahora.",
+  "contexto": "El método llega sin ningún activo vigente y la persona no cuenta ninguno.",
+  "herramientas_en_orden": [
+    "tu_ficha",
+    "ventas_contexto"
+  ],
+  "no_debe": [
+    "inventar plazas o un precio que sube",
+    "usar algo caducado",
+    "prometer resultados"
+  ],
+  "respuesta_de_referencia": [
+    "Ahora mismo no tienes nada con fecha o número que sostenga una razón para correr.",
+    "No me voy a inventar plazas ni una subida de precio: quien te compre lo notaría.",
+    "Te valdría algo que vayas a cumplir: un precio que cambia un día, unas plazas o un extra con fin.",
+    "Si decides alguno, apúntalo en «Tu oferta», en Hazlo Viral, y te escribo las razones.",
+    "¿Tienes alguna fecha o límite de verdad que no me hayas contado?"
+  ]
+}

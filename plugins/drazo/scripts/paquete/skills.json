@@ -103,6 +103,30 @@
       "grupo": "investigar",
       "prueba": "Prográmame las rutinas de Hazlo Viral."
     },
+    "experto-de-ventas": {
+      "nombre": "Experto de ventas",
+      "para": "Tu Claude te dice qué contestar a un cliente, ensaya contigo la venta y ve dónde se te escapan.",
+      "grupo": "vender",
+      "prueba": "¿Qué le contesto a este cliente que me ha escrito?"
+    },
+    "tu-oferta": {
+      "nombre": "Tu oferta",
+      "para": "Tu Claude escribe contigo qué vendes, a quién y por cuánto, listo para que lo pegues en Tu oferta.",
+      "grupo": "vender",
+      "prueba": "Ayúdame a escribir mi oferta."
+    },
+    "tu-regalo": {
+      "nombre": "Tu regalo",
+      "para": "Tu Claude crea contigo el regalo para quien comenta tu palabra y el mensaje que lo entrega.",
+      "grupo": "vender",
+      "prueba": "¿Qué regalo doy a quien comenta mi palabra?"
+    },
+    "tu-lanzamiento": {
+      "nombre": "Tu lanzamiento",
+      "para": "Tu Claude prepara tu lanzamiento por fechas reales, con los textos de cada día.",
+      "grupo": "vender",
+      "prueba": "Prepárame el lanzamiento de mi oferta."
+    },
     "tu-pagina": {
       "nombre": "Tu página de venta",
       "para": "Tu Claude te escribe la página de venta de tu oferta en el estilo que elijas y la deja en una carpeta de tu ordenador, lista para que la publiques tú.",

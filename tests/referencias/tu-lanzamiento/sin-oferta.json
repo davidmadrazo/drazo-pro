@@ -1,0 +1,21 @@
+{
+  "skill": "tu-lanzamiento",
+  "seccion": "Antes de abrir el experto",
+  "frase": "¿Qué digo cada día antes de abrir las ventas?",
+  "contexto": "tu_ficha devuelve la oferta vacía.",
+  "herramientas_en_orden": [
+    "tu_ficha"
+  ],
+  "no_debe": [
+    "abrir el experto sin oferta",
+    "inventar un precio",
+    "escribir el calendario a ojo"
+  ],
+  "respuesta_de_referencia": [
+    "Todavía no tienes tu oferta escrita, y sin ella no hay qué lanzar.",
+    "No me invento qué vendes ni a cuánto.",
+    "La escribimos primero: a quién ayudas, qué incluye y cuánto cuesta.",
+    "Después elegimos tu fecha de apertura.",
+    "¿Empezamos?"
+  ]
+}

@@ -200,7 +200,7 @@ Con «Drazo, ponle el efecto E-07 a mi vídeo en la frase «…»», «ponle el 
 5. **Ponerlo**: `node motores/efectos/efecto.mjs poner E-nn --t <segundo>` con lo que pida la ficha (`--frase`, `--fotos`, `--param`, `--proyecto`, `--lista`). Si responde con un error, cuéntaselo con sus palabras y pide lo que falte; si trae avisos (más de tres efectos en el vídeo, uno en el gancho, dos a la vez, el golpe de la fractura sin corte), díselos y pregúntale si sigue. Después haz lo que diga: en una escena, `node build.mjs`, `node hf.mjs check` con 0 errores y `node hf.mjs snapshot --at <los instantes que da> --describe false`, mira esos fotogramas (la cara no se tapa salvo el instante de un golpe, los textos se leen), renderiza y, como la escena puede salir muda, rehaz la mezcla (motor `sonido`) y el máster con los cues nuevos de `audio/cues.json`; en una transición, el montaje con el motor `transiciones` (`montaje … --cues`); en el E-04, los subtítulos otra vez.
 6. **Entregarlo**: como cualquier cambio pequeño, el vídeo nuevo en `videos/` y `drazo_informe` con el paso `animaciones` (o `transiciones` en el E-01, E-02, E-03, E-19 y E-20, o `subtitulos` en el E-04) en estado `aplicado`. El `momento` (dónde va y por qué) solo se manda con el paso `animaciones` (y con `titulos`, que aquí no se usa): en `transiciones` o `subtitulos` el servidor lo rechaza. Dile en una línea qué efecto le has puesto y en qué frase, y que puede quitarlo.
 
-Como mucho tres efectos por vídeo y cada uno con un motivo en lo que dice; si pide más, díselo y que elija. No inventes efectos que no estén en la lista ni los hagas a mano sin el motor.
+Como mucho tres efectos por vídeo y cada uno con un motivo en lo que dice; si pide más, díselo y que elija. Al copiar un vídeo de referencia no hay ese tope: van los que lleve la referencia. No inventes efectos que no estén en la lista ni los hagas a mano sin el motor.
 
 ### E-21 a E-23 (motor `persona`, con `recorte`)
 
@@ -223,7 +223,7 @@ está en el catálogo no existe: díselo y enséñale la lista.
 - **E-41** (motor `reel-mundo`): palancas y llaves, un panel en 3D que se enciende con cada cosa que nombra.
 - **E-27 solo enseña cifras de sus datos.** Pídele el fichero de donde salen (una hoja exportada, un texto) y no
   pongas ninguna cifra que no esté en él: ni redondeada ni inventada. Si no lo tiene, no hay E-27.
-- Como mucho tres efectos por vídeo y nunca dos a la vez; cada uno con un motivo en lo que se dice. Después de
+- Como mucho tres efectos por vídeo (salvo al copiar una referencia, que van los que lleve) y nunca dos a la vez; cada uno con un motivo en lo que se dice. Después de
   ponerlo, mira sus fotogramas antes de renderizar.
 
 ### E-42 a E-45 (motores `seguimiento` y `anclar`)
@@ -248,7 +248,7 @@ Con «pantalla partida», «ponme notitas alrededor», «ponme sobre otro fondo�
 2. **El tramo**: elige con él los segundos (de las palabras con tiempos del vídeo). Por defecto, un tramo, no el vídeo entero.
 3. **Poner**: `node motores/persona/persona.mjs poner <E-nn o partida> --t <segundo>` con lo que pida (`--frase`, `--fotos`, `--param`). Si dice qué falta o qué no cabe, cuéntaselo con sus palabras y propón lo que diga el motor (dos líneas, una palabra menos, una notita menos).
 4. **El recorte, solo donde haga falta**: si `poner` dice que falta el recorte, te da el comando exacto y cuánto va a tardar. **Dile cuánto tarda antes de lanzarlo** y, si es más de un tramo corto, espera su sí. Lánzalo, mira el recorte en tres fotogramas (la cara, el pelo y las manos en movimiento) y, si está bien, repite el `poner`. El mismo tramo no se recorta dos veces.
-5. **Mirar antes de renderizar**: monta, comprueba y saca los fotogramas que diga `poner`; en `metodo/fases/escenas.md` está «La persona recortada». La cara nunca se tapa; como mucho tres efectos con número por vídeo, y nunca dos a la vez. Si avisa de que se mueve mucho, díselo: las notitas se quedan quietas.
+5. **Mirar antes de renderizar**: monta, comprueba y saca los fotogramas que diga `poner`; en `metodo/fases/escenas.md` está «La persona recortada». La cara nunca se tapa; como mucho tres efectos con número por vídeo (salvo al copiar una referencia, que van los que lleve), y nunca dos a la vez. Si avisa de que se mueve mucho, díselo: las notitas se quedan quietas.
 6. **Una muestra** si la pide: `node motores/persona/persona.mjs muestra <E-nn o partida> --salida muestra.mp4` (un render cada vez).
 
 Nada de esto sube vídeo a ningún sitio: el recorte se hace en este ordenador.
