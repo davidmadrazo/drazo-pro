@@ -10,7 +10,7 @@ import { json, norm, PLUGIN, primeraHerramienta, RAIZ, seccion, skillsDelPaquete
 const skills = skillsDelPaquete()
 const editor = new Set(json(join(PLUGIN, "herramientas", "editor.json")).herramientas)
 const conector = new Set(json(join(PLUGIN, "herramientas", "conector.json")).herramientas.map((h) => h.nombre))
-const herramientasDe = Object.fromEntries(Object.keys(skills).map((id) => [id, id === "drazo" || id === "clon" || id.startsWith("formato-") ? editor : conector]))
+const herramientasDe = Object.fromEntries(Object.keys(skills).map((id) => [id, id === "drazo" || id === "clon" || id === "voz-clonada" || id.startsWith("formato-") ? editor : conector]))
 const ejemplos = json(join(RAIZ, "tests", "disparo", "ejemplos.json")).skills
 const carpeta = join(RAIZ, "tests", "referencias")
 

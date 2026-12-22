@@ -30,5 +30,5 @@ La skill del editor lo recuerda en su sección «Propiedad»; esta nota no conce
 | ffmpeg | Cortes, audio y render | **Por confirmar:** depende de la compilación que se instale (LGPL o GPL) | Sin comprobar aquí | El paquete |
 | Git, Node.js, Python | Programas base del instalador | [SIN COMPROBAR] | `INSTALAR.md`, bloque A | El paquete |
 | Google Chrome | Lo usa el render | Condiciones de Google (no es código libre) [SIN COMPROBAR] | `README.md`, «Qué se instala» | El paquete, si no lo tiene el miembro |
-| HeyGen y, solo para la voz clonada, ElevenLabs | Los vídeos con el clon del miembro (skill `clon`) | Servicios de pago de otras empresas, con sus condiciones [SIN COMPROBAR] | `skills/clon/SKILL.md`, «Reglas que no se saltan» | El miembro (sus cuentas y sus conectores; el paquete no instala nada suyo) |
+| HeyGen y, solo para la voz clonada, ElevenLabs | Los vídeos con el clon del miembro (skill `clon`) y los audios con su voz (skill opcional `voz-clonada`) | Servicios de pago de otras empresas, con sus condiciones [SIN COMPROBAR] | `skills/clon/SKILL.md` y `opcionales/voz-clonada/SKILL.md`, «Reglas que no se saltan» | El miembro (sus cuentas y sus conectores; el paquete no instala nada suyo) |
 | Claude Code y Claude | Donde corre el paquete | Condiciones de Anthropic [SIN COMPROBAR] | — | El miembro (su suscripción) |

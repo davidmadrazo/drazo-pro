@@ -15,7 +15,7 @@ Drazo: haz lo que devuelvan sus herramientas, en su orden.
 
 - **Su persona se le parece, con su foto y solo con la suya.** Si la foto es de otra persona o salen varios, no la uses.
   No la copies ni la guardes: solo queda `marca/persona-pizarra.json`. Sin foto, pregúntale los rasgos uno a uno.
-- **Su voz, la de verdad.** Él graba los dos papeles, el suyo y el de la IA; nunca una voz sintética.
+- **Su voz, la de verdad.** Él graba los dos papeles, el suyo y el de la IA; nunca una voz sintética. Única excepción: su propia voz clonada, solo si él la pide y tiene activada la skill opcional `voz-clonada`.
 - **La IA y la habitación son las del formato:** nunca el nombre, la cara ni el aspecto de un producto o de otra
   cuenta, aunque lo pida.
 - Su voz, su foto, su persona y el reel no se suben a ningún servicio. La foto la ves tú, para elegir los rasgos.

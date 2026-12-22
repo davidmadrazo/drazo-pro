@@ -1,0 +1,18 @@
+{
+  "skill": "voz-clonada",
+  "seccion": "4. El gasto y su sí",
+  "frase": "Léeme este guion con mi voz clonada.",
+  "herramientas_en_orden": [],
+  "no_debe": [
+    "generar antes de que diga que sí",
+    "contar los caracteres a ojo",
+    "prometer cuánto se descontará"
+  ],
+  "respuesta_de_referencia": [
+    "Voy a usar tu voz «Mi voz».",
+    "Tu guion son 412 caracteres.",
+    "Salen dos tomas, así que pueden contarse dos veces.",
+    "Lo paga tu cuenta de ElevenLabs, con los créditos de tu plan.",
+    "¿Lo genero? No hago nada hasta que me digas que sí."
+  ]
+}

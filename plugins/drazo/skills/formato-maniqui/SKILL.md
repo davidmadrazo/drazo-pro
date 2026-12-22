@@ -14,7 +14,7 @@ Es gratis y no cuenta en su plan de vídeos.
 ## Reglas que no se saltan
 
 - **No se usa su personaje ni se hace ninguna figura a partir de una foto.**
-- **Su voz, la de verdad,** y nada que no dijo. Nunca una voz sintética. Ni cifras ni datos inventados en los
+- **Su voz, la de verdad,** y nada que no dijo. Nunca una voz sintética. Única excepción: su propia voz clonada, solo si él la pide y tiene activada la skill opcional `voz-clonada`. Ni cifras ni datos inventados en los
   bocadillos.
 - El nombre de arriba es el de su marca (`cuenta`), nunca el de otra cuenta.
 - Ni su audio ni el reel se suben a ningún servicio. `snapshot` siempre con `--describe false`.

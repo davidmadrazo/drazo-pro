@@ -19,7 +19,7 @@ devuelve `drazo_empezar`; el apartado 6.1, «Su mini», dice lo que cambia.
   rasgo. Nunca hagas un mini para que se parezca a otro.
 - **La foto no se guarda ni se manda a nadie.** Solo la miras y sacas sus colores: no la copies al proyecto ni al mini
   ni la subas a ningún servicio. Si pregunta quién la ve, dile la verdad: tú, como cualquier foto que te pase.
-- **Su voz, la de verdad.** El reel lleva el audio que grabó él, sin voces sintéticas ni frases que no dijo.
+- **Su voz, la de verdad.** El reel lleva el audio que grabó él, sin voces sintéticas ni frases que no dijo. Única excepción: su propia voz clonada, solo si él la pide y tiene activada la skill opcional `voz-clonada`.
 - **Las marcas, solo para nombrarlas.** Si la voz nombra una app o una herramienta, sale su logo; nada de logos de
   adorno. Ventanas y chats son genéricos y el asistente tiene su propia cara.
 - **Nada se sube a ningún servicio:** ni la foto, ni el audio, ni el mini, ni el reel.

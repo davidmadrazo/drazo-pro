@@ -37,6 +37,16 @@
       "grupo": "editar",
       "prueba": "Hazlo con mi clon."
     },
+    "voz-clonada": {
+      "nombre": "Tu voz clonada",
+      "para": "Un audio de tu guion con tu voz clonada, sin tener que grabarlo. Usa tu cuenta de ElevenLabs, que se paga aparte.",
+      "grupo": "editar",
+      "prueba": "Hazme el audio con mi voz clonada.",
+      "tipo_de_opcional": "video",
+      "servicio": "ElevenLabs, con tu propia cuenta",
+      "coste": "Plan Starter de ElevenLabs, 6 $ al mes, con la clonación y 30.000 créditos. Cada audio gasta créditos según sus caracteres.",
+      "coste_revisado_el": "2026-12-22"
+    },
     "tu-estrategia": {
       "nombre": "Tu estrategia",
       "para": "Decide de qué hablas con tu marca y tus cifras, mira qué funciona en tu nicho y deja escrito cómo hablas.",

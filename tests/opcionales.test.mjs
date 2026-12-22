@@ -101,3 +101,28 @@ test("un nombre con rutas no sale de la carpeta de skills", () => {
 test("con una orden desconocida, uso incorrecto", () => {
   assert.equal(correr(entorno(), "borrar", "foto-x").codigo, 2)
 })
+
+// El paquete de verdad: la opcional «voz-clonada».
+test("«voz-clonada» del paquete se activa y se quita", () => {
+  const e = entorno()
+  const real = { casa: e.casa, raiz: PLUGIN }
+  const activada = correr(real, "activar", "voz-clonada")
+  assert.equal(activada.codigo, 0, activada.salida)
+  assert.equal(readFileSync(join(e.destino("voz-clonada"), "SKILL.md"), "utf8"), readFileSync(join(PLUGIN, "opcionales", "voz-clonada", "SKILL.md"), "utf8"))
+  const version = JSON.parse(readFileSync(join(PLUGIN, ".claude-plugin", "plugin.json"), "utf8")).version
+  assert.equal(JSON.parse(readFileSync(join(e.destino("voz-clonada"), ".drazo-opcional"), "utf8")).paquete, version)
+  assert.equal(correr(real, "quitar", "voz-clonada").codigo, 0)
+  assert.ok(!existsSync(e.destino("voz-clonada")))
+})
+
+test("«voz-clonada» no pierde lo que protege al miembro", () => {
+  const t = readFileSync(join(PLUGIN, "opcionales", "voz-clonada", "SKILL.md"), "utf8")
+  assert.match(t, /\*\*espera su sí\*\*/)
+  assert.match(t, /también al repetir/)
+  assert.match(t, /dos tomas/)
+  assert.match(t, /caducan a las dos horas/)
+  assert.match(t, /\*\*Solo su voz\.\*\* Ni una voz de la biblioteca, ni la de otra persona, ni la de un famoso/)
+  assert.match(t, /etiqueta de IA/)
+  assert.match(t, /solo va el texto del guion/)
+  assert.doesNotMatch(t, /€|£|\d\s*\$|\$\s*\d|\b(euros?|d[oó]lar(es)?|USD|EUR)\b/i)
+})

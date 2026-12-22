@@ -2,6 +2,13 @@
 
 Una entrada por versión, la última arriba. Las líneas con `- ` son para el miembro: español llano, de 100 caracteres como mucho, sin nombres de herramientas ni de ficheros. Lo interno va después de `Equipo:`. Lo lee `scripts/paquete/generar.mjs` y lo exige el revisor.
 
+## 0.37.0 · 2026-12-22
+
+- Nuevo y opcional: un audio de tu guion con tu voz clonada, sin tener que grabarlo.
+- Usa tu cuenta de ElevenLabs, que se paga aparte, y espera tu sí antes de cada audio.
+
+Equipo: primera skill opcional, opcionales/voz-clonada (conector alojado de ElevenLabs, sin llaves). Se activa con scripts/opcional.mjs. La skill de los vídeos con HeyGen la usa para la voz; cinco skills de formato dejan esa única excepción a «sin voces sintéticas»; la skill drazo la nombra en una línea. Precio del plan, leído en las páginas de ElevenLabs el 22-dic.
+
 ## 0.36.0 · 2026-12-22
 
 - Tu Claude te ayuda a vender: qué contestar, tu oferta, tu regalo y tu lanzamiento.

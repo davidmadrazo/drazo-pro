@@ -1,14 +1,11 @@
 {
   "esquema": 1,
   "nombre": "Drazo Editor",
-  "version": "0.36.0",
+  "version": "0.37.0",
   "publicado_el": "2026-12-22",
   "novedades": [
-    "Tu Claude te ayuda a vender: qué contestar, tu oferta, tu regalo y tu lanzamiento.",
-    "Los carruseles se hacen con 16 estilos sacados de carruseles virales, con tus fotos.",
-    "Pídele qué viral grabar de los de tu semana, y que te planee una serie.",
-    "Pídele que mire una cuenta concreta, con tu cuenta de Apify.",
-    "YouTube entra en todos los planes."
+    "Nuevo y opcional: un audio de tu guion con tu voz clonada, sin tener que grabarlo.",
+    "Usa tu cuenta de ElevenLabs, que se paga aparte, y espera tu sí antes de cada audio."
   ],
   "skills": [
     {
@@ -282,6 +279,18 @@
       "para": "Un reel sin grabarte con figuras de arcilla sin cara que explican tu idea, con planos macro de dentro del cuerpo.",
       "grupo": "editar",
       "prueba": "Hazme un vídeo del maniquí."
+    },
+    {
+      "id": "voz-clonada",
+      "tipo": "opcional",
+      "nombre": "Tu voz clonada",
+      "para": "Un audio de tu guion con tu voz clonada, sin tener que grabarlo. Usa tu cuenta de ElevenLabs, que se paga aparte.",
+      "grupo": "editar",
+      "prueba": "Hazme el audio con mi voz clonada.",
+      "tipo_de_opcional": "video",
+      "coste": "Plan Starter de ElevenLabs, 6 $ al mes, con la clonación y 30.000 créditos. Cada audio gasta créditos según sus caracteres.",
+      "servicio": "ElevenLabs, con tu propia cuenta",
+      "coste_revisado_el": "2026-12-22"
     }
   ],
   "usos": [
