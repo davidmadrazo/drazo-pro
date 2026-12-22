@@ -56,6 +56,35 @@ test("activar dos veces no pisa nada", () => {
   assert.equal(readFileSync(join(e.destino("foto-x"), "mio.txt"), "utf8"), "mío")
 })
 
+test("al-dia: vuelve a copiar la activada con otra versión y respeta lo demás", () => {
+  const e = entorno()
+  correr(e, "activar", "foto-x")
+  const destino = e.destino("foto-x")
+  writeFileSync(join(destino, "mio.txt"), "mío")
+  writeFileSync(join(e.raiz, "opcionales", "foto-x", "SKILL.md"), "la nueva")
+  assert.match(correr(e, "al-dia").salida, /ya están al día/)
+  assert.notEqual(readFileSync(join(destino, "SKILL.md"), "utf8"), "la nueva")
+  writeFileSync(join(e.raiz, ".claude-plugin", "plugin.json"), JSON.stringify({ name: "drazo", version: "7.7.8" }))
+  assert.match(correr(e, "al-dia").salida, /Puestas al día: foto-x/)
+  assert.equal(readFileSync(join(destino, "SKILL.md"), "utf8"), "la nueva")
+  assert.equal(readFileSync(join(destino, "mio.txt"), "utf8"), "mío")
+  assert.equal(JSON.parse(readFileSync(join(destino, ".drazo-opcional"), "utf8")).paquete, "7.7.8")
+})
+
+test("al-dia: ni activa lo que no estaba ni toca una skill del miembro que se llama igual", () => {
+  const e = entorno()
+  assert.equal(correr(e, "al-dia").codigo, 0)
+  assert.ok(!existsSync(e.destino("foto-x")))
+  mkdirSync(e.destino("foto-x"), { recursive: true })
+  writeFileSync(join(e.destino("foto-x"), "SKILL.md"), "la mía")
+  assert.equal(correr(e, "al-dia").codigo, 0)
+  assert.equal(readFileSync(join(e.destino("foto-x"), "SKILL.md"), "utf8"), "la mía")
+})
+
+test("el aviso de arranque pone al día las opcionales activadas, sin decir nada", () => {
+  assert.match(readFileSync(join(PLUGIN, "scripts", "aviso-node.sh"), "utf8"), /opcional\.mjs" al-dia >\/dev\/null 2>&1/)
+})
+
 test("no pisa una skill del miembro que se llama igual", () => {
   const e = entorno()
   mkdirSync(e.destino("foto-x"), { recursive: true })

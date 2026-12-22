@@ -126,11 +126,11 @@ No hace falta pedirle su licencia ni nada más: se queda como está.
 
 ## Skills opcionales
 
-Algunas skills son opcionales porque usan un servicio de otra empresa que paga el miembro con su propia cuenta. No vienen activadas. Con «Activa la skill opcional «X» de Hazlo Viral y pídeme mi llave del servicio»:
+Algunas skills son opcionales porque usan un servicio de otra empresa que paga el miembro con su propia cuenta. No vienen activadas. Con «Activa la skill opcional «X» de Hazlo Viral y ayúdame a conectar mi cuenta del servicio»:
 
 1. Dile en llano qué servicio es, cuánto cuesta y que lo paga él a esa empresa. El coste es el de la ficha de esa skill en `${CLAUDE_PLUGIN_ROOT}/scripts/paquete/skills.json`; si dice `por medir`, no se puede activar todavía: díselo y para. Espera su sí.
 2. Con su sí, ejecuta `node "${CLAUDE_PLUGIN_ROOT}/scripts/opcional.mjs" activar <id>`. Copia la skill a su carpeta de skills sin pisar nada que ya tenga.
 3. Pídele que cierre la app de Claude del todo y la vuelva a abrir.
-4. La llave del servicio: la skill opcional le dice cómo guardarla en su ordenador. Nunca la escribes en el chat ni en ningún fichero del paquete, y no la mandes a ninguna parte.
+4. Conectar su cuenta del servicio: lo dice la propia skill. «Tu voz clonada» se conecta entrando con su cuenta de ElevenLabs, sin ninguna llave. Si una skill pide una llave, ella le dice cómo guardarla en su ordenador: nunca la escribes en el chat ni en ningún fichero del paquete, y no la mandes a ninguna parte.
 
 Para quitarla: `node "${CLAUDE_PLUGIN_ROOT}/scripts/opcional.mjs" quitar <id>`. Solo borra lo que activó este paquete. Si no hay ninguna opcional, dile que todavía no hay.
