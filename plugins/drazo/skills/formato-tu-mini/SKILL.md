@@ -17,12 +17,12 @@ devuelve `drazo_empezar`; el apartado 6.1, «Su mini», dice lo que cambia.
 - **Solo su propia foto.** El mini sale de una foto del usuario y de nadie más. Si la foto es de otra persona, de un
   famoso, salen varios o no sabes si es él, no la uses: díselo en una línea y haz el mini a mano, preguntándole rasgo a
   rasgo. Nunca hagas un mini para que se parezca a otro.
-- **La foto no se guarda.** Solo la miras y sacas sus colores. No la copies al proyecto ni al mini, y no sale de su
-  ordenador.
+- **La foto no se guarda ni se manda a nadie.** Solo la miras y sacas sus colores: no la copies al proyecto ni al mini
+  ni la subas a ningún servicio. Si pregunta quién la ve, dile la verdad: tú, como cualquier foto que te pase.
 - **Su voz, la de verdad.** El reel lleva el audio que grabó él, sin voces sintéticas ni frases que no dijo.
 - **Las marcas, solo para nombrarlas.** Si la voz nombra una app o una herramienta, sale su logo; nada de logos de
   adorno. Ventanas y chats son genéricos y el asistente tiene su propia cara.
-- **Nada sale de este ordenador:** ni la foto, ni el audio, ni el mini, ni el reel.
+- **Nada se sube a ningún servicio:** ni la foto, ni el audio, ni el mini, ni el reel.
 - **Un render cada vez**, y nada se da por bueno sin mirar la hoja de fotogramas.
 
 ## 1. Empieza

@@ -55,7 +55,7 @@ Es opcional y pide cuentas tuyas, que se pagan aparte de Drazo Editor:
 - **HeyGen**, que hace el clon. Lo conectas en tu Claude con tu cuenta, y el clon lo creas una vez en HeyGen con tu permiso: solo puedes clonarte a ti. Los vídeos gastan créditos de tu cuenta de HeyGen, y Claude te dice antes qué gastará y espera tu sí.
 - **ElevenLabs**, solo si quieres tu voz clonada. Con tu nota de voz, que es lo que mejor pasa por ti, no hace falta.
 
-Ninguna clave pasa por el chat: si un servicio la pide, se pone en los ajustes de su conector. Lo único que sale de tu ordenador es tu voz limpia, y solo hacia tu cuenta de HeyGen y con tu sí. Lo que hace tu clon está hecho con IA: al publicarlo, márcalo con la etiqueta de IA de Instagram o la de la red donde lo subas.
+Ninguna clave pasa por el chat: si un servicio la pide, se pone en los ajustes de su conector. De tus grabaciones, lo único que sale de tu ordenador es tu voz limpia, y solo hacia tu cuenta de HeyGen y con tu sí. Lo que hace tu clon está hecho con IA: al publicarlo, márcalo con la etiqueta de IA de Instagram o la de la red donde lo subas.
 
 ### Lo que incluye tu plan
 

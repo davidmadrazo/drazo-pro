@@ -16,10 +16,11 @@ necesita el motor `personaje` ni `reel-3d`: su avatar es otro, dibujado.
 - **Solo con una foto del propio usuario, nunca de otra persona.** Ni para que se parezca a otra. Si te da la de un
   famoso, un amigo, un cliente o un creador, no la uses y pídele la suya; si no quiere dar foto, se elige de las listas
   en una conversación corta.
-- **La foto se mira y nada más:** no se copia, no se guarda en el proyecto y no sale de su ordenador.
+- **La foto se mira y nada más:** no se copia, no se guarda en el proyecto y no se sube a ningún servicio. Si pregunta
+  quién la ve, dile la verdad: tú, como cualquier foto que te pase.
 - Ni logos ni marcas de nadie en las piezas, ni capturas de apps que no sean suyas.
 - Ninguna cifra que no diga en el audio, ni pieza que no nombre.
-- Su foto, su voz, su avatar y el reel no salen de su ordenador. Un render cada vez.
+- Su foto, su voz, su avatar y el reel no se suben a ningún servicio. Un render cada vez.
 
 ## 1. Empieza
 
