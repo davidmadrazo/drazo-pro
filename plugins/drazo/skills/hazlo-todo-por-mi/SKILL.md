@@ -24,20 +24,20 @@ Habla en español de España, tuteando y en llano. La persona no sabe nada técn
 
 ## Dónde está
 
-Llama a `tu_estrategia`, a `tu_voz` y a `tu_marca` para ver qué tiene hecho: su estrategia (si no tiene, viene vacía), su voz (igual) y lo que ya dice su marca, donde ves si tiene identidad visual y perfil. Lo que no se vea con claridad, se lo preguntas: no lo supongas. Cuéntale en cuatro líneas cómo está cada paso (hecho, toca ahora, pendiente o todavía no disponible) y por cuál empezáis. Si tienes `tu_ficha`, mira también la entrevista de su negocio: si está vacía, díselo, porque con ella la cadena sale mejor, y puede pedirte que le ayudes con la entrevista antes de empezar.
+Llama a `tu_estrategia`, a `tu_voz` y a `tu_marca` para ver qué tiene hecho: su estrategia (si no tiene, viene vacía), su voz (igual) y lo que ya dice su marca, donde ves si tiene identidad visual. Su perfil de Instagram no sale ahí: pregúntale si ya lo tiene como quiere. Lo que no se vea con claridad, se lo preguntas: no lo supongas. Cuéntale en cuatro líneas cómo está cada paso (hecho, toca ahora o pendiente) y por cuál empezáis. Si tienes `tu_ficha`, mira también la entrevista de su negocio: si está vacía, díselo, porque con ella la cadena sale mejor, y puede pedirte que le ayudes con la entrevista antes de empezar.
 
 ## Los cuatro pasos
 
 1. **Estrategia.** La hace la skill `tu-estrategia`: a quién le habla, sus pilares, sus series y sus formatos.
 2. **Voz.** La hace la skill `tu-estrategia`, con su parte de la voz: deja escrito cómo habla él a partir de sus textos o sus audios.
 3. **Identidad visual.** La hace la skill `drazo`, con su logo, sus colores y las direcciones visuales para su marca. Pásale lo que ya sabes de él para que no se lo vuelva a preguntar.
-4. **Perfil.** Todavía no disponible: no hay hoy una skill que lo haga. Díselo y la cadena acaba en el tercer paso.
+4. **Perfil.** La hace la skill `experto-de-ventas`, con su recorrido del perfil: tres biografías para elegir, qué poner en el enlace, las cuatro destacadas y los tres vídeos fijados. Sale de su oferta: si aún no la tiene escrita, antes va la skill `tu-oferta`, también con su sí. Los cambios los pone él en su Instagram. Cuando los tenga, dile que haga otra vez su diagnóstico en «Tu perfil que vende», en Hazlo Viral: ahí ve si el paso está hecho.
 
-Si más adelante el paquete trae la skill de uno de los pasos que hoy faltan, lo hará ella; esta skill no se lo inventa.
+Si te falta la skill de un paso, o te dice que todavía no está abierto en su Hazlo Viral, cuéntaselo tal cual y sigue con el que venga después: no lo hagas tú por dentro.
 
 ## Cómo se avanza
 
-Por cada paso pendiente y disponible, en orden:
+Por cada paso pendiente, en orden:
 
 1. Dile en una línea qué vais a hacer en ese paso.
 2. Llama a la skill del paso y déjala trabajar con él.

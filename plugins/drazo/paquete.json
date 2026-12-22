@@ -5,7 +5,8 @@
   "publicado_el": "2026-12-22",
   "novedades": [
     "Nuevo y opcional: un audio de tu guion con tu voz clonada, sin tener que grabarlo.",
-    "Usa tu cuenta de ElevenLabs, que se paga aparte, y espera tu sí antes de cada audio."
+    "Usa tu cuenta de ElevenLabs, que se paga aparte, y espera tu sí antes de cada audio.",
+    "«Hazlo todo por mí» llega ya hasta tu perfil: tu bio, tus destacadas y tus vídeos fijados."
   ],
   "skills": [
     {
@@ -116,7 +117,7 @@
       "id": "hazlo-todo-por-mi",
       "tipo": "incluida",
       "nombre": "Hazlo todo por mí",
-      "para": "Tu Claude te lleva paso a paso por tu estrategia, tu voz y tu identidad visual, con tu sí en cada uno. El perfil, todavía no.",
+      "para": "Tu Claude te lleva paso a paso por tu estrategia, tu voz, tu identidad visual y tu perfil, con tu sí en cada uno.",
       "grupo": "escribir",
       "prueba": "Hazlo todo por mí."
     },
