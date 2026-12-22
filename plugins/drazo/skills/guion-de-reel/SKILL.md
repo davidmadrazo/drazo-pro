@@ -45,12 +45,12 @@ Al replicar un viral se coge su estructura, nunca sus frases: ni una frase del o
 
 ## Verificar y enseñar
 
-1. Antes de enseñárselo, pasa el texto por `verificar_guion` con las reglas que has aplicado de verdad, tal como vienen en el método. Si no pasa, corrige lo que diga y vuelve a verificar. Esas reglas no se las enseñas.
+1. Antes de enseñárselo, pasa el texto por `verificar_guion` con las reglas que has aplicado de verdad, tal como vienen en el método, y, si el guion pide una de sus palabras, con esa palabra. Si no pasa, corrige lo que diga y vuelve a verificar. Esas reglas no se las enseñas.
 2. Enséñale el texto que devuelve la verificación, listo para grabar, y retócalo con él. Dentro de la misma conversación se retoca sin volver a pedir el método. Si lo cambiáis, vuelve a verificar el texto final antes de guardarlo.
 
 ## Guardarlo
 
-Con su sí, llama a `guardar_guion` con el gancho elegido, el guion tal como lo devolvió la verificación, las otras opciones de gancho, el ángulo, el pilar, el enlace del viral si parte de uno y el sello que devolvió la verificación, tal cual.
+Con su sí, llama a `guardar_guion` con el gancho elegido, el guion tal como lo devolvió la verificación, las otras opciones de gancho, el ángulo, el pilar, el enlace del viral si parte de uno y el sello que devolvió la verificación, tal cual. Guarda también lo que el método te pide decir de cada guion: la familia del gancho, cómo está armado, la palabra que pide (o que no pide ninguna) y, si cuenta una escena de su historia, cuál.
 
 Si quiere ponerle día, mira antes la fecha de hoy para no equivocarte de día de la semana y pregúntale el día y la hora (una sola pregunta). Con su respuesta, `poner_dia` con el vídeo que acabas de guardar y la fecha completa, con su zona horaria (Madrid si no dice otra).
 

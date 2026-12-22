@@ -37,7 +37,7 @@ Por cada pieza, una a una:
 1. Pide el método con `metodo` y su tarea, si no lo tienes ya abierto en esta conversación: `guion` para un guion nuevo, `carrusel` para un carrusel o `historias` para unas historias. Todas sus partes, antes de escribir.
 2. Escríbela aquí, hecha para esa pieza: un guion nuevo cambia el ángulo, y un carrusel o unas historias cuentan la idea a su manera, sin pegar el guion de partida tal cual. Si el guion de partida es de otra persona, se coge la idea, nunca sus frases.
 3. Pásala por `verificar_guion` con las reglas que has aplicado de verdad y enséñale el texto que devuelve. Si la retocáis, vuelve a verificarla antes de guardar.
-4. Con su sí, guarda cada guion nuevo con `guardar_guion`: su gancho, el guion tal como lo devolvió la verificación y el sello que devolvió, tal cual. El carrusel y las historias no tienen dónde guardarse: se los das como texto.
+4. Con su sí, guarda cada guion nuevo con `guardar_guion`: su gancho, el guion tal como lo devolvió la verificación, el sello que devolvió, tal cual, y lo que el método te pide decir de él (la familia del gancho, cómo está armado y la palabra que pide). El carrusel y las historias no tienen dónde guardarse: se los das como texto.
 
 Si guardar contesta que falta el permiso de escribir, dile solo: «Para guardarlo, activa "Escribir" en Tu Claude, en Hazlo Viral.» (es el nombre de la pantalla). No lo intentes por otra vía ni digas que está guardado.
 

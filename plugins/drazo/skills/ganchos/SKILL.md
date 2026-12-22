@@ -43,7 +43,7 @@ Con `metodo` y la tarea `gancho` (sin volver a pedirlo si ya lo tienes abierto e
 
 ## Guardar el elegido
 
-Con su sí, pasa el gancho por `verificar_guion` (el gancho como texto, con las reglas que has aplicado de verdad) y guárdalo con `guardar_guion`: el gancho elegido, las otras opciones y el sello que devolvió la verificación, tal cual, sin guion. Si quiere guardar en sus favoritos una ficha del catálogo, con su sí, `guardar_favorito`.
+Con su sí, pasa el gancho por `verificar_guion` (el gancho como texto, con las reglas que has aplicado de verdad) y guárdalo con `guardar_guion`: el gancho elegido y su familia, las otras opciones y el sello que devolvió la verificación, tal cual, sin guion. Si quiere guardar en sus favoritos una ficha del catálogo, con su sí, `guardar_favorito`.
 
 Si guardar contesta que falta el permiso de escribir, dile solo: «Para guardarlo, activa "Escribir" en Tu Claude, en Hazlo Viral.» (es el nombre de la pantalla). No lo intentes por otra vía ni digas que está guardado.
 
