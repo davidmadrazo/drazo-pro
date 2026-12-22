@@ -18,8 +18,9 @@ apartado 6.2, «Su caricatura».
   cliente, un amigo, un famoso) ni para que se parezca a nadie, aunque lo pida: el motor se niega y tú también.
 - **Un dato, con su fuente.** Si sale un dato, su cita, su enlace y su resumen se guardan tal cual. Si no lo
   encuentras, no hay dato: nunca inventes autor, año ni cifra.
-- **Sin voces sintéticas ni servicios de imagen de pago.** Tú no subes a ningún servicio su foto, su voz, su caricatura
-  ni el vídeo. Si la dibuja él con su propia herramienta de imagen, la foto la sube él a la suya.
+- **Sin voces sintéticas ni servicios de imagen de pago.** Única excepción: su propia voz clonada, solo si él la
+  pide y tiene activada la skill opcional `voz-clonada`. Tú no subes a ningún servicio su foto, su voz, su
+  caricatura ni el vídeo. Si la dibuja él con su propia herramienta de imagen, la foto la sube él a la suya.
 - **Un render cada vez**, y la hoja de fotogramas se mira entera antes de enseñárselo.
 
 ## 1. Empieza

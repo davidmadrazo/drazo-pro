@@ -88,6 +88,8 @@ Si no hay ninguna marca activa, enséñale las que hay con su estado, díselo ta
 
 Con «hazme un reel sin grabarme», «un reel sin salir yo» o uno de los formatos de abajo. El usuario no se graba: **graba solo el audio** de su guion con el móvil, y Drazo monta el reel en este ordenador en el formato que elija.
 
+**Si en vez de grabar pide su voz clonada**, es de la skill opcional `voz-clonada`; si no la tiene activada, la skill `hazlo-viral` dice cómo.
+
 **Si nombra un formato, pásalo a su skill.** Hay 10 formatos con su skill, que sigue el apartado 6 del plan: `formato-tu-mini` (su mini), `formato-caricatura`, `formato-pizarra`, `formato-avatar` (avatar y trazo), `formato-siluetas`, `formato-mundo-dibujado`, `formato-fichas`, `formato-carton`, `formato-por-dentro` y `formato-maniqui`. Si pide su personaje o su muñeco, es su mini: `formato-tu-mini`. Si no nombra ninguno, sigue con los pasos de aquí.
 
 1. Llama a `drazo_estado` como siempre (licencia, onboarding y marca).

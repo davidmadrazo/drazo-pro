@@ -8,5 +8,7 @@ n="$(command -v node 2>/dev/null)"
 # (lo pone ~/.zshenv, que sh no lee).
 [ -z "$n" ] && [ -x "$HOME/.local/share/drazo/nodejs/bin/node" ] && n="$HOME/.local/share/drazo/nodejs/bin/node"
 [ -n "$n" ] || exit 0
+# De paso, y sin decir nada: las skills opcionales activadas se ponen a la versión de este paquete.
+"$n" "$(dirname "${BASH_SOURCE[0]}")/opcional.mjs" al-dia >/dev/null 2>&1
 "$n" "$(dirname "${BASH_SOURCE[0]}")/node-parcheado.mjs" aviso 2>/dev/null
 exit 0

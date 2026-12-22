@@ -56,6 +56,35 @@ test("activar dos veces no pisa nada", () => {
   assert.equal(readFileSync(join(e.destino("foto-x"), "mio.txt"), "utf8"), "mío")
 })
 
+test("al-dia: vuelve a copiar la activada con otra versión y respeta lo demás", () => {
+  const e = entorno()
+  correr(e, "activar", "foto-x")
+  const destino = e.destino("foto-x")
+  writeFileSync(join(destino, "mio.txt"), "mío")
+  writeFileSync(join(e.raiz, "opcionales", "foto-x", "SKILL.md"), "la nueva")
+  assert.match(correr(e, "al-dia").salida, /ya están al día/)
+  assert.notEqual(readFileSync(join(destino, "SKILL.md"), "utf8"), "la nueva")
+  writeFileSync(join(e.raiz, ".claude-plugin", "plugin.json"), JSON.stringify({ name: "drazo", version: "7.7.8" }))
+  assert.match(correr(e, "al-dia").salida, /Puestas al día: foto-x/)
+  assert.equal(readFileSync(join(destino, "SKILL.md"), "utf8"), "la nueva")
+  assert.equal(readFileSync(join(destino, "mio.txt"), "utf8"), "mío")
+  assert.equal(JSON.parse(readFileSync(join(destino, ".drazo-opcional"), "utf8")).paquete, "7.7.8")
+})
+
+test("al-dia: ni activa lo que no estaba ni toca una skill del miembro que se llama igual", () => {
+  const e = entorno()
+  assert.equal(correr(e, "al-dia").codigo, 0)
+  assert.ok(!existsSync(e.destino("foto-x")))
+  mkdirSync(e.destino("foto-x"), { recursive: true })
+  writeFileSync(join(e.destino("foto-x"), "SKILL.md"), "la mía")
+  assert.equal(correr(e, "al-dia").codigo, 0)
+  assert.equal(readFileSync(join(e.destino("foto-x"), "SKILL.md"), "utf8"), "la mía")
+})
+
+test("el aviso de arranque pone al día las opcionales activadas, sin decir nada", () => {
+  assert.match(readFileSync(join(PLUGIN, "scripts", "aviso-node.sh"), "utf8"), /opcional\.mjs" al-dia >\/dev\/null 2>&1/)
+})
+
 test("no pisa una skill del miembro que se llama igual", () => {
   const e = entorno()
   mkdirSync(e.destino("foto-x"), { recursive: true })
@@ -100,4 +129,29 @@ test("un nombre con rutas no sale de la carpeta de skills", () => {
 
 test("con una orden desconocida, uso incorrecto", () => {
   assert.equal(correr(entorno(), "borrar", "foto-x").codigo, 2)
+})
+
+// El paquete de verdad: la opcional «voz-clonada».
+test("«voz-clonada» del paquete se activa y se quita", () => {
+  const e = entorno()
+  const real = { casa: e.casa, raiz: PLUGIN }
+  const activada = correr(real, "activar", "voz-clonada")
+  assert.equal(activada.codigo, 0, activada.salida)
+  assert.equal(readFileSync(join(e.destino("voz-clonada"), "SKILL.md"), "utf8"), readFileSync(join(PLUGIN, "opcionales", "voz-clonada", "SKILL.md"), "utf8"))
+  const version = JSON.parse(readFileSync(join(PLUGIN, ".claude-plugin", "plugin.json"), "utf8")).version
+  assert.equal(JSON.parse(readFileSync(join(e.destino("voz-clonada"), ".drazo-opcional"), "utf8")).paquete, version)
+  assert.equal(correr(real, "quitar", "voz-clonada").codigo, 0)
+  assert.ok(!existsSync(e.destino("voz-clonada")))
+})
+
+test("«voz-clonada» no pierde lo que protege al miembro", () => {
+  const t = readFileSync(join(PLUGIN, "opcionales", "voz-clonada", "SKILL.md"), "utf8")
+  assert.match(t, /\*\*espera su sí\*\*/)
+  assert.match(t, /también al repetir/)
+  assert.match(t, /dos tomas/)
+  assert.match(t, /caducan a las dos horas/)
+  assert.match(t, /\*\*Solo su voz\.\*\* Ni una voz de la biblioteca, ni la de otra persona, ni la de un famoso/)
+  assert.match(t, /etiqueta de IA/)
+  assert.match(t, /solo va el texto del guion/)
+  assert.doesNotMatch(t, /€|£|\d\s*\$|\$\s*\d|\b(euros?|d[oó]lar(es)?|USD|EUR)\b/i)
 })

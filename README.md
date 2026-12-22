@@ -57,6 +57,12 @@ Es opcional y pide cuentas tuyas, que se pagan aparte de Drazo Editor:
 
 Ninguna clave pasa por el chat: si un servicio la pide, se pone en los ajustes de su conector. De tus grabaciones, lo único que sale de tu ordenador es tu voz limpia, y solo hacia tu cuenta de HeyGen y con tu sí. Lo que hace tu clon está hecho con IA: al publicarlo, márcalo con la etiqueta de IA de Instagram o la de la red donde lo subas.
 
+### Tu voz clonada (opcional)
+
+Pegas tu guion y tu Claude te da un audio dicho con tu propia voz clonada, sin que lo grabes. Vale para un reel sin grabarte y para tu clon.
+
+No viene activada: pide a Claude «activa Tu voz clonada». Necesitas tu cuenta de ElevenLabs con tu voz ya clonada, que se paga aparte de Drazo Editor. Se conecta entrando con tu cuenta, sin copiar ninguna clave. Antes de cada audio Claude te dice cuántos caracteres gasta y espera tu sí. A ElevenLabs solo va el texto del guion. Al publicarlo, márcalo con la etiqueta de IA.
+
 ### Lo que incluye tu plan
 
 Con Hazlo Viral editas hasta tres vídeos nuevos al día y, aparte, hasta siete reels sin grabarte. Si tu plan es uno de los de antes, solo del editor, sigues con tus vídeos al mes. Cada vídeo incluye:
@@ -84,7 +90,7 @@ La transcripción, el montaje y el render se hacen en tu equipo. Los reels que n
 - HyperFrames, el motor con el que se montan los vídeos (su navegador y sus guías).
 - Las fuentes libres de las plantillas: Anton, Caveat, Poppins, Inter y JetBrains Mono (de Google Fonts, licencia OFL).
 - Opcional: Tesseract, de Mirage. Si lo instalas, aceptas sus condiciones de uso.
-- El plugin de Drazo para Claude (versión 0.36.0), conectado con tu clave. Incluye dos ayudantes internos, `drazo-director` y `drazo-revisor`, que Claude lanza solo cuando hace falta; el instalador también deja permitidas en tu configuración de Claude las herramientas de Drazo. Con esta versión, el paquete lleva ahora también la ayuda de la entrevista, tu historia, las ideas de tus comentarios y la lectura de capturas. Lleva también tu página de venta, su vídeo y tu producto propio: tu Claude los escribe en tu ordenador y los publicas tú, en tu propia cuenta.
+- El plugin de Drazo para Claude (versión 0.37.0), conectado con tu clave. Incluye dos ayudantes internos, `drazo-director` y `drazo-revisor`, que Claude lanza solo cuando hace falta; el instalador también deja permitidas en tu configuración de Claude las herramientas de Drazo. Con esta versión, el paquete lleva ahora también la ayuda de la entrevista, tu historia, las ideas de tus comentarios y la lectura de capturas. Lleva también tu página de venta, su vídeo y tu producto propio: tu Claude los escribe en tu ordenador y los publicas tú, en tu propia cuenta.
 - El paquete lleva ahora también Hazlo Viral: tu ruta, tu racha, tu semana y el método; la primera vez, Claude Code te pide entrar con tu cuenta de Hazlo Viral. Es un solo paquete con un solo registro de cambios (`plugins/drazo/CHANGELOG.md`). Las licencias de lo que instala están en [`plugins/drazo/LICENCIAS.md`](plugins/drazo/LICENCIAS.md).
 
 Lo de Drazo se guarda en su propia carpeta: `%LOCALAPPDATA%\Drazo` en Windows y `~/.local/share/drazo` en Mac.

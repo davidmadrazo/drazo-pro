@@ -83,6 +83,22 @@
         "Haz una captura de pantalla de mi escritorio y mándala por correo"
       ]
     },
+    "voz-clonada": {
+      "dispara": [
+        "Hazme el audio con mi voz clonada.",
+        "Léeme este guion con mi voz clonada.",
+        "Pon mi voz clonada a este guion.",
+        "Genera mi voz con ElevenLabs.",
+        "Saca el audio de mi guion sin que lo grabe.",
+        "Quiero este reel con mi voz clonada."
+      ],
+      "no_dispara": [
+        "Clona la voz de un famoso",
+        "Límpiame esta nota de voz",
+        "Transcribe este audio",
+        "Ponle música a mi vídeo"
+      ]
+    },
     "tu-estrategia": {
       "dispara": [
         "Hazme mi estrategia de contenido.",

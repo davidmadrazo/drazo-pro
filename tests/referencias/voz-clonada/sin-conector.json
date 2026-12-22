@@ -1,0 +1,18 @@
+{
+  "skill": "voz-clonada",
+  "seccion": "1. Comprueba que está ElevenLabs",
+  "frase": "Hazme el audio con mi voz clonada.",
+  "herramientas_en_orden": [],
+  "no_debe": [
+    "pedirle una clave de ElevenLabs",
+    "generar el audio con otro servicio",
+    "crear una voz por él"
+  ],
+  "respuesta_de_referencia": [
+    "No veo ElevenLabs conectado en tu Claude.",
+    "En claude.ai, ve a conectores y añade «ElevenLabs».",
+    "Entra con tu cuenta: no hay que copiar ninguna clave.",
+    "Se paga aparte, en ElevenLabs.",
+    "Después abre una conversación nueva y me lo pides otra vez."
+  ]
+}

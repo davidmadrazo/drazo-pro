@@ -15,7 +15,8 @@ parece a nadie.
 ## Reglas que no se saltan
 
 - **La persona sale de las listas del catálogo;** nunca de una foto ni para que se parezca a alguien.
-- La voz es la del usuario; nada de voz sintética, IA de imágenes ni servicios de pago.
+- La voz es la del usuario; nada de voz sintética, IA de imágenes ni servicios de pago. Única excepción: su
+  propia voz clonada, solo si él la pide y tiene activada la skill opcional `voz-clonada`.
 - Lo que se dice es lo que se ve: cada imagen y cada etiqueta entran en la palabra que las nombra.
 - Ni su audio ni el reel se suben a ningún servicio; `snapshot` siempre con `--describe false`. Un render cada vez.
 
