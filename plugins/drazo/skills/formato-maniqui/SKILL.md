@@ -17,7 +17,7 @@ Es gratis y no cuenta en su plan de vídeos.
 - **Su voz, la de verdad,** y nada que no dijo. Nunca una voz sintética. Ni cifras ni datos inventados en los
   bocadillos.
 - El nombre de arriba es el de su marca (`cuenta`), nunca el de otra cuenta.
-- Nada sale de este ordenador: ni su audio, ni el guion, ni el reel. `snapshot` siempre con `--describe false`.
+- Ni su audio ni el reel se suben a ningún servicio. `snapshot` siempre con `--describe false`.
 - El MP4 no se edita: se cambia `reel.json` y se renderiza otra versión entera.
 
 ## 1. Empieza

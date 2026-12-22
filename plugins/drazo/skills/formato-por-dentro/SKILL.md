@@ -17,7 +17,7 @@ parece a nadie.
 - **La persona sale de las listas del catálogo;** nunca de una foto ni para que se parezca a alguien.
 - La voz es la del usuario; nada de voz sintética, IA de imágenes ni servicios de pago.
 - Lo que se dice es lo que se ve: cada imagen y cada etiqueta entran en la palabra que las nombra.
-- Nada sale de su ordenador; `snapshot` siempre con `--describe false`. Un render cada vez.
+- Ni su audio ni el reel se suben a ningún servicio; `snapshot` siempre con `--describe false`. Un render cada vez.
 
 ## 1. Empieza
 

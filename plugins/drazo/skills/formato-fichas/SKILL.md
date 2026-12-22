@@ -17,7 +17,7 @@ plan): haz lo que digan las herramientas, en su orden.
 - **El monigote y su gato son los del formato:** no es su personaje ni se cambia por el de nadie; solo el color de la
   gorra. Ninguna foto.
 - Al usuario se le enseña qué se ve, nunca el id interno. El motor y su catálogo se leen siempre, nunca de memoria.
-- Su voz, sus capturas y el reel no salen de este ordenador. Un render cada vez.
+- Su voz, sus capturas y el reel no se suben a ningún servicio. Un render cada vez.
 
 ## 1. Empieza
 

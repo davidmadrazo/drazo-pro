@@ -16,7 +16,7 @@ uso del motor: léelos al instalarlo y síguelos; lo de aquí es el orden.
 - **No lleva su personaje:** las personas son siluetas. No pidas el motor `personaje` ni uses ninguna foto.
 - **Las cifras son suyas y ciertas.** Si una no sale de su voz o de sus datos, no va.
 - **Sin música ni efectos de sonido** salvo que los pida: el formato es su voz sola.
-- Nada sale de su ordenador: ni el audio, ni la transcripción, ni el reel.
+- Ni su audio ni el reel se suben a ningún servicio.
 - Al usuario se le enseñan los nombres y lo que se ve de las escenas, nunca los ids internos.
 - Los cambios se hacen en `reel.json` y se vuelve a montar; el MP4 no se edita. Un render cada vez.
 

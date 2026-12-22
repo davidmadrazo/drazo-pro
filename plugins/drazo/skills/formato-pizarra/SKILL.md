@@ -18,7 +18,7 @@ Drazo: haz lo que devuelvan sus herramientas, en su orden.
 - **Su voz, la de verdad.** Él graba los dos papeles, el suyo y el de la IA; nunca una voz sintética.
 - **La IA y la habitación son las del formato:** nunca el nombre, la cara ni el aspecto de un producto o de otra
   cuenta, aunque lo pida.
-- Su voz, su foto, su persona y el reel no salen de este ordenador (salvo lo que tú ves para elegir los rasgos).
+- Su voz, su foto, su persona y el reel no se suben a ningún servicio. La foto la ves tú, para elegir los rasgos.
 - Un render cada vez.
 
 ## 1. Empieza
