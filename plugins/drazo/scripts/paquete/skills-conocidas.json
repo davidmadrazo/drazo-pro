@@ -1,8 +1,7 @@
 {
   "nota": "Lo mantiene el revisor. «fuera» son las skills que existen fuera de este paquete y que una skill del paquete podría tentarse de nombrar: nombrarlas falla. Cuando una entre al paquete, se quita de aquí. «externas_permitidas» son las que se pueden nombrar aun sin viajar, cada una con su motivo. El mapa de skills de texto (bloques 2.2 a 2.4 del plan) no estaba a mano al escribir esto: empieza por lo que hay en el plugin de Studio y se completa cuando lleguen los encargos de la fase 8.",
   "fuera": [
-    { "nombre": "drazo-studio", "motivo": "Es el plugin de Studio: sigue aparte (alta, radar, research, cuentas de referencia y agencias). El paquete no lo nombra." },
-    { "nombre": "experto-de-ventas", "motivo": "Necesita ventas_contexto, que la puerta de Studio aún no lleva (encargo 17i). Va con el lote 8c." }
+    { "nombre": "drazo-studio", "motivo": "Es el plugin de Studio: sigue aparte (alta, radar, research, cuentas de referencia y agencias). El paquete no lo nombra." }
   ],
   "externas_permitidas": [
     { "nombre": "hyperframes", "motivo": "La skill del editor la nombra porque solo se usa cuando lo indica el servidor de Drazo." },

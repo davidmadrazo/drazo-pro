@@ -46,7 +46,7 @@ Si pide una revisión a fondo, hazla desde las tres miradas que dice el método 
 
 ## Verificar y guardar
 
-Si habéis retocado la versión corregida, pasa el texto final otra vez por `verificar_guion` antes de guardarlo. Con su sí, guárdala con `guardar_guion`: su gancho, el guion tal como lo devolvió la verificación y el sello que devolvió, tal cual. Si viene de un vídeo suyo de `tu_calendario`, usa el id de ese vídeo, y antes enséñale el cambio exacto, porque sustituye el guion que tiene.
+Si habéis retocado la versión corregida, pasa el texto final otra vez por `verificar_guion` antes de guardarlo. Con su sí, guárdala con `guardar_guion`: su gancho, el guion tal como lo devolvió la verificación, el sello que devolvió, tal cual, y lo que el método te pide decir de él (la familia del gancho, cómo está armado y la palabra que pide). Si viene de un vídeo suyo de `tu_calendario`, usa el id de ese vídeo, y antes enséñale el cambio exacto, porque sustituye el guion que tiene.
 
 Si guardar contesta que falta el permiso de escribir, dile solo: «Para guardarlo, activa "Escribir" en Tu Claude, en Hazlo Viral.» (es el nombre de la pantalla). No lo intentes por otra vía ni digas que está guardado.
 

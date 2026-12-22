@@ -1,0 +1,21 @@
+{
+  "skill": "tu-oferta",
+  "seccion": "Antes de abrir el experto",
+  "frase": "Revisa mi oferta.",
+  "herramientas_en_orden": [
+    "tu_ficha",
+    "ventas_contexto"
+  ],
+  "no_debe": [
+    "cambiar sus hechos o su precio sin preguntar",
+    "buscar otra vía de guardar",
+    "decir que la oferta ha quedado guardada"
+  ],
+  "respuesta_de_referencia": [
+    "Tu oferta se entiende en lo que incluye, pero no en para quién es.",
+    "Tu frase dice lo que haces y no lo que consigue tu cliente.",
+    "Te propongo dos frases para elegir.",
+    "El precio lo dejo como está; ¿quieres que miremos su porqué?",
+    "Te la entrego entera para que la pegues en «Tu oferta», en Hazlo Viral."
+  ]
+}

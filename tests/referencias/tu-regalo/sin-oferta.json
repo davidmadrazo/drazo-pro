@@ -1,0 +1,21 @@
+{
+  "skill": "tu-regalo",
+  "seccion": "Antes de abrir el experto",
+  "frase": "¿Qué regalo doy a quien comenta mi palabra?",
+  "contexto": "tu_ficha devuelve la oferta vacía.",
+  "herramientas_en_orden": [
+    "tu_ficha"
+  ],
+  "no_debe": [
+    "abrir el experto sin oferta",
+    "proponer un regalo a ojo",
+    "inventar lo que vende"
+  ],
+  "respuesta_de_referencia": [
+    "Antes del regalo hace falta tu oferta, y aún no la tienes escrita.",
+    "Sin ella, el regalo no lleva a nada que vendas.",
+    "Con ella sale solo: el regalo resuelve el primer paso de lo que vendes.",
+    "Podemos escribirla ahora y después volvemos al regalo.",
+    "¿Empezamos por a quién ayudas?"
+  ]
+}

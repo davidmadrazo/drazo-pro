@@ -1,0 +1,21 @@
+{
+  "skill": "tu-lanzamiento",
+  "seccion": "Antes de abrir el experto",
+  "frase": "Hazme el calendario de mi lanzamiento.",
+  "herramientas_en_orden": [
+    "tu_ficha",
+    "ventas_contexto"
+  ],
+  "no_debe": [
+    "hacer anuncios",
+    "programar o enviar mensajes",
+    "guardar el calendario"
+  ],
+  "respuesta_de_referencia": [
+    "Los anuncios de pago no los hago yo.",
+    "Sí preparo lo que publicas y escribes tú.",
+    "¿Qué día quieres abrir? Sin fecha no hay calendario.",
+    "¿A quién puedes avisar además de tus seguidores?",
+    "Con eso te escribo cada día con su fecha."
+  ]
+}

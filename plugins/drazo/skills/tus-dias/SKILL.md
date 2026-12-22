@@ -1,8 +1,8 @@
 ---
 name: tus-dias
-description: Pone día a los vídeos de la persona. Úsala cuando quiera repartir en el calendario sus vídeos propuestos, saber qué publica cada día hasta una fecha, ponerle fecha a un guion o mover un vídeo a otro día. Reparte día a día con fechas reales y no hace hojas de cálculo. Los guiones nuevos y las historias son de otras skills.
-when_to_use: Frases como «Hazme un calendario de publicaciones para enero.», «Programa este reel para el jueves.», «El viernes no puedo publicar, ¿lo cambias?», «Ponle día a mis guiones.», «Reparte mis vídeos propuestos en el calendario.», «¿Qué publico cada día hasta final de mes?», «Pon fecha a los vídeos que tengo propuestos.», «Organiza mis vídeos por días hasta el día 30.», «¿Qué día publico cada vídeo?» o «Pasa este vídeo a otro día.»
-allowed-tools: mcp__plugin_drazo_hazlo-viral__tu_calendario mcp__plugin_drazo_hazlo-viral__tu_racha mcp__plugin_drazo_hazlo-viral__catalogo mcp__plugin_drazo_hazlo-viral__ficha_del_catalogo mcp__plugin_drazo_hazlo-viral__poner_dia
+description: Pone día a los vídeos de la persona. Úsala cuando quiera repartir en el calendario sus vídeos propuestos, saber qué publica cada día hasta una fecha, ponerle fecha a un guion, mover un vídeo a otro día o archivar uno que ya no va a grabar. Reparte día a día con fechas reales y no hace hojas de cálculo. Los guiones nuevos y las historias son de otras skills.
+when_to_use: Frases como «Hazme un calendario de publicaciones para enero.», «Programa este reel para el jueves.», «El viernes no puedo publicar, ¿lo cambias?», «Ponle día a mis guiones.», «Reparte mis vídeos propuestos en el calendario.», «¿Qué publico cada día hasta final de mes?», «Pon fecha a los vídeos que tengo propuestos.», «Organiza mis vídeos por días hasta el día 30.», «¿Qué día publico cada vídeo?», «Pasa este vídeo a otro día.» o «Archiva este guion, ya no lo voy a grabar.»
+allowed-tools: mcp__plugin_drazo_hazlo-viral__tu_calendario mcp__plugin_drazo_hazlo-viral__tu_racha mcp__plugin_drazo_hazlo-viral__catalogo mcp__plugin_drazo_hazlo-viral__ficha_del_catalogo mcp__plugin_drazo_hazlo-viral__poner_dia mcp__plugin_drazo_hazlo-viral__archivar_guion
 ---
 
 # Tus días
@@ -48,6 +48,15 @@ Con su sí, llama a `poner_dia` para cada vídeo, uno a uno, con el día y la ho
 - Si uno falla por otra causa, dile cuál y sigue con los demás.
 
 Al acabar, enséñale su calendario por días tal como ha quedado, y cuáles siguen sin día.
+
+## Quitar un vídeo que ya no va a grabar
+
+1. Busca el vídeo con `tu_calendario` y dile cuál es, con su gancho o su título, para no equivocarte.
+2. Explícale en una línea lo que pasa: deja de salir entre sus vídeos propuestos y en su calendario, pero no se borra.
+3. Con su sí, llama a `archivar_guion`, uno a uno. Lo ya publicado no se archiva.
+4. Si solo quiere quitarle el día, no lo archives: vuelve a propuestos, como arriba.
+
+Si no ves esa herramienta, o contesta que no existe, es que esto todavía no está abierto en su Hazlo Viral: díselo así en una línea y ofrécele dejarlo sin día.
 
 ## Lo que esta skill no hace
 

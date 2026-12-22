@@ -148,6 +148,9 @@
         "Busca los virales de esta semana en mi nicho.",
         "Enséñame mis virales de la semana.",
         "¿Qué hay en mi Descubridor?",
+        "¿Cuál de estos virales me recomiendas grabar?",
+        "Mira los virales de esta cuenta.",
+        "Planea conmigo una serie.",
         "Prepárame la semana que viene.",
         "¿Qué tengo que grabar esta semana?",
         "¿Qué recuerdas de mí?",
@@ -178,7 +181,8 @@
         "Pasa este vídeo a otro día.",
         "Hazme un calendario de publicaciones para enero.",
         "Programa este reel para el jueves.",
-        "El viernes no puedo publicar, ¿lo cambias?"
+        "El viernes no puedo publicar, ¿lo cambias?",
+        "Archiva este guion, ya no lo voy a grabar."
       ],
       "no_dispara": [
         "Cuéntame qué subo hoy en mis historias del ciclo",
@@ -303,6 +307,80 @@
         "Saca ideas con lo que me han comentado en este vídeo",
         "Ayúdame a contestar a esta entrevista de mi negocio",
         "Ponle día a este guion para el jueves"
+      ]
+    },
+    "experto-de-ventas": {
+      "dispara": [
+        "¿Qué le contesto a este cliente que me ha escrito?",
+        "Ensaya conmigo la llamada de venta.",
+        "¿Dónde se me escapan los clientes?",
+        "Quiero mi diagnóstico de ventas.",
+        "Haz de cliente en una conversación de venta conmigo.",
+        "Se lo quiere pensar, ¿qué le digo?",
+        "Me dice que es caro, ¿qué le respondo?",
+        "Prepárame la nota de voz para contestarle.",
+        "Escríbeme el primer mensaje para quien me pide el regalo.",
+        "Ayúdame a responder las objeciones de mis clientes.",
+        "Revisa este mensaje antes de que se lo mande a mi cliente.",
+        "Mejora la bio de mi perfil para vender.",
+        "Dame razones honestas para que me compren ahora."
+      ],
+      "no_dispara": [
+        "Escribe el texto de mi oferta con su precio.",
+        "Ensaya conmigo una llamada de venta con el plugin de Studio.",
+        "Ponme una página para vender mi servicio."
+      ]
+    },
+    "tu-oferta": {
+      "dispara": [
+        "Ayúdame a escribir mi oferta.",
+        "¿A qué precio vendo lo mío?",
+        "Revisa mi oferta.",
+        "No sé cuánto cobrar por mi servicio.",
+        "¿Qué incluyo en lo que vendo?",
+        "Resume mi oferta en una frase.",
+        "Hazme de experto de ventas y vamos con mi oferta de Hazlo Viral, parte a parte.",
+        "Revisa mi oferta de Hazlo Viral como experto de ventas."
+      ],
+      "no_dispara": [
+        "Contéstale a este cliente por mí.",
+        "Móntame una web para lo que vendo.",
+        "Decide conmigo mis pilares."
+      ]
+    },
+    "tu-regalo": {
+      "dispara": [
+        "¿Qué regalo doy a quien comenta mi palabra?",
+        "Ayúdame con mi palabra y mi regalo.",
+        "Ayúdame a crear mi regalo para captar contactos.",
+        "Mejora la guía que mando cuando me comentan.",
+        "No sé qué regalar para que me escriban.",
+        "Prepárame la guía que voy a regalar.",
+        "Hazme el índice de mi regalo.",
+        "Dame ideas de regalo que lleven a lo que vendo.",
+        "¿Qué mando a quien me pone la palabra en los comentarios?"
+      ],
+      "no_dispara": [
+        "Escribe el texto de mi oferta con su precio.",
+        "Ponme las historias de hoy.",
+        "Saca ideas de lo que me comentan."
+      ]
+    },
+    "tu-lanzamiento": {
+      "dispara": [
+        "Prepárame el lanzamiento de mi oferta.",
+        "Organiza mi lanzamiento desde la fecha que te diga.",
+        "¿Qué digo cada día antes de abrir las ventas?",
+        "Voy a abrir plazas, ¿cómo lo cuento?",
+        "Hazme el calendario de mi lanzamiento.",
+        "Quiero sacar mi oferta a la venta en una fecha.",
+        "¿Cómo caliento a mi gente antes de vender?",
+        "Escríbeme lo que publico el día que abro las ventas."
+      ],
+      "no_dispara": [
+        "Quiero un regalo para quien me comente.",
+        "Reparte mis vídeos en el calendario.",
+        "Lanza mis anuncios de pago."
       ]
     },
     "tu-pagina": {

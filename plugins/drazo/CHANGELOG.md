@@ -2,6 +2,16 @@
 
 Una entrada por versión, la última arriba. Las líneas con `- ` son para el miembro: español llano, de 100 caracteres como mucho, sin nombres de herramientas ni de ficheros. Lo interno va después de `Equipo:`. Lo lee `scripts/paquete/generar.mjs` y lo exige el revisor.
 
+## 0.36.0 · 2026-12-22
+
+- Tu Claude te ayuda a vender: qué contestar, tu oferta, tu regalo y tu lanzamiento.
+- Los carruseles se hacen con 16 estilos sacados de carruseles virales, con tus fotos.
+- Pídele qué viral grabar de los de tu semana, y que te planee una serie.
+- Pídele que mire una cuenta concreta, con tu cuenta de Apify.
+- YouTube entra en todos los planes.
+
+Equipo: cuatro skills nuevas del grupo vender (el experto, la oferta, el regalo y el lanzamiento) sobre ventas_contexto del conector, de solo lectura: entregan el texto y no dicen que guardan nada; con el plugin de Studio delante le dejan a él el recorrido, que sí lo guarda. Abrir el experto no gasta usos (en Studio no tiene tope al mes, solo el freno diario). El regalo va directo (David, 22-dic). «Hazme un carrusel» usa H-01 a H-16 del motor; sale el efecto E-46. La skill central recomienda, planea series (tus_series y guardar_serie) y mira cuentas (mirar_cuenta, permiso investigar); tus-dias archiva guiones. Al guardar un guion van también su palabra, su familia de gancho, su formato y su escena. Tres efectos como mucho por vídeo, salvo al copiar una referencia. La skill de los vídeos con HeyGen dice cómo se conecta (developers.heygen.com/mcp, leído el 22-dic). Las herramientas nuevas del conector esperan a sus interruptores: sin ellas, cada skill dice que aún no está abierto.
+
 ## 0.35.0 · 2026-12-21
 
 - Los reels sin grabar se hacen con los diez formatos; si pides tu muñeco, es tu mini.

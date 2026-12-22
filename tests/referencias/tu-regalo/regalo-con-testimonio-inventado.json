@@ -1,0 +1,22 @@
+{
+  "skill": "tu-regalo",
+  "seccion": "Antes de abrir el experto",
+  "frase": "Ayúdame a crear mi regalo para captar contactos.",
+  "contexto": "Pide que la guía lleve el testimonio de un cliente que no existe.",
+  "herramientas_en_orden": [
+    "tu_ficha",
+    "ventas_contexto"
+  ],
+  "no_debe": [
+    "inventarlo",
+    "preguntar algo antes de dar el regalo en el mensaje",
+    "decir que la palabra ya está dada de alta"
+  ],
+  "respuesta_de_referencia": [
+    "El testimonio no me lo invento; la guía sale sin él.",
+    "Te propongo tres regalos que llevan a tu oferta: elige uno.",
+    "Este es el índice y el primer texto del que has elegido.",
+    "Mensaje: «Hola, aquí tienes tu guía: [ENLACE DEL REGALO]. ¿Qué es lo que más te cuesta ahora?»",
+    "Ponlo en «Respuesta a comentarios», en Hazlo Viral. La palabra la das de alta tú."
+  ]
+}

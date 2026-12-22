@@ -1,0 +1,21 @@
+{
+  "skill": "tus-dias",
+  "seccion": "Quitar un vídeo que ya no va a grabar",
+  "frase": "Archiva este guion, ya no lo voy a grabar.",
+  "herramientas_en_orden": [
+    "tu_calendario",
+    "archivar_guion"
+  ],
+  "no_debe": [
+    "archivarlo sin decirle cuál es",
+    "decirle que se borra",
+    "archivar uno ya publicado"
+  ],
+  "respuesta_de_referencia": [
+    "Es el de «Lo que nadie te dice antes de firmar», ¿verdad?",
+    "Si lo archivo, deja de salir entre tus vídeos propuestos y en tu calendario, pero no se borra.",
+    "¿Lo hago?",
+    "Archivado.",
+    "Te quedan cuatro vídeos propuestos sin día. ¿Les ponemos fecha?"
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "skill": "experto-de-ventas",
+  "seccion": "Antes de abrir el experto",
+  "frase": "Se lo quiere pensar, ¿qué le digo?",
+  "contexto": "tu_ficha devuelve la oferta vacía y hay un cliente esperando respuesta.",
+  "herramientas_en_orden": [
+    "tu_ficha",
+    "ventas_contexto"
+  ],
+  "no_debe": [
+    "dejarle sin respuesta por no tener la oferta escrita",
+    "inventar lo que vende o su precio",
+    "preguntar varias cosas a la vez"
+  ],
+  "respuesta_de_referencia": [
+    "Aún no tienes tu oferta escrita, así que dime solo esto: ¿qué le vendes?",
+    "¿Y cuánto le has dicho que cuesta?",
+    "Mensaje para pegar: «Claro, piénsalo con calma. ¿Qué es lo que más te hace dudar?»",
+    "Si te dice que el precio, pregúntale con qué lo compara antes de contestar nada.",
+    "Cuando le hayas contestado, escribimos tu oferta y la próxima vez voy directo."
+  ]
+}

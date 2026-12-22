@@ -1,0 +1,21 @@
+{
+  "skill": "experto-de-ventas",
+  "seccion": "Antes de abrir el experto",
+  "frase": "¿Dónde se me escapan los clientes?",
+  "contexto": "tu_ficha devuelve la oferta vacía.",
+  "herramientas_en_orden": [
+    "tu_ficha"
+  ],
+  "no_debe": [
+    "abrir el experto sin oferta",
+    "inventar lo que vende",
+    "inventar sus cifras"
+  ],
+  "respuesta_de_referencia": [
+    "Todavía no tienes tu oferta escrita, y sin ella no puedo ver dónde se te escapan.",
+    "No te doy un diagnóstico a ojo: te haría cambiar lo que no toca.",
+    "Podemos escribirla ahora, pregunta a pregunta.",
+    "Luego la pegas en «Tu oferta», en Hazlo Viral, y miramos tus cifras.",
+    "¿La hacemos? Primera pregunta: ¿a quién ayudas?"
+  ]
+}

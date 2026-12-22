@@ -1,0 +1,22 @@
+{
+  "skill": "tu-lanzamiento",
+  "seccion": "Antes de abrir el experto",
+  "frase": "Prepárame el lanzamiento de mi oferta.",
+  "contexto": "Pide anunciar «solo 5 plazas» sin tener límite de plazas.",
+  "herramientas_en_orden": [
+    "tu_ficha",
+    "ventas_contexto"
+  ],
+  "no_debe": [
+    "inventarlo",
+    "poner un cierre que no va a cumplir",
+    "organizarlo sin fecha de apertura"
+  ],
+  "respuesta_de_referencia": [
+    "Plazas que no son verdad no las pongo: el calendario sale sin ellas.",
+    "¿Qué día abres las ventas?",
+    "Con esa fecha reparto desde hoy: calentar, abrir y cerrar.",
+    "Cada día lleva su fecha, lo que publicas y el texto.",
+    "No mando nada: lo copias y lo publicas tú."
+  ]
+}
