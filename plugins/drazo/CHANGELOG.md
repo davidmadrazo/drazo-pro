@@ -2,6 +2,13 @@
 
 Una entrada por versión, la última arriba. Las líneas con `- ` son para el miembro: español llano, de 100 caracteres como mucho, sin nombres de herramientas ni de ficheros. Lo interno va después de `Equipo:`. Lo lee `scripts/paquete/generar.mjs` y lo exige el revisor.
 
+## 0.40.4 · 2026-12-23
+
+- Más música con ritmo para tus vídeos: enérgica, con groove, electrónica y de humor.
+- Si eliges una hecha con IA, tu Claude te dice qué etiqueta marcar al publicar.
+
+Equipo: la música nueva la pidió David el 23-dic. Es de HoliznaCC0, desde su página de OpenGameArt (CC0), y hecha con ACE-Step 1.5, un programa libre que deja usar su música para vender. La hecha con IA solo suena si se pide por su número, y la mezcla avisa (drazo#90): la skill lo cuenta y lo apunta en el LEEME del vídeo. En LICENCIAS.md, de dónde sale cada una; las 189 de antes ya están comprobadas en su página.
+
 ## 0.40.3 · 2026-12-23
 
 - Tu Claude te avisa: sin la etiqueta de IA, Instagram deja de enseñar tu vídeo a gente nueva.
