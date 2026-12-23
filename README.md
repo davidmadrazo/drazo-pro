@@ -40,7 +40,6 @@ Escríbeselo con tus palabras; estos son ejemplos:
 | «Edítame el reel» (con los brutos en tu carpeta de Drazo y el guion pegado) | Un vídeo nuevo, de principio a fin, con la dirección de Drazo | Sí |
 | «Edítame esta historia» (con los brutos en tu carpeta de Drazo) | Una historia de Instagram con tus subtítulos y la voz a punto, en partes de un minuto si es larga | No: las historias son gratis |
 | «Cámbiale el título por…», «pon el texto en azul», «quita la parte de…», «hazlo más corto», «sin música» | Un cambio pequeño del último vídeo | No |
-| «Ponme planos de recurso» (o «cambia el segundo», «quítalos») | Clips de 2 a 4 segundos hechos en tu ordenador que enseñan lo que dices mientras tu voz sigue | No |
 | «Cambia el orden: empieza por…», «otra llamada final: …» | Un cambio grande del mismo vídeo | No |
 | «Hazme 3 variantes para reels de prueba» (o «prueba otro gancho», «otra primera frase», «una versión más corta») | Otros arranques del mismo vídeo, en `videos/<vídeo>-prueba-A.mp4`, `-B`… | No |
 | «¿Cuántos vídeos me quedan?» | Lo que llevas del mes y lo que incluye cada vídeo | — |
@@ -97,7 +96,7 @@ La transcripción, el montaje y el render se hacen en tu equipo. Los reels que n
 - HyperFrames, el motor con el que se montan los vídeos (su navegador y sus guías).
 - Las fuentes libres de las plantillas: Anton, Caveat, Poppins, Inter y JetBrains Mono (de Google Fonts, licencia OFL).
 - Opcional: Tesseract, de Mirage. Si lo instalas, aceptas sus condiciones de uso.
-- El plugin de Drazo para Claude (versión 0.40.2), conectado con tu clave. Incluye dos ayudantes internos, `drazo-director` y `drazo-revisor`, que Claude lanza solo cuando hace falta; el instalador también deja permitidas en tu configuración de Claude las herramientas de Drazo. Con esta versión, el paquete lleva ahora también la ayuda de la entrevista, tu historia, las ideas de tus comentarios y la lectura de capturas. Lleva también tu página de venta, su vídeo y tu producto propio: tu Claude los escribe en tu ordenador y los publicas tú, en tu propia cuenta.
+- El plugin de Drazo para Claude (versión 0.40.3), conectado con tu clave. Incluye dos ayudantes internos, `drazo-director` y `drazo-revisor`, que Claude lanza solo cuando hace falta; el instalador también deja permitidas en tu configuración de Claude las herramientas de Drazo. Con esta versión, el paquete lleva ahora también la ayuda de la entrevista, tu historia, las ideas de tus comentarios y la lectura de capturas. Lleva también tu página de venta, su vídeo y tu producto propio: tu Claude los escribe en tu ordenador y los publicas tú, en tu propia cuenta.
 - El paquete lleva ahora también Hazlo Viral: tu ruta, tu racha, tu semana y el método; la primera vez, Claude Code te pide entrar con tu cuenta de Hazlo Viral. Es un solo paquete con un solo registro de cambios (`plugins/drazo/CHANGELOG.md`). Las licencias de lo que instala están en [`plugins/drazo/LICENCIAS.md`](plugins/drazo/LICENCIAS.md).
 
 Lo de Drazo se guarda en su propia carpeta: `%LOCALAPPDATA%\Drazo` en Windows y `~/.local/share/drazo` en Mac.

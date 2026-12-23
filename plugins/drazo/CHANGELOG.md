@@ -2,12 +2,12 @@
 
 Una entrada por versión, la última arriba. Las líneas con `- ` son para el miembro: español llano, de 100 caracteres como mucho, sin nombres de herramientas ni de ficheros. Lo interno va después de `Equipo:`. Lo lee `scripts/paquete/generar.mjs` y lo exige el revisor.
 
-## 0.40.2 · 2026-12-23
+## 0.40.3 · 2026-12-23
 
 - Tu Claude te avisa: sin la etiqueta de IA, Instagram deja de enseñar tu vídeo a gente nueva.
 - Al preparar tu lanzamiento te pregunta también por qué cierras ese día.
 
-Equipo: norma de Instagram del 2-dic-2026, leída en su página para creadores: el vídeo, el audio y ahora también la imagen que parecen reales van con etiqueta; sin ella no se recomiendan y, si se repite, tampoco la cuenta; llevarla no penaliza. Entra en las tres skills que sacan algo que parece real: la foto, la voz y el vídeo con la cara de la persona. El motivo del cierre es la primera de las cinco reglas de urgencia que aprobó David el 23-dic: el resto llega del servidor con el enfoque de siempre.
+Equipo: norma de Instagram del 2-dic-2026, leída en su página para creadores: el vídeo, el audio y ahora también la imagen que parecen reales van con etiqueta; sin ella no se recomiendan y, si se repite, tampoco la cuenta; llevarla no penaliza. Entra en las tres skills que sacan algo que parece real: la foto, la voz y el vídeo con la cara de la persona. El motivo del cierre es la primera de las cinco reglas de urgencia que aprobó David el 23-dic: el resto llega del servidor con el enfoque de siempre. La 0.40.0 y la 0.40.2 no se publicaron: la primera traía los planos de recurso, que David quitó tras verlos.
 
 ## 0.40.1 · 2026-12-23
 
@@ -15,14 +15,6 @@ Equipo: norma de Instagram del 2-dic-2026, leída en su página para creadores: 
 - El botón de tu página abre la conversación: lleva a tu privado o a tu WhatsApp.
 
 Equipo: la skill tu-pagina gana «Guiarle para subirla» y deja de remitir a una guía de la comunidad que no existe. David quiso el 23-dic las tres reglas que estaban fuera (quién la sube, a dónde lleva el botón y qué esperar de la página), a la medida del miembro y sin sus porcentajes. Nombra los botones como están hoy en «Tu página». Mira en la página oficial del servicio qué cuesta y si el plan vale para un negocio: no se nombra ningún alojamiento.
-
-## 0.40.0 · 2026-12-23
-
-- Planos de recurso: tu vídeo enseña lo que cuentas mientras tu voz sigue por debajo.
-- Los dibuja tu Claude en tu ordenador: ni vídeos de archivo ni nada que pagar.
-- Pídelos en un vídeo nuevo o en uno ya hecho, y cambia o quita el que quieras.
-
-Equipo: motor planos del editor. Cinco mundos para elegir uno por vídeo (cartón, trazo, siluetas, por dentro y maniquí), los mismos de los reels sin grabar, y la mano libre para una escena propia. La skill drazo gana su apartado, una fila en los cambios pequeños y la frase con la que se piden; en el informe cuentan como animaciones. Sale de la cabecera «¿qué dice este vídeo?», que sigue en su apartado. No es una opción de pago: David quiso que fueran con código y que el miembro no pagara nada.
 
 ## 0.39.0 · 2026-12-23
 
