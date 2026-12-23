@@ -2,6 +2,13 @@
 
 Una entrada por versión, la última arriba. Las líneas con `- ` son para el miembro: español llano, de 100 caracteres como mucho, sin nombres de herramientas ni de ficheros. Lo interno va después de `Equipo:`. Lo lee `scripts/paquete/generar.mjs` y lo exige el revisor.
 
+## 0.40.1 · 2026-12-23
+
+- Tu Claude te guía paso a paso para subir tu página de venta a tu propia cuenta.
+- El botón de tu página abre la conversación: lleva a tu privado o a tu WhatsApp.
+
+Equipo: la skill tu-pagina gana «Guiarle para subirla» y deja de remitir a una guía de la comunidad que no existe. David quiso el 23-dic las tres reglas que estaban fuera (quién la sube, a dónde lleva el botón y qué esperar de la página), a la medida del miembro y sin sus porcentajes. Nombra los botones como están hoy en «Tu página». Mira en la página oficial del servicio qué cuesta y si el plan vale para un negocio: no se nombra ningún alojamiento.
+
 ## 0.40.0 · 2026-12-23
 
 - Planos de recurso: tu vídeo enseña lo que cuentas mientras tu voz sigue por debajo.

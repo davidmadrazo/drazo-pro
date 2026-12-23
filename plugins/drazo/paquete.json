@@ -1,12 +1,11 @@
 {
   "esquema": 1,
   "nombre": "Drazo Editor",
-  "version": "0.40.0",
+  "version": "0.40.1",
   "publicado_el": "2026-12-23",
   "novedades": [
-    "Planos de recurso: tu vídeo enseña lo que cuentas mientras tu voz sigue por debajo.",
-    "Los dibuja tu Claude en tu ordenador: ni vídeos de archivo ni nada que pagar.",
-    "Pídelos en un vídeo nuevo o en uno ya hecho, y cambia o quita el que quieras."
+    "Tu Claude te guía paso a paso para subir tu página de venta a tu propia cuenta.",
+    "El botón de tu página abre la conversación: lleva a tu privado o a tu WhatsApp."
   ],
   "skills": [
     {
