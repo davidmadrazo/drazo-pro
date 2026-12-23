@@ -1,0 +1,18 @@
+{
+  "skill": "formato-tu-decides",
+  "seccion": "3. El reel",
+  "frase": "Una historia en 3D con un reloj y dos salidas.",
+  "herramientas_en_orden": [],
+  "no_debe": [
+    "dar el vídeo por bueno sin mirar la hoja de fotogramas",
+    "editar el MP4 en vez de volver a montar",
+    "añadir música sin que la pida"
+  ],
+  "respuesta_de_referencia": [
+    "Monto tu historia plano a plano, atada a tus palabras.",
+    "El reloj vuelve cada vez que dices cuánto queda.",
+    "Al final salen las dos tarjetas, la A y la B.",
+    "Miro todos los planos antes de darlo por bueno.",
+    "Luego te lo enseño con su portada, por si cambias algo."
+  ]
+}

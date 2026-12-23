@@ -2,6 +2,13 @@
 
 Una entrada por versión, la última arriba. Las líneas con `- ` son para el miembro: español llano, de 100 caracteres como mucho, sin nombres de herramientas ni de ficheros. Lo interno va después de `Equipo:`. Lo lee `scripts/paquete/generar.mjs` y lo exige el revisor.
 
+## 0.38.0 · 2026-12-23
+
+- Nuevo formato sin grabarte: «Tú decides», una historia de tu oficio con un reloj y dos salidas.
+- Tu Claude te propone tres dilemas de tu trabajo; eliges uno y grabas solo el audio.
+
+Equipo: skill formato-tu-decides (motor reel-dilema del editor, apartado 6.11 del plan del reel sin grabar), la undécima de formato, con su ficha, sus frases y tres casos de referencia. Es la única en la que el guion lo escribe Claude, porque sale del dilema elegido. La skill drazo la nombra y cuenta 11 formatos.
+
 ## 0.37.0 · 2026-12-22
 
 - Nuevo y opcional: un audio de tu guion con tu voz clonada, sin tener que grabarlo.
