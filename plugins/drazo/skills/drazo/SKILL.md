@@ -271,9 +271,9 @@ Con «hazme un carrusel», «carrusel de Instagram», «pásalo a imágenes» o 
 
 ## Música por número
 
-Con «ponle la música M-12» o «pon la pista M-05»: el usuario elige una pista del catálogo de música de la comunidad por su número `M-nn`. Las pistas ya están en este ordenador, con la biblioteca de sonido de Drazo, y el reparto de números (`musica-numeros.json`) llega con el motor `sonido`.
+Con «ponle la música M-12» o «pon la pista M-05»: el usuario elige una pista del catálogo de música de la comunidad por su número `M-nn`. La biblioteca de sonido de Drazo trae unas cuantas; si la suya no está en este ordenador, el motor la baja sola al ponerla (unos megas, una vez). El reparto de números (`musica-numeros.json`) llega con el motor `sonido`.
 
-1. **Ponerla**: en la mezcla del vídeo, con el motor `sonido`: `mezcla.py --musica-pista M-12`, con el número tal cual te lo ha dicho. Si la mezcla dice que ese número no existe, díselo en una línea y no elijas otra por tu cuenta. Sigue igual que siempre: la música baja bajo la voz y, si la pista tiene golpe final, acaba en él (`--musica-sin-final` para que no lo busque).
+1. **Ponerla**: en la mezcla del vídeo, con el motor `sonido`: `mezcla.py --musica-pista M-12`, con el número tal cual te lo ha dicho. Si la mezcla dice que ese número no existe, que no puede bajar la pista o que ya no se pone, díselo en una línea con su porqué y no elijas otra por tu cuenta. Sigue igual que siempre: la música baja bajo la voz y, si la pista tiene golpe final, acaba en él (`--musica-sin-final` para que no lo busque).
 2. **Contarlo**: dile qué pista ha sonado, con el número que da la mezcla, y apunta en el `LEEME.md` del vídeo el número, el `id`, la licencia y la fuente que dice la mezcla.
 
 La música solo suena si el usuario la pide. «Sin música» y «deshaz la música» funcionan como siempre. Una pista no cambia nunca de número.
