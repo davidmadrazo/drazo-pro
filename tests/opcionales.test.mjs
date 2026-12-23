@@ -155,3 +155,30 @@ test("«voz-clonada» no pierde lo que protege al miembro", () => {
   assert.match(t, /solo va el texto del guion/)
   assert.doesNotMatch(t, /€|£|\d\s*\$|\$\s*\d|\b(euros?|d[oó]lar(es)?|USD|EUR)\b/i)
 })
+
+test("«foto-pro» del paquete se activa y se quita", () => {
+  const e = entorno()
+  const real = { casa: e.casa, raiz: PLUGIN }
+  const activada = correr(real, "activar", "foto-pro")
+  assert.equal(activada.codigo, 0, activada.salida)
+  assert.equal(readFileSync(join(e.destino("foto-pro"), "SKILL.md"), "utf8"), readFileSync(join(PLUGIN, "opcionales", "foto-pro", "SKILL.md"), "utf8"))
+  assert.equal(correr(real, "quitar", "foto-pro").codigo, 0)
+  assert.ok(!existsSync(e.destino("foto-pro")))
+})
+
+test("«foto-pro» no pierde lo que protege al miembro", () => {
+  const t = readFileSync(join(PLUGIN, "opcionales", "foto-pro", "SKILL.md"), "utf8")
+  assert.match(t, /\*\*espera su sí\*\*/)
+  assert.match(t, /también al repetir/)
+  assert.match(t, /\*\*Solo su cara\.\*\* Ni la de otra persona, ni la de un famoso/)
+  assert.match(t, /\*\*Nunca un menor\.\*\*/)
+  assert.match(t, /Ni bata si no es sanitario/)
+  assert.match(t, /\*\*salen de su ordenador hacia Higgsfield\*\*/)
+  assert.match(t, /entrenar sus modelos/)
+  assert.match(t, /de 5 a 10 fotos suyas/i)
+  assert.match(t, /el número de fotos: 2/)
+  assert.match(t, /\*\*Tú no compras\.\*\*/)
+  assert.match(t, /Nunca pises un fichero/)
+  assert.match(t, /hecho con IA/)
+  assert.doesNotMatch(t, /€|£|\d\s*\$|\$\s*\d|\b(euros?|d[oó]lar(es)?|USD|EUR)\b/i)
+})
