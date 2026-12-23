@@ -1,7 +1,7 @@
 {
   "name": "drazo",
   "displayName": "Drazo Editor",
-  "version": "0.40.1",
+  "version": "0.40.2",
   "description": "Drazo Editor, el editor de vídeo para Claude Code: la skill que arranca la edición y la conexión con el servidor de Drazo usando tu clave de licencia.",
   "author": {
     "name": "ProfimaxIA",

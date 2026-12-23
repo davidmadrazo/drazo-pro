@@ -14,7 +14,7 @@ El usuario hace un vídeo hablando a cámara con su cara y su voz sin grabarse: 
 - **Cuentas del usuario, nunca de Drazo.** HeyGen va por el conector de HeyGen del Claude del usuario, con su cuenta y sus créditos. ElevenLabs, solo si elige su voz clonada, con su cuenta. Se pagan aparte de Drazo Editor.
 - **Ninguna llave pasa por el chat.** No pidas ni aceptes claves, contraseñas ni códigos en la conversación, y no las guardes en ningún fichero. Si un servicio pide una, se pone en los ajustes de su conector, en su ordenador, y se lo explicas así.
 - **Solo se puede clonar a sí mismo.** El clon es el suyo, creado con su permiso en HeyGen; la nota de voz y la voz clonada también tienen que ser las suyas. Si el look que pide no es de su cuenta o no es suyo (uno público, el de otra persona), o la voz es de otra persona, no lo uses.
-- **Lo que hace el clon es hecho con IA** (ley europea de IA, art. 50). Al publicarlo lleva la etiqueta de IA de Instagram o la de la red donde lo suba, y nunca se manda por mensaje privado como si lo hubiera grabado él. No pongas marcas dentro del vídeo: la etiqueta la marca él al publicar.
+- **Lo que hace el clon es hecho con IA** (ley europea de IA, art. 50). Al publicarlo lleva la etiqueta de IA de Instagram o la de la red donde lo suba. Ponerla no le quita alcance; sin ella, desde el 2 de diciembre de 2026 Instagram deja de recomendar el vídeo a gente nueva y, si se repite, toda la cuenta. Y nunca se manda por mensaje privado como si lo hubiera grabado él. No pongas marcas dentro del vídeo: la etiqueta la marca él al publicar.
 - **Al usuario dile siempre «clon».** En HeyGen y en el conector lo verás como `avatar`, pero en Drazo Studio esa palabra es su cliente ideal.
 - **Del conector de HeyGen solo se usan cuatro cosas:** listar sus clones y looks, subir un fichero, crear el vídeo desde su clon y consultar su estado (y el saldo y el historial de créditos, para decirle el gasto). Nada más que gaste: no crees looks, ni clones de voz, ni gemelo digital, ni mejora de vídeo, ni traducción, ni agente de vídeo. Y ningún reintento con otro motor, otro look u otra resolución aunque el conector lo sugiera, sin su sí.
 - **Nunca se crea un vídeo de pago sin su sí, y nunca dos veces el mismo** (ver paso 4).
@@ -92,7 +92,7 @@ Los reels con clon cuentan en su plan de Drazo como cualquier reel.
 
 ## 6. Antes de publicar
 
-Cuando le entregues el vídeo editado, recuérdale en una línea: «Sale tu clon: márcalo como hecho con IA en Instagram (o en la red donde lo subas) al publicarlo, y no lo mandes por privado como si lo hubieras grabado tú». Hoy lo marca él: Drazo no lo marca solo.
+Cuando le entregues el vídeo editado, recuérdale en una línea: «Sale tu clon: márcalo como hecho con IA en Instagram (o en la red donde lo subas) al publicarlo; si no, deja de enseñarlo a gente nueva. Y no lo mandes por privado como si lo hubieras grabado tú». Hoy lo marca él: Drazo no lo marca solo.
 
 ## Si algo falla
 

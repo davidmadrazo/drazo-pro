@@ -1,11 +1,11 @@
 {
   "esquema": 1,
   "nombre": "Drazo Editor",
-  "version": "0.40.1",
+  "version": "0.40.2",
   "publicado_el": "2026-12-23",
   "novedades": [
-    "Tu Claude te guía paso a paso para subir tu página de venta a tu propia cuenta.",
-    "El botón de tu página abre la conversación: lleva a tu privado o a tu WhatsApp."
+    "Tu Claude te avisa: sin la etiqueta de IA, Instagram deja de enseñar tu vídeo a gente nueva.",
+    "Al preparar tu lanzamiento te pregunta también por qué cierras ese día."
   ],
   "skills": [
     {
