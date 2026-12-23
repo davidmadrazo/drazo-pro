@@ -32,7 +32,7 @@ Si para el precio o la apertura de ventas te hace falta, abre también el `enfoq
 
 Pregúntaselo de una en una:
 
-1. Qué día abre las ventas, y qué día cierra si cierra.
+1. Qué día abre las ventas y, si cierra, qué día y por qué.
 2. Si hay plazas, cuántas.
 3. A quién puede avisar: seguidores, una lista, un grupo, clientes de antes.
 4. Cuánto puede publicar y contestar cada día.

@@ -125,7 +125,7 @@ Al acabar, dile cuántos créditos se han gastado según su saldo, que las fotos
 
 Son **fotos hechas con IA**. Recuérdaselo en una línea, según dónde vayan:
 
-- **Reel, carrusel o historia:** con la etiqueta «hecho con IA» de Instagram (o la de su red).
+- **Reel, carrusel o historia:** con la etiqueta «hecho con IA» de Instagram (o la de su red). Desde el 2 de diciembre de 2026 también la pide para las fotos que parecen reales: sin ella, deja de enseñar la publicación a gente nueva.
 - **Perfil y web:** si la red deja marcar la foto, que la marque; en su web, un pie que diga «Imagen hecha con IA».
 - **En la comunidad**, al apuntar la pieza, marca «Lleva IA que parece real».
 

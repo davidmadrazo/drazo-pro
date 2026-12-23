@@ -2,6 +2,13 @@
 
 Una entrada por versión, la última arriba. Las líneas con `- ` son para el miembro: español llano, de 100 caracteres como mucho, sin nombres de herramientas ni de ficheros. Lo interno va después de `Equipo:`. Lo lee `scripts/paquete/generar.mjs` y lo exige el revisor.
 
+## 0.40.2 · 2026-12-23
+
+- Tu Claude te avisa: sin la etiqueta de IA, Instagram deja de enseñar tu vídeo a gente nueva.
+- Al preparar tu lanzamiento te pregunta también por qué cierras ese día.
+
+Equipo: norma de Instagram del 2-dic-2026, leída en su página para creadores: el vídeo, el audio y ahora también la imagen que parecen reales van con etiqueta; sin ella no se recomiendan y, si se repite, tampoco la cuenta; llevarla no penaliza. Entra en las tres skills que sacan algo que parece real: la foto, la voz y el vídeo con la cara de la persona. El motivo del cierre es la primera de las cinco reglas de urgencia que aprobó David el 23-dic: el resto llega del servidor con el enfoque de siempre.
+
 ## 0.40.1 · 2026-12-23
 
 - Tu Claude te guía paso a paso para subir tu página de venta a tu propia cuenta.

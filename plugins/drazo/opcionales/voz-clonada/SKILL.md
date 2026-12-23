@@ -16,7 +16,7 @@ El usuario pega su guion y tú le das un audio dicho con **su propia voz clonada
 - **A ElevenLabs solo va el texto del guion.** Ni sus vídeos, ni sus brutos, ni sus notas de voz.
 - **De ElevenLabs solo usas tres cosas:** ver sus voces, convertir texto en voz y mirar su saldo. No crees ni clones voces, no hagas agentes y no le mandes audio para transcribir.
 - **Ninguna llave pasa por el chat.** Se entra con su cuenta, así que no hay llave que pedir ni que copiar. Si pega una, no la uses y dile que la cambie en ElevenLabs.
-- **Es contenido hecho con IA.** Al publicarlo lleva la etiqueta de IA de Instagram (o la de su red). En la comunidad, al apuntarlo, marca «Lleva IA que parece real». No se manda por privado como si lo hubiera grabado él.
+- **Es contenido hecho con IA.** Al publicarlo lleva la etiqueta de IA de Instagram (o la de su red): sin ella, Instagram deja de enseñarlo a gente nueva. En la comunidad, al apuntarlo, marca «Lleva IA que parece real». No se manda por privado como si lo hubiera grabado él.
 
 ## 1. Comprueba que está ElevenLabs
 
