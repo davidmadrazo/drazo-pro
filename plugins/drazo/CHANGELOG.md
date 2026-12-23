@@ -2,6 +2,14 @@
 
 Una entrada por versión, la última arriba. Las líneas con `- ` son para el miembro: español llano, de 100 caracteres como mucho, sin nombres de herramientas ni de ficheros. Lo interno va después de `Equipo:`. Lo lee `scripts/paquete/generar.mjs` y lo exige el revisor.
 
+## 0.40.0 · 2026-12-23
+
+- Planos de recurso: tu vídeo enseña lo que cuentas mientras tu voz sigue por debajo.
+- Los dibuja tu Claude en tu ordenador: ni vídeos de archivo ni nada que pagar.
+- Pídelos en un vídeo nuevo o en uno ya hecho, y cambia o quita el que quieras.
+
+Equipo: motor planos del editor. Cinco mundos para elegir uno por vídeo (cartón, trazo, siluetas, por dentro y maniquí), los mismos de los reels sin grabar, y la mano libre para una escena propia. La skill drazo gana su apartado, una fila en los cambios pequeños y la frase con la que se piden; en el informe cuentan como animaciones. Sale de la cabecera «¿qué dice este vídeo?», que sigue en su apartado. No es una opción de pago: David quiso que fueran con código y que el miembro no pagara nada.
+
 ## 0.39.0 · 2026-12-23
 
 - Nuevo formato sin grabarte: «Tú decides», una historia de tu oficio con un reloj y dos salidas.

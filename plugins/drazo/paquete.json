@@ -1,12 +1,12 @@
 {
   "esquema": 1,
   "nombre": "Drazo Editor",
-  "version": "0.39.0",
+  "version": "0.40.0",
   "publicado_el": "2026-12-23",
   "novedades": [
-    "Nuevo formato sin grabarte: «Tú decides», una historia de tu oficio con un reloj y dos salidas.",
-    "Tu Claude te propone tres dilemas de tu trabajo; eliges uno y grabas solo el audio.",
-    "Tres estilos de carrusel dibujados: viñetas, frase con dibujo y guía ilustrada. No piden fotos."
+    "Planos de recurso: tu vídeo enseña lo que cuentas mientras tu voz sigue por debajo.",
+    "Los dibuja tu Claude en tu ordenador: ni vídeos de archivo ni nada que pagar.",
+    "Pídelos en un vídeo nuevo o en uno ya hecho, y cambia o quita el que quieras."
   ],
   "skills": [
     {
