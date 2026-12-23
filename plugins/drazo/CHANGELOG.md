@@ -2,6 +2,13 @@
 
 Una entrada por versión, la última arriba. Las líneas con `- ` son para el miembro: español llano, de 100 caracteres como mucho, sin nombres de herramientas ni de ficheros. Lo interno va después de `Equipo:`. Lo lee `scripts/paquete/generar.mjs` y lo exige el revisor.
 
+## 0.38.0 · 2026-12-23
+
+- Nuevo y opcional: fotos tuyas de estudio a partir de unas del móvil.
+- Usa tu cuenta de Higgsfield, que se paga aparte, y espera tu sí antes de cada foto.
+
+Equipo: segunda skill opcional, opcionales/foto-pro (conector alojado de Higgsfield, entrando con la cuenta, sin llaves). Limpia la ubicación y los datos del móvil antes de subir, avisa de que Higgsfield puede entrenar con lo que se sube y pide 18 años (leído en sus condiciones el 23-dic). Precio del plan, leído en higgsfield.ai/pricing.md el 23-dic. Sin probar con una cuenta real: que el plan de entrada deje usar el conector y qué modelo acepta varias fotos de referencia.
+
 ## 0.37.0 · 2026-12-22
 
 - Nuevo y opcional: un audio de tu guion con tu voz clonada, sin tener que grabarlo.
