@@ -293,6 +293,18 @@
       "coste": "Plan Starter de ElevenLabs, 6 $ al mes, con la clonación y 30.000 créditos. Cada audio gasta créditos según sus caracteres.",
       "servicio": "ElevenLabs, con tu propia cuenta",
       "coste_revisado_el": "2026-12-22"
+    },
+    {
+      "id": "foto-pro",
+      "tipo": "opcional",
+      "nombre": "Tu foto profesional",
+      "para": "Fotos tuyas de estudio a partir de unas del móvil. Usa tu cuenta de Higgsfield, que se paga aparte.",
+      "grupo": "editar",
+      "prueba": "Hazme fotos profesionales para mi perfil.",
+      "tipo_de_opcional": "foto",
+      "coste": "Plan Starter de Higgsfield, 19 $ al mes sin impuestos (precio de EE. UU.), con 270 créditos. Cada foto gasta créditos.",
+      "servicio": "Higgsfield, con tu propia cuenta",
+      "coste_revisado_el": "2026-12-23"
     }
   ],
   "usos": [
