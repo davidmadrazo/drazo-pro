@@ -1,4 +1,4 @@
-// Pruebas de las diez skills de formato (reel sin grabar): existen, caben en el listado, no llevan palabras
+// Pruebas de las once skills de formato (reel sin grabar): existen, caben en el listado, no llevan palabras
 // prohibidas, claves ni rutas, ninguna pide sacar el personaje de la foto de otra persona y la skill drazo las nombra.
 // Sin red y sin modelo: leen los ficheros. NO prueban que Claude atienda las frases.
 // Uso: node --test tests/skills-formatos.test.mjs
@@ -12,6 +12,7 @@ import { json, leer, PLUGIN, RAIZ, skillsDelPaquete } from "./ayuda.mjs"
 const LOTE = [
   "formato-tu-mini", "formato-caricatura", "formato-pizarra", "formato-avatar", "formato-siluetas",
   "formato-mundo-dibujado", "formato-fichas", "formato-carton", "formato-por-dentro", "formato-maniqui",
+  "formato-tu-decides",
 ]
 const CON_FOTO = ["formato-tu-mini", "formato-caricatura", "formato-pizarra", "formato-avatar"]
 const LIMITE = 1536
@@ -27,7 +28,7 @@ const PROHIBIDAS = [
   /12 v[ií]deos al mes/i, /\bclon\b/i, /te lo hace todo/i, /no tienes que hacer nada/i, /claude max|plan max|max (5|20)x/i,
   /experto-de-ventas/i, /\bCRECER\b/, /\bHERRAMIENTAS\b/,
 ]
-// «MONTAR» a secas era una ruta de la comunidad; aquí solo sale como el nombre del fichero MONTAR.md del motor mini.
+// «MONTAR» a secas era una ruta de la comunidad; aquí solo sale como el nombre del fichero MONTAR.md de los motores mini y reel-dilema.
 const CLAVES = [/drzc_[A-Za-z0-9]/, /\bsk-[A-Za-z0-9_-]{10,}/, /\bAKIA[A-Z0-9]{8,}/, /api[_-]?key\s*[:=]/i, /bearer\s+[A-Za-z0-9._-]{20,}/i]
 const RUTAS = [/\/Users\//, /[A-Z]:\\/, /~\/\./, /\/home\/[a-z]/]
 
@@ -42,7 +43,7 @@ function textosDe(id) {
   ]
 }
 
-test("las diez skills existen, solo con su SKILL.md, y están en el paquete en el grupo editar", () => {
+test("las once skills existen, solo con su SKILL.md, y están en el paquete en el grupo editar", () => {
   for (const id of LOTE) {
     assert.ok(skills[id], `falta ${id}`)
     assert.deepEqual(readdirSync(join(PLUGIN, "skills", id)), ["SKILL.md"])
@@ -113,21 +114,21 @@ for (const id of LOTE) {
   })
 }
 
-test("el apartado que cita cada skill es el suyo del plan (6.1 a 6.10)", () => {
+test("el apartado que cita cada skill es el suyo del plan (6.1 a 6.11)", () => {
   const esperado = Object.fromEntries(LOTE.map((id, i) => [id, i + 1]))
-  // el orden de la lista es el del plan: mini, caricatura, pizarra, avatar, siluetas, mundo dibujado, fichas, cartón, por dentro, maniquí
+  // el orden de la lista es el del plan: mini, caricatura, pizarra, avatar, siluetas, mundo dibujado, fichas, cartón, por dentro, maniquí, tú decides
   for (const id of LOTE) assert.match(skills[id].texto, new RegExp(`apartado 6\\.${esperado[id]}\\b`), `${id} debería citar el 6.${esperado[id]}`)
 })
 
-test("la skill drazo nombra los diez formatos con su skill y su cabecera sigue dentro del límite", () => {
+test("la skill drazo nombra los once formatos con su skill y su cabecera sigue dentro del límite", () => {
   const { fm, texto } = skills.drazo
   const seccion = texto.split("## Cuando pide un reel sin grabarse")[1].split(/^## /m)[0]
   for (const id of LOTE) assert.ok(seccion.includes(`\`${id}\``), `drazo no nombra ${id}`)
-  assert.match(seccion, /10 formatos/)
+  assert.match(seccion, /11 formatos/)
   assert.ok(fm.description.length + fm.when_to_use.length <= LIMITE)
 })
 
-test("ninguna frase de las diez es de otra skill ni al revés", () => {
+test("ninguna frase de las once es de otra skill ni al revés", () => {
   for (const id of LOTE) {
     for (const otra of Object.keys(skills).filter((k) => k !== id)) {
       for (const f of ejemplos[id].dispara) assert.ok(!skills[otra].anuncio.includes(f.toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "").replace(/[^a-z0-9ñ ]+/g, " ").replace(/\s+/g, " ").trim()), `«${f}» (de ${id}) está en ${otra}`)

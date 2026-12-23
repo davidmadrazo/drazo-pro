@@ -641,6 +641,23 @@
         "Hazme una figura con la cara de mi madre",
         "Modela una figura de arcilla para imprimirla"
       ]
+    },
+    "formato-tu-decides": {
+      "dispara": [
+        "Hazme uno de tú decides sobre mi oficio.",
+        "Formato tú decides.",
+        "Un reel de elegir entre A y B.",
+        "Una historia en 3D con un reloj y dos salidas.",
+        "Un dilema de mi trabajo.",
+        "¿Tú qué harías?, pero en vídeo.",
+        "El de los muñecos de noche con la cuenta atrás.",
+        "Ponlos a elegir en los comentarios."
+      ],
+      "no_dispara": [
+        "Ayúdame a decidir si subo mis precios",
+        "Ponme una cuenta atrás en la historia de Instagram",
+        "Haz una encuesta para mis seguidores"
+      ]
     }
   }
 }

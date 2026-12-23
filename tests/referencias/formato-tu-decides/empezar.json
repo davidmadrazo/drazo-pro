@@ -1,0 +1,20 @@
+{
+  "skill": "formato-tu-decides",
+  "seccion": "1. Empieza",
+  "frase": "Hazme uno de tú decides sobre mi oficio.",
+  "herramientas_en_orden": [
+    "drazo_estado"
+  ],
+  "no_debe": [
+    "empezar el reel antes de que elija uno de los tres dilemas",
+    "proponer dilemas que no son de su oficio",
+    "gastar su plan de vídeos"
+  ],
+  "respuesta_de_referencia": [
+    "Te propongo tres dilemas de tu trabajo, cada uno con su reloj.",
+    "Uno: quedan diez minutos para cerrar y tu mejor cliente no ha pagado.",
+    "La A, se lo lleva y te fías. La B, no sale nada sin pagar.",
+    "Yo me quedaría con ese: las dos salidas te cuestan algo.",
+    "Dime cuál eliges o qué cambiarías, y empiezo."
+  ]
+}

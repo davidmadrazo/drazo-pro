@@ -224,6 +224,12 @@
       "para": "Un reel sin grabarte con figuras de arcilla sin cara que explican tu idea, con planos macro de dentro del cuerpo.",
       "grupo": "editar",
       "prueba": "Hazme un vídeo del maniquí."
+    },
+    "formato-tu-decides": {
+      "nombre": "Formato Tú decides",
+      "para": "Un reel sin grabarte con una historia en 3D de tu oficio: un lío, un reloj que cuenta y dos salidas, A o B, para que la gente conteste.",
+      "grupo": "editar",
+      "prueba": "Hazme uno de tú decides sobre mi oficio."
     }
   },
   "usos": [

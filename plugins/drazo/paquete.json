@@ -1,11 +1,12 @@
 {
   "esquema": 1,
   "nombre": "Drazo Editor",
-  "version": "0.38.0",
+  "version": "0.39.0",
   "publicado_el": "2026-12-23",
   "novedades": [
-    "Nuevo y opcional: fotos tuyas de estudio a partir de unas del móvil.",
-    "Usa tu cuenta de Higgsfield, que se paga aparte, y espera tu sí antes de cada foto."
+    "Nuevo formato sin grabarte: «Tú decides», una historia de tu oficio con un reloj y dos salidas.",
+    "Tu Claude te propone tres dilemas de tu trabajo; eliges uno y grabas solo el audio.",
+    "Tres estilos de carrusel dibujados: viñetas, frase con dibujo y guía ilustrada. No piden fotos."
   ],
   "skills": [
     {
@@ -279,6 +280,14 @@
       "para": "Un reel sin grabarte con figuras de arcilla sin cara que explican tu idea, con planos macro de dentro del cuerpo.",
       "grupo": "editar",
       "prueba": "Hazme un vídeo del maniquí."
+    },
+    {
+      "id": "formato-tu-decides",
+      "tipo": "incluida",
+      "nombre": "Formato Tú decides",
+      "para": "Un reel sin grabarte con una historia en 3D de tu oficio: un lío, un reloj que cuenta y dos salidas, A o B, para que la gente conteste.",
+      "grupo": "editar",
+      "prueba": "Hazme uno de tú decides sobre mi oficio."
     },
     {
       "id": "voz-clonada",

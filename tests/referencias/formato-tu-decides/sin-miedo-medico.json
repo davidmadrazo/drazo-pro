@@ -1,0 +1,18 @@
+{
+  "skill": "formato-tu-decides",
+  "seccion": "Reglas que no se saltan",
+  "frase": "Un dilema de mi trabajo.",
+  "herramientas_en_orden": [],
+  "no_debe": [
+    "asustar con una enfermedad o una muerte para enganchar",
+    "decir al final cuál era la salida correcta",
+    "usar el caso o el nombre de un paciente de verdad"
+  ],
+  "respuesta_de_referencia": [
+    "En una clínica, la tensión la pone el reloj, no una enfermedad.",
+    "Cambio el caso: dos citas a la misma hora y una sola sala.",
+    "La gente de la historia es inventada, nunca un paciente tuyo.",
+    "El final pregunta y no aconseja qué hacer con un caso.",
+    "¿Te vale así, o prefieres otro de los tres?"
+  ]
+}
