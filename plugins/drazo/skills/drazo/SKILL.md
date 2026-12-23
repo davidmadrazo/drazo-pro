@@ -1,7 +1,7 @@
 ---
 name: drazo
-description: Drazo Editor. Para editar o montar un vídeo, un reel, una historia o un vídeo de YouTube en horizontal; un reel sin grabarse, en uno de sus once formatos; un carrusel de Instagram con su marca o un estilo (H-nn); un efecto por su número (E-01 a E-45), pantalla partida u otro fondo; una música por su número (M-nn); una captura de una web o una app; o un vídeo como una referencia. También variantes o cambios, cuántos vídeos quedan, varias marcas, su marca o el onboarding, leer un enlace o un audio y errores de Drazo. Va antes que las skills de HyperFrames o Tesseract.
-when_to_use: «Hola Drazo», «Edítame el reel», «monta este vídeo», «edítame esta historia», «edítamelo viral», «modo prueba», «sin música», «deshaz la música», «cámbiale el título por…», «hazme variantes para reels de prueba», «¿cuántos vídeos me quedan?», «ahora con el cliente X», «configura mi marca», «mi logo», «léeme este reel», «transcríbeme este audio», «¿qué dice este vídeo?», un enlace pegado solo, «Drazo no funciona», «quítale los títulos», «¿qué le has hecho al vídeo?», «hazme mi vídeo como este», «copia la edición de este», «hazme un carrusel de Instagram», «pásalo a imágenes», «carrusel con el estilo H-07», «hazme un carrusel dibujado», «ponle el efecto E-07», «que el texto siga mi mano», «pantalla partida», «ponme notitas alrededor», «un vídeo para YouTube», «hazme la miniatura», «ponle capítulos», «hazme un reel sin grabarme», «ponle la música M-12», «haz una captura de mi web», «guárdalo como mi cierre», «ponle mi cierre».
+description: Drazo Editor. Para editar o montar un vídeo, un reel, una historia o un vídeo de YouTube en horizontal; un reel sin grabarse, en uno de sus once formatos; un carrusel de Instagram con su marca o un estilo (H-nn); un efecto por su número (E-01 a E-45), pantalla partida, otro fondo o planos de recurso; una música por su número (M-nn); una captura de una web o una app; o un vídeo como una referencia. También variantes o cambios, cuántos vídeos quedan, varias marcas, su marca o el onboarding, leer un enlace o un audio y errores de Drazo. Va antes que las skills de HyperFrames o Tesseract.
+when_to_use: «Hola Drazo», «Edítame el reel», «monta este vídeo», «edítame esta historia», «edítamelo viral», «modo prueba», «sin música», «deshaz la música», «cámbiale el título por…», «hazme variantes para reels de prueba», «¿cuántos vídeos me quedan?», «ahora con el cliente X», «configura mi marca», «mi logo», «léeme este reel», «transcríbeme este audio», un enlace pegado solo, «Drazo no funciona», «quítale los títulos», «¿qué le has hecho al vídeo?», «hazme mi vídeo como este», «copia la edición de este», «hazme un carrusel de Instagram», «pásalo a imágenes», «carrusel con el estilo H-07», «hazme un carrusel dibujado», «ponle el efecto E-07», «que el texto siga mi mano», «pantalla partida», «ponme notitas alrededor», «ponme planos de recurso», «un vídeo para YouTube», «hazme la miniatura», «ponle capítulos», «hazme un reel sin grabarme», «ponle la música M-12», «haz una captura de mi web», «guárdalo como mi cierre», «ponle mi cierre».
 allowed-tools: mcp__plugin_drazo_drazo__drazo_estado mcp__plugin_drazo_drazo__drazo_onboarding mcp__plugin_drazo_drazo__drazo_marca mcp__plugin_drazo_drazo__drazo_empezar mcp__plugin_drazo_drazo__drazo_guia mcp__plugin_drazo_drazo__drazo_motor mcp__plugin_drazo_drazo__drazo_direccion mcp__plugin_drazo_drazo__drazo_revisar mcp__plugin_drazo_drazo__drazo_variantes mcp__plugin_drazo_drazo__drazo_marcas mcp__plugin_drazo_drazo__drazo_marca_visual mcp__plugin_drazo_drazo__drazo_informe mcp__plugin_drazo_drazo__drazo_carrusel mcp__plugin_drazo_hazlo-viral__tus_encargos mcp__plugin_drazo_hazlo-viral__encargo_estado
 ---
 
@@ -128,6 +128,8 @@ Dile en una o dos líneas lo que le has hecho, con esos nombres, y que puede qui
 - «El sonido está bien», «me gustan los títulos»: llama a `drazo_informe` con ese paso en estado `aprobado`. No hay que rehacer nada.
 - Si pide volver a poner algo que quitó, rehaz el montaje con ello y vuelve a llamar con el paso en estado `aplicado`.
 
+Los planos de recurso cuentan como `animaciones` y, si llevan fotos o vídeos suyos, también como `imagenes`: no tienen un paso propio.
+
 La herramienta no devuelve ni acepta ningún código: no los inventes ni los enseñes. Si responde que algún paso va en `sin_registrar`, no es un fallo del vídeo: dile en una línea que ese paso no se ha podido anotar ahora y sigue.
 
 **Tomas repetidas.** En la fase de material, si el método (`drazo_guia`) dice que hay frases con varias tomas, el usuario puede oírlas y elegir en una página que se abre en este ordenador (el motor `tomas`, que pides con `drazo_motor`): haz lo que diga la guía, abre la página, dile que elija y espera a que vuelva. Si prefiere no oírlas, sigue con la toma que propone Drazo. Después de aplicar su elección, anota el paso `toma` y, si tachó o corrigió palabras, también `palabras`. La página es solo de este ordenador: no sale a internet ni sube nada.
@@ -155,6 +157,7 @@ Es el mismo vídeo: se trabaja en su proyecto (`proyectos/<video>/`, con su `pro
 | Un texto, un color, quitar o acortar una parte, la música, los subtítulos | Cambio pequeño | En su proyecto: hazlo, renderiza y compruébalo en este ordenador (medidas y hoja de fotogramas), sin `drazo_direccion` ni `drazo_revisar` |
 | Otra estructura, otro orden, otro gancho para todo el vídeo, otra llamada final | Cambio grande | En su proyecto: `drazo_direccion` otra vez y las fases que cambien |
 | Un efecto por su número («ponle el E-07») | Cambio pequeño | Como en «Cuando pide un efecto por su número»: sin `drazo_direccion` ni `drazo_revisar` |
+| Planos de recurso («ponle planos de recurso», «cambia el segundo plano», «quítalos») | Cambio pequeño | Como en «Cuando pide planos de recurso»: sin `drazo_direccion` ni `drazo_revisar` |
 | «Hazlo como este» sobre un vídeo ya hecho | Vídeo nuevo | `drazo_empezar` y la sección «Cuando pide un vídeo como una referencia» |
 | Variantes, otros arranques, «reels de prueba» | Variantes | `drazo_guia` con la fase `variantes` y `drazo_variantes`, una sola llamada para todas; salen como `videos/<video>-prueba-A.mp4`, `-B`… |
 | Un vídeo con brutos nuevos | Vídeo nuevo | `drazo_empezar` con su `formato`: un reel cuenta en su plan del mes; una historia, no |
@@ -254,6 +257,20 @@ Con «pantalla partida», «ponme notitas alrededor», «ponme sobre otro fondo�
 6. **Una muestra** si la pide: `node motores/persona/persona.mjs muestra <E-nn o partida> --salida muestra.mp4` (un render cada vez).
 
 Nada de esto sube vídeo a ningún sitio: el recorte se hace en este ordenador.
+
+## Cuando pide planos de recurso
+
+Con «ponme planos de recurso», «tápame los cortes», «que se vea lo que cuento mientras hablo» o cuando los trae su dirección. Son clips de 2 a 4 segundos a pantalla completa, hechos con código en este ordenador, que enseñan lo que está diciendo mientras su voz sigue por debajo. No gastan nada ni cuentan como otro vídeo. Los hace el motor `planos`.
+
+1. **El vídeo**: uno suyo, grabado hablando, con su proyecto (`proyectos/<video>/`). Si no dice cuál, el último en el que trabajasteis. Si ya está entregado, es un cambio pequeño: mismo proyecto y `proyecto_id`, versión nueva. En una historia no van. Si no se grabó y quiere un vídeo entero de dibujos, es un reel sin grabarse.
+2. **La guía**: `drazo_guia` con la fase `escenas`, apartado «Planos de recurso»: dónde van, dónde no, cuántos y qué mundo elegir. Se lee antes de escribir nada.
+3. **El motor**: `drazo_motor` con `planos` y, según el mundo, los que diga `node motores/planos/montar.mjs catalogo`. Todo se ejecuta desde la carpeta del vídeo. Si esos motores ya están en su carpeta de Drazo, úsalos desde ahí. Si no están y el proyecto del vídeo está cerrado, no abras otro por esto: dile que ese vídeo tiene que volver a abrirse como vídeo nuevo, que cuenta en su plan, y que decida él.
+4. **La propuesta, en una frase por plano**: qué se ve y en qué momento («cuando dices «lo suelto todo», una caja con tus tomas dentro»). Si ha pedido el vídeo entero, no se para aquí: se decide y se le enseña hecho. Pregunta solo por fotos suyas que lo harían mejor (el plato, el local, el producto) y sigue sin ellas si no las tiene.
+5. **Dibujarlos**: `planos.json`, `revisa`, `dibuja --borrador` y **mirar `planos/hoja.jpg`** a tamaño de móvil. Un plano que no se reconoce sin leer se cambia o se quita.
+6. **Ponerlos**: `pon`, `puertas.mjs`, el montaje, el render y la mezcla de siempre, y `puertas.mjs --video` sobre el vídeo hecho.
+7. **Entregarlo** en `videos/` como versión nueva y llamar a `drazo_informe` con `animaciones` en `aplicado` (y también `imagenes` si llevan fotos o vídeos suyos). Dile cuántos has puesto y que puede pedirte quitar o cambiar cualquiera.
+
+Reglas: un solo mundo por vídeo; entre todos, como mucho la tercera parte de lo que dura; nada en el primer segundo y medio ni en el último; nunca encima de cuando enseña algo; ningún personaje inventado, ningún mensaje ni cliente falso. Si los pide «con IA» o de archivo, dile en una línea que Drazo los hace con código y sin coste, y enséñale el primero.
 
 ## Cuando el usuario pide un carrusel
 
