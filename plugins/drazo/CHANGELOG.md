@@ -2,12 +2,20 @@
 
 Una entrada por versión, la última arriba. Las líneas con `- ` son para el miembro: español llano, de 100 caracteres como mucho, sin nombres de herramientas ni de ficheros. Lo interno va después de `Equipo:`. Lo lee `scripts/paquete/generar.mjs` y lo exige el revisor.
 
-## 0.38.0 · 2026-12-23
+## 0.39.0 · 2026-12-23
 
 - Nuevo formato sin grabarte: «Tú decides», una historia de tu oficio con un reloj y dos salidas.
 - Tu Claude te propone tres dilemas de tu trabajo; eliges uno y grabas solo el audio.
+- Tres estilos de carrusel dibujados: viñetas, frase con dibujo y guía ilustrada. No piden fotos.
 
-Equipo: skill formato-tu-decides (motor reel-dilema del editor, apartado 6.11 del plan del reel sin grabar), la undécima de formato, con su ficha, sus frases y tres casos de referencia. Es la única en la que el guion lo escribe Claude, porque sale del dilema elegido. La skill drazo la nombra y cuenta 11 formatos.
+Equipo: skill formato-tu-decides (motor reel-dilema del editor, apartado 6.11 del plan del reel sin grabar), la undécima de formato, con su ficha, sus frases y tres casos de referencia. Es la única en la que el guion lo escribe Claude, porque sale del dilema elegido. La skill drazo la nombra y cuenta 11 formatos. Los carruseles dibujados son H-17 a H-19 (drazo#84): los dibuja el motor carruseles con código desde `dibujos.json`; cuatro letras nuevas de Google Fonts, todas OFL.
+
+## 0.38.0 · 2026-12-23
+
+- Nuevo y opcional: fotos tuyas de estudio a partir de unas del móvil.
+- Usa tu cuenta de Higgsfield, que se paga aparte, y espera tu sí antes de cada foto.
+
+Equipo: segunda skill opcional, opcionales/foto-pro (conector alojado de Higgsfield, entrando con la cuenta, sin llaves). Limpia la ubicación y los datos del móvil antes de subir, avisa de que Higgsfield puede entrenar con lo que se sube y pide 18 años (leído en sus condiciones el 23-dic). Precio del plan, leído en higgsfield.ai/pricing.md el 23-dic. Sin probar con una cuenta real: que el plan de entrada deje usar el conector y qué modelo acepta varias fotos de referencia.
 
 ## 0.37.0 · 2026-12-22
 

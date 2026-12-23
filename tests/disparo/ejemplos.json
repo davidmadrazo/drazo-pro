@@ -99,6 +99,22 @@
         "Ponle música a mi vídeo"
       ]
     },
+    "foto-pro": {
+      "dispara": [
+        "Hazme fotos profesionales para mi perfil.",
+        "Quiero una foto profesional mía.",
+        "Hazme fotos de estudio con mis fotos del móvil.",
+        "Mejora mi foto de perfil con fotos de estudio.",
+        "Necesito fotos mías para mis portadas y carruseles.",
+        "Hazme un retrato profesional con IA."
+      ],
+      "no_dispara": [
+        "Hazme una foto de mi producto",
+        "Límpiame esta nota de voz",
+        "Saca una captura de mi vídeo",
+        "Ponle subtítulos a mi vídeo"
+      ]
+    },
     "tu-estrategia": {
       "dispara": [
         "Hazme mi estrategia de contenido.",
