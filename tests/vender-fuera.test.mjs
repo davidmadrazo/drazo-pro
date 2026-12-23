@@ -128,17 +128,29 @@ test("ninguna respuesta de referencia nombra una herramienta ni lleva una ruta",
   }
 })
 
-test("tu-pagina: ningún formulario, prueba social solo real, remite a la guía, el estilo viene del encargo y el hueco de pago", () => {
+test("tu-pagina: ningún formulario, prueba social solo real, el estilo viene del encargo y el hueco de pago", () => {
   const t = skills["tu-pagina"].texto
   assert.match(t, /Ningún formulario/)
   assert.match(t, /Prueba social solo real/)
-  assert.match(t, /la guía de Hazlo Viral/)
+  assert.match(t, /pulse «Copiar el encargo» y te lo pegue/)
   assert.match(t, /no adivines un estilo/)
   assert.match(t, /`\[ENLACE DE PAGO\]`/)
   assert.match(t, /comprobar-pagina\.mjs/)
   assert.match(t, /`pagina_venta`/)
   assert.match(t, /parte: "enlaces"/)
   assert.ok(existsSync(join(PLUGIN, "scripts", "paginas", "comprobar-pagina.mjs")))
+})
+
+test("tu-pagina: el botón abre la conversación, le guía para subirla sin subirla ella y dice qué esperar sin cifras", () => {
+  const t = skills["tu-pagina"].texto
+  assert.match(t, /El botón lleva a su privado o a su WhatsApp, y ahí empieza la conversación de venta/)
+  const guiar = t.split("## Guiarle para subirla")[1].split(/^## /m)[0]
+  assert.match(guiar, /página oficial de ese servicio, qué cuesta hoy y si ese plan vale para un negocio/)
+  assert.match(guiar, /No le pidas ninguno de los dos/)
+  assert.match(guiar, /alguien que sepa de webs/)
+  assert.match(guiar, /la mayoría de las ventas le llegará por mensaje, y la página recoge a quien ya viene a comprar/)
+  assert.ok(!/\d\s*%|por ciento|€/.test(t), "ni porcentajes de ventas ni precios")
+  assert.ok(!/la guía de Hazlo Viral/.test(t), "no hay una guía de la comunidad para publicarla: guía él")
 })
 
 test("tu-pagina no lleva ningún estilo ni plantilla de venta dentro: solo lee el que trae el encargo", () => {

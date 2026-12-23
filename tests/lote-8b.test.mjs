@@ -16,7 +16,7 @@ const conector = new Set(json(join(PLUGIN, "herramientas", "conector.json")).her
 const PREFIJO = json(join(PLUGIN, "herramientas", "conector.json")).prefijo
 
 const PROHIBIDAS = [
-  /hazlo real/i, /\breto\b/i, /\bretos\b/i, /\bbots?\b/i, /\bgarant[ií]a/i, /\btandas?\b/i, /metas? semanal/i,
+  /hazlo real/i, /\breto\b/i, /\bretos\b/i, /(?<![\wáéíóúñ])bots?(?![\wáéíóúñ])/i, /\bgarant[ií]a/i, /\btandas?\b/i, /metas? semanal/i,
   /cada semana/i, /a la semana/i, /por semana/i, /semana \d/i, /plan de 30 d[ií]as/i, /cr[eé]ditos?\b/i, /\bcurso\b/i,
   /te lo hace todo/i, /no tienes que hacer nada/i, /primera venta/i, /\bfake\b/i, /12 v[ií]deos al mes/i, /\bclon\b/i,
   /experto-de-ventas/i, /\bCRECER\b/, /\bMONTAR\b/, /\bHERRAMIENTAS\b/,
