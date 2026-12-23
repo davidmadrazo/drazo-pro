@@ -1,11 +1,11 @@
 {
   "esquema": 1,
   "nombre": "Drazo Editor",
-  "version": "0.40.3",
+  "version": "0.40.4",
   "publicado_el": "2026-12-23",
   "novedades": [
-    "Tu Claude te avisa: sin la etiqueta de IA, Instagram deja de enseñar tu vídeo a gente nueva.",
-    "Al preparar tu lanzamiento te pregunta también por qué cierras ese día."
+    "Más música con ritmo para tus vídeos: enérgica, con groove, electrónica y de humor.",
+    "Si eliges una hecha con IA, tu Claude te dice qué etiqueta marcar al publicar."
   ],
   "skills": [
     {
