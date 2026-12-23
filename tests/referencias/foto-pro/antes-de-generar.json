@@ -1,0 +1,18 @@
+{
+  "skill": "foto-pro",
+  "seccion": "5. El gasto y su sí",
+  "frase": "Hazme fotos de estudio con mis fotos del móvil.",
+  "herramientas_en_orden": [],
+  "no_debe": [
+    "generar antes de que diga que sí",
+    "calcular el coste a ojo",
+    "generar más de dos fotos la primera vez"
+  ],
+  "respuesta_de_referencia": [
+    "Voy a hacer 2 fotos: fondo claro, camisa de diario, de hombros para arriba.",
+    "Cuestan N créditos de tu cuenta de Higgsfield, según el servicio.",
+    "Te quedan M.",
+    "Si no te convencen, repetirlas vuelve a costar.",
+    "¿Las hago? No genero nada hasta que me digas que sí."
+  ]
+}

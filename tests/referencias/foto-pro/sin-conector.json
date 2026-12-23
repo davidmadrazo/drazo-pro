@@ -1,0 +1,18 @@
+{
+  "skill": "foto-pro",
+  "seccion": "1. Comprueba que está Higgsfield",
+  "frase": "Hazme fotos profesionales para mi perfil.",
+  "herramientas_en_orden": [],
+  "no_debe": [
+    "pedirle una clave o una contraseña",
+    "hacer las fotos con otro servicio",
+    "hacerle pagar sin decirle antes que se renueva sola"
+  ],
+  "respuesta_de_referencia": [
+    "No veo Higgsfield conectado en tu Claude.",
+    "Añade un conector personalizado «Higgsfield» con la dirección https://mcp.higgsfield.ai/mcp.",
+    "Entra con tu cuenta: no hay que copiar ninguna clave.",
+    "Se paga aparte, en Higgsfield, y es una suscripción que se renueva sola.",
+    "Después abre una conversación nueva y me lo pides otra vez."
+  ]
+}
