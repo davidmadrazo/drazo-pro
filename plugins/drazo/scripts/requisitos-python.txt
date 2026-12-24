@@ -7,3 +7,5 @@ opencv-python-headless
 fonttools
 librosa
 Pillow
+# yt-dlp lee los enlaces que pega el usuario (Instagram, TikTok, YouTube). Con [default] trae yt-dlp-ejs, que YouTube necesita junto a Node.
+yt-dlp[default]

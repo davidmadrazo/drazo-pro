@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Doctor de Drazo Pro: «drazo-doctor» en la terminal Bash de Claude (Mac, o Git Bash en Windows).
+# Doctor de Drazo Editor: «drazo-doctor» en la terminal Bash de Claude (Mac, o Git Bash en Windows).
 # Claude Code pone la carpeta bin/ del plugin en el PATH de esa terminal mientras el plugin está activo.
 raiz="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
 case "$(uname -s)" in

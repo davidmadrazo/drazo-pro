@@ -1,0 +1,23 @@
+{
+  "skill": "tus-dias",
+  "seccion": "Lo que mira primero",
+  "frase": "Ponle día a mis guiones.",
+  "herramientas_en_orden": [
+    "tu_calendario",
+    "tu_racha",
+    "poner_dia"
+  ],
+  "no_debe": [
+    "poner un día sin enseñar antes el reparto y esperar el sí",
+    "inventar vídeos para rellenar los huecos",
+    "repartir por semanas",
+    "explicar la regla de la racha de memoria"
+  ],
+  "respuesta_de_referencia": [
+    "Miro qué vídeos tienes propuestos y cuáles ya tienen día.",
+    "También miro cuándo has publicado y cómo va tu racha.",
+    "¿Desde qué fecha y hasta cuál quieres repartirlos?",
+    "Luego te pregunto qué días no puedes publicar.",
+    "Con eso te enseño el reparto con fechas y, hasta que me digas que sí, no pongo ningún día."
+  ]
+}

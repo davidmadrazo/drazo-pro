@@ -7,15 +7,15 @@ import { tmpdir } from "node:os"
 import { dirname, join } from "node:path"
 import { after, test } from "node:test"
 import { fileURLToPath } from "node:url"
-import { HERRAMIENTAS_DRAZO, PERMISOS_DRAZO, permitirHerramientas, registrar } from "../plugins/drazo/scripts/ajustes-claude.mjs"
+import { HERRAMIENTAS_DRAZO, PERMISOS_DRAZO, opcionesDeInstalacion, permitirHerramientas, registrar, sistemaDeEsteEquipo } from "../plugins/drazo/scripts/ajustes-claude.mjs"
 
 const script = join(dirname(fileURLToPath(import.meta.url)), "..", "plugins", "drazo", "scripts", "ajustes-claude.mjs")
 const carpetas = []
 const nueva = () => { const c = mkdtempSync(join(tmpdir(), "drazo-ajustes-")); carpetas.push(c); return c }
 after(() => carpetas.forEach((c) => rmSync(c, { recursive: true, force: true })))
 
-test("son las 12 herramientas, con el nombre que Claude Code da a las de un plugin", () => {
-  assert.equal(HERRAMIENTAS_DRAZO.length, 12)
+test("son las 15 herramientas, con el nombre que Claude Code da a las de un plugin", () => {
+  assert.equal(HERRAMIENTAS_DRAZO.length, 15)
   assert.equal(PERMISOS_DRAZO.length, 6)
   // Las que llaman los ayudantes y drazo_marcas (solo lectura): las demás siguen pidiendo permiso como siempre
   assert.deepEqual(
@@ -105,4 +105,16 @@ test("paso registrar por la orden: acepta drzc_, rechaza claves mal formadas y n
   assert.equal(leer().instalacion, primera.instalacion)
   assert.equal(correr("drz_abcdefghij").status, 0)
   assert.equal(leer().instalacion, primera.instalacion)
+})
+
+test("la instalación pasa sistema=mac|windows y deja conector sin pasar (sin ejecutar claude)", () => {
+  assert.equal(sistemaDeEsteEquipo("darwin"), "mac")
+  assert.equal(sistemaDeEsteEquipo("win32"), "windows")
+  assert.equal(sistemaDeEsteEquipo("linux"), "")
+  const id = "11111111-2222-3333-4444-555555555555"
+  const mac = opcionesDeInstalacion({ licencia: "drz_abcdefghij", instalacion: id, plataforma: "darwin" })
+  assert.deepEqual(mac, ["--config", "licencia=drz_abcdefghij", "--config", `instalacion=${id}`, "--config", "sistema=mac"])
+  assert.ok(opcionesDeInstalacion({ plataforma: "win32" }).includes("sistema=windows"))
+  assert.ok(!mac.some((o) => o.startsWith("conector=")))
+  assert.deepEqual(opcionesDeInstalacion({ plataforma: "linux" }), [])
 })

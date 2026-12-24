@@ -1,4 +1,4 @@
-﻿# Comprobaciones de Drazo Pro en Windows, compartidas por el instalador y el doctor.
+﻿# Comprobaciones de Drazo Editor en Windows, compartidas por el instalador y el doctor.
 # Se carga con: . "<carpeta>\drazo-comun.ps1"   (Windows PowerShell 5.1 o superior)
 # Este fichero va en UTF-8 con BOM: sin BOM, PowerShell 5.1 rompe las tildes.
 

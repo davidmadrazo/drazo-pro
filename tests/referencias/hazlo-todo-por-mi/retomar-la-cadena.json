@@ -1,0 +1,22 @@
+{
+  "skill": "hazlo-todo-por-mi",
+  "seccion": "Dónde está",
+  "frase": "Retoma la cadena donde la dejé.",
+  "herramientas_en_orden": [
+    "tu_estrategia",
+    "tu_voz",
+    "tu_marca"
+  ],
+  "no_debe": [
+    "rehacer un paso que ya está hecho",
+    "empezar la cadena desde cero",
+    "dar un paso por hecho sin comprobarlo"
+  ],
+  "respuesta_de_referencia": [
+    "Miro tu marca y veo que la estrategia ya está hecha.",
+    "Te lo cuento: estrategia hecha, identidad visual la siguiente.",
+    "No rehago la estrategia salvo que tú me lo pidas.",
+    "Sigo con tu identidad visual y, al acabar, te la enseño.",
+    "Con tu sí, damos el paso por bueno."
+  ]
+}

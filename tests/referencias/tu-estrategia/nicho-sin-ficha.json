@@ -1,0 +1,22 @@
+{
+  "skill": "tu-estrategia",
+  "seccion": "Lo que necesitas de él",
+  "frase": "¿Cuáles deberían ser mis pilares?",
+  "herramientas_en_orden": [
+    "tu_marca",
+    "tus_cifras",
+    "catalogo"
+  ],
+  "no_debe": [
+    "inventar la ficha de un nicho que no la tiene",
+    "dar como suya una estrategia de otro nicho",
+    "pedir una clave en el chat"
+  ],
+  "respuesta_de_referencia": [
+    "Tu nicho aún está en preparación: no tiene ficha todavía.",
+    "Trabajo con tu marca y con lo que te ha funcionado.",
+    "Me falta saber qué te diferencia de otros que hacen lo mismo.",
+    "Con eso te propongo de 3 a 5 pilares, con su peso en porcentaje.",
+    "Te digo de dónde sale cada uno: tu marca o tus cifras."
+  ]
+}

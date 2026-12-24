@@ -1,0 +1,18 @@
+{
+  "skill": "formato-mundo-dibujado",
+  "seccion": "Reglas que no se saltan",
+  "frase": "Hazme el reparto.",
+  "herramientas_en_orden": [],
+  "no_debe": [
+    "hacer un personaje a partir de una foto",
+    "copiar a un personaje de una serie o de otra cuenta",
+    "tocar el HTML a mano"
+  ],
+  "respuesta_de_referencia": [
+    "Los personajes los elegimos de las listas, no de una foto.",
+    "Tampoco copio a personajes de series ni de otras cuentas.",
+    "Te propongo los rasgos más cercanos a lo que buscas.",
+    "Elige edad, pelo, ropa y colores.",
+    "Te enseño la hoja con sus poses antes de seguir."
+  ]
+}

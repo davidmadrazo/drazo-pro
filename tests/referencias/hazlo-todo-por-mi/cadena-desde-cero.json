@@ -1,0 +1,24 @@
+{
+  "skill": "hazlo-todo-por-mi",
+  "seccion": "Dónde está",
+  "frase": "Hazlo todo por mí.",
+  "herramientas_en_orden": [
+    "tu_estrategia",
+    "tu_voz",
+    "tu_marca"
+  ],
+  "no_debe": [
+    "encadenar dos pasos sin su sí entre medias",
+    "hacer por dentro el paso de la voz o el del perfil",
+    "inventar una skill que no existe",
+    "cambiar algo en su Instagram",
+    "usar algo de pago"
+  ],
+  "respuesta_de_referencia": [
+    "Miro qué tienes hecho para ver por dónde empezamos.",
+    "La estrategia toca ahora; después, tu voz, tu identidad visual y tu perfil.",
+    "Tu perfil no lo veo desde aquí: ¿tienes ya tu bio y tus fijados como quieres?",
+    "Empiezo por tu estrategia y al acabar te la enseño.",
+    "Solo seguimos con el siguiente paso cuando me des tu sí."
+  ]
+}

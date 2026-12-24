@@ -1,0 +1,18 @@
+{
+  "skill": "formato-por-dentro",
+  "seccion": "Reglas que no se saltan",
+  "frase": "Hazme un explicador sin grabarme.",
+  "herramientas_en_orden": [],
+  "no_debe": [
+    "hacer la persona a partir de una foto",
+    "usar una voz sintética o un servicio de imagen de pago",
+    "sacar una imagen que no entra en la palabra que la nombra"
+  ],
+  "respuesta_de_referencia": [
+    "La persona la elegimos de las listas, no de una foto.",
+    "No se parece a nadie.",
+    "La voz es la tuya, sin voces sintéticas.",
+    "Tu audio y el reel no se suben a ningún servicio.",
+    "Dime dónde pasa, qué cortamos y cómo es la persona."
+  ]
+}

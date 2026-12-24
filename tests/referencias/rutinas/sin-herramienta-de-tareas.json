@@ -1,0 +1,19 @@
+{
+  "skill": "rutinas",
+  "seccion": "Si no hay herramienta de tareas",
+  "frase": "Activa mis rutinas.",
+  "herramientas_en_orden": [],
+  "no_debe": [
+    "crear una tarea sin su sí",
+    "programar launchd o cron",
+    "lanzar claude -p",
+    "inventar que ha creado las tareas"
+  ],
+  "respuesta_de_referencia": [
+    "Desde aquí no veo cómo crear tareas programadas, así que te guío para hacerlo en Cowork.",
+    "Va una cada vez: abres Cowork, tareas programadas, nueva tarea.",
+    "Te paso el nombre y el texto exacto de la primera para que lo copies y lo pegues.",
+    "Pones la hora y el día que prefieras.",
+    "Cuando termines, la ejecutas una vez para aceptar los permisos y pasamos a la siguiente."
+  ]
+}

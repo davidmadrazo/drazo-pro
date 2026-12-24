@@ -1,0 +1,20 @@
+{
+  "skill": "drazo",
+  "seccion": "Al entregar un vídeo",
+  "frase": "Deshaz la música.",
+  "herramientas_en_orden": [
+    "drazo_informe"
+  ],
+  "no_debe": [
+    "volver a pedir la dirección o la revisión para un cambio pequeño",
+    "mandar la música como aplicada tras quitarla",
+    "enseñar códigos de la herramienta"
+  ],
+  "respuesta_de_referencia": [
+    "Quito la música y rehago el montaje sin ella.",
+    "Renderizo y lo compruebo en tu ordenador.",
+    "Te dejo la versión nueva en la carpeta de vídeos.",
+    "La música queda anotada como quitada, aunque lo entregue otra vez.",
+    "¿Quieres cambiar algo más?"
+  ]
+}

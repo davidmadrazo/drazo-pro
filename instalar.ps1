@@ -1,4 +1,4 @@
-﻿# Instalador de Drazo Pro para Windows 10 y 11.
+﻿# Instalador de Drazo Editor para Windows 10 y 11.
 # Comprueba cada requisito e instala lo que falte. Normalmente lo ejecuta Claude siguiendo INSTALAR.md,
 # después de pedir permiso en el chat; también sirve a mano desde PowerShell.
 # Uso:
@@ -118,7 +118,7 @@ function Descargar-Modelo {
 function Instalar-Playwright {
     if (-not (Buscar-Comando 'npm.cmd')) { throw 'falta Node.js (paso node)' }
     New-Item -ItemType Directory -Force $DrazoNode | Out-Null
-    & npm.cmd install --prefix $DrazoNode --no-audit --no-fund playwright-core
+    & npm.cmd install --prefix $DrazoNode --no-audit --no-fund playwright-core@1.61.1
 }
 
 function Instalar-NavegadorHF {
@@ -271,8 +271,8 @@ function Principal {
     }
     $catalogo = Nuevo-Catalogo
     Write-Host ''
-    Write-Host 'Drazo Pro · instalador para Windows' -ForegroundColor Cyan
-    Write-Host 'Drazo Pro funciona con Claude (app de escritorio o Claude Code) y una suscripción de pago a Claude (recomendado Max 5x).'
+    Write-Host 'Drazo Editor · instalador para Windows' -ForegroundColor Cyan
+    Write-Host 'Drazo Editor funciona con Claude (app de escritorio o Claude Code) y una suscripción de pago a Claude (recomendado Max 5x).'
     if ($SoloComprobar) { Write-Host 'Modo solo comprobar: no se instala ni se cambia nada.' -ForegroundColor Yellow }
     Write-Host ''
     $resultados = @(foreach ($f in $ComprobacionesDrazo) { $r = Ejecutar-Comprobacion $f; Mostrar-Resultado $r; $r })

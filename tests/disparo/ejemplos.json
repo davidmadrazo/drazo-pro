@@ -1,0 +1,664 @@
+{
+  "nota": "Frases del miembro. «dispara» tiene que aparecer en el description o when_to_use de su skill y de ninguna otra; «no_dispara», en ninguna. Para drazo, «dispara» son todas las frases entre «» de su when_to_use (se leen del SKILL.md, no se copian aquí). «pendiente» espera una herramienta que aún no existe y no cuenta. Esto mide que las frases están escritas y no chocan; no prueba que el modelo las atienda.",
+  "skills": {
+    "guion-de-reel": {
+      "dispara": [
+        "Escríbeme el guion de mi vídeo de hoy.",
+        "Hazme un guion con este viral de mi semana.",
+        "Escríbeme el guion con el formato y el gancho que he elegido.",
+        "Hazme el guion de este reel a partir de este enlace.",
+        "Dame otros cierres para este guion.",
+        "Guárdame este guion en mis vídeos propuestos.",
+        "Quiero un guion para grabar mañana.",
+        "Replícame la estructura de este viral con mi tema.",
+        "Haz mi encargo E-7K2Q de Hazlo Viral."
+      ],
+      "no_dispara": [
+        "Dame ideas de ganchos que funcionen en mi nicho",
+        "Pásale a mi texto el aire de mi voz",
+        "Saca un carrusel de este texto",
+        "Edítame el vídeo que acabo de grabar"
+      ]
+    },
+    "ganchos": {
+      "dispara": [
+        "Dame 5 ganchos para mi próximo vídeo.",
+        "Enséñame ganchos que funcionen en mi nicho.",
+        "¿Es bueno este gancho?",
+        "Dame más ganchos de este tipo.",
+        "Guárdame este gancho.",
+        "Necesito un gancho para este guion.",
+        "¿Cómo abro este vídeo para que no se vayan?",
+        "Dime qué le falta a este gancho.",
+        "Haz mi encargo E-3F8N de Hazlo Viral, el de las variantes del gancho."
+      ],
+      "no_dispara": [
+        "Escríbeme el guion entero de este reel",
+        "Corrige las faltas de este texto",
+        "Haz más piezas con mi último texto",
+        "Ponle un título animado al principio del vídeo"
+      ]
+    },
+    "revisa-mi-guion": {
+      "dispara": [
+        "Revisa mi guion.",
+        "Quítale el tono de IA a este texto.",
+        "Haz que este guion suene a mí.",
+        "Revísalo a fondo.",
+        "¿Qué le falla a este guion?",
+        "Corrígeme este guion.",
+        "Este guion me suena a robot, arréglalo."
+      ],
+      "no_dispara": [
+        "Escríbeme un guion desde cero para mañana",
+        "Dame cinco ideas de apertura para mi reel",
+        "Reparte mis guiones en el calendario",
+        "Quítale los silencios a mi vídeo"
+      ]
+    },
+    "multiplica-tu-guion": {
+      "dispara": [
+        "Saca más piezas de este guion.",
+        "Convierte este guion en un carrusel y unas historias.",
+        "Dame tres versiones de este guion con otro ángulo.",
+        "Multiplica este guion.",
+        "Aprovecha este guion para otras piezas.",
+        "Sácame otro guion con distinto ángulo a partir de este.",
+        "Haz mi encargo E-9R3T de Hazlo Viral, el de más piezas de mi vídeo."
+      ],
+      "no_dispara": [
+        "Revisa si este texto suena a mí",
+        "Escríbeme el guion de mi vídeo de mañana",
+        "Cuéntame los virales de mi nicho",
+        "Móntame el vídeo con subtítulos"
+      ]
+    },
+    "drazo": {
+      "dispara": "@when_to_use",
+      "no_dispara": [
+        "Escríbeme un correo para mi cliente",
+        "Conecta mi Apify",
+        "Resume este PDF",
+        "Pon una lista de reproducción en mi Spotify",
+        "Haz una captura de pantalla de mi escritorio y mándala por correo"
+      ]
+    },
+    "voz-clonada": {
+      "dispara": [
+        "Hazme el audio con mi voz clonada.",
+        "Léeme este guion con mi voz clonada.",
+        "Pon mi voz clonada a este guion.",
+        "Genera mi voz con ElevenLabs.",
+        "Saca el audio de mi guion sin que lo grabe.",
+        "Quiero este reel con mi voz clonada."
+      ],
+      "no_dispara": [
+        "Clona la voz de un famoso",
+        "Límpiame esta nota de voz",
+        "Transcribe este audio",
+        "Ponle música a mi vídeo"
+      ]
+    },
+    "foto-pro": {
+      "dispara": [
+        "Hazme fotos profesionales para mi perfil.",
+        "Quiero una foto profesional mía.",
+        "Hazme fotos de estudio con mis fotos del móvil.",
+        "Mejora mi foto de perfil con fotos de estudio.",
+        "Necesito fotos mías para mis portadas y carruseles.",
+        "Hazme un retrato profesional con IA."
+      ],
+      "no_dispara": [
+        "Hazme una foto de mi producto",
+        "Límpiame esta nota de voz",
+        "Saca una captura de mi vídeo",
+        "Ponle subtítulos a mi vídeo"
+      ]
+    },
+    "tu-estrategia": {
+      "dispara": [
+        "Hazme mi estrategia de contenido.",
+        "¿Cuáles deberían ser mis pilares?",
+        "Ayúdame a decidir de qué hablar en mi cuenta.",
+        "¿A quién debería hablarle en mis vídeos?",
+        "Repasa mis pilares de contenido.",
+        "¿Qué series me encajan según mi nicho?",
+        "No sé de qué hablar en mis vídeos.",
+        "Mi cuenta no tiene rumbo.",
+        "Define a mi público.",
+        "Enfócame la cuenta.",
+        "Haz mi encargo E-4P8M de Hazlo Viral, el de mi estrategia.",
+        "Hazme el informe de mi nicho.",
+        "Compara mi nicho con otro.",
+        "¿Qué funciona en mi nicho que yo no esté haciendo?",
+        "Aprende cómo hablo con mis textos.",
+        "Quiero que mi Claude escriba como yo.",
+        "Pon al día mi estrategia."
+      ],
+      "no_dispara": [
+        "Ponme tres ideas para el vídeo de mañana.",
+        "Cámbiame la tipografía de mis vídeos.",
+        "Escribe el texto de mi oferta con su precio."
+      ]
+    },
+    "pon-a-prueba-tu-idea": {
+      "dispara": [
+        "Pon a prueba esta idea antes de grabarla.",
+        "Hazle de abogado del diablo a mi idea de vídeo.",
+        "¿Merece la pena esta idea de vídeo?",
+        "¿Esta idea de serie tiene recorrido?",
+        "Dime qué le falla a esta idea antes de grabar.",
+        "¿Qué te parece esta idea?",
+        "¿Funcionaría un vídeo sobre esto?",
+        "Valídame esta idea.",
+        "¿Grabo esta idea o la cambio?"
+      ],
+      "no_dispara": [
+        "Decide mis pilares de contenido por mí.",
+        "Escríbeme el guion de esta idea.",
+        "¿Merece la pena mi idea de negocio de comida a domicilio?"
+      ]
+    },
+    "clon": {
+      "dispara": [
+        "Vídeo con mi clon.",
+        "Que lo grabe mi clon.",
+        "Hazlo con mi clon."
+      ],
+      "no_dispara": [
+        "Clona la voz de un famoso",
+        "Hazme un avatar para mi web",
+        "Traduce este vídeo al inglés"
+      ]
+    },
+    "hazlo-viral": {
+      "dispara": [
+        "¿Qué me toca hoy en Hazlo Viral?",
+        "¿En qué paso de mi ruta estoy?",
+        "¿Cómo va mi racha?",
+        "¿Cómo van mis cifras?",
+        "Busca los virales de esta semana en mi nicho.",
+        "Enséñame mis virales de la semana.",
+        "¿Qué hay en mi Descubridor?",
+        "¿Cuál de estos virales me recomiendas grabar?",
+        "Mira los virales de esta cuenta.",
+        "Planea conmigo una serie.",
+        "Prepárame la semana que viene.",
+        "¿Qué tengo que grabar esta semana?",
+        "¿Qué recuerdas de mí?",
+        "Dame ideas para mi próximo vídeo.",
+        "Hazme un carrusel con mi último vídeo.",
+        "Actualiza el paquete de Hazlo Viral a la última versión.",
+        "Activa la skill opcional",
+        "Quita la skill opcional"
+      ],
+      "pendiente": [
+        "Mira mis encargos para revisar."
+      ],
+      "no_dispara": [
+        "Revisa mi bio de Instagram",
+        "Pasa el radar",
+        "Ensaya conmigo una llamada de venta",
+        "Repasa mi oferta como experto de ventas"
+      ]
+    },
+    "tus-dias": {
+      "dispara": [
+        "Ponle día a mis guiones.",
+        "Reparte mis vídeos propuestos en el calendario.",
+        "¿Qué publico cada día hasta final de mes?",
+        "Pon fecha a los vídeos que tengo propuestos.",
+        "Organiza mis vídeos por días hasta el día 30.",
+        "¿Qué día publico cada vídeo?",
+        "Pasa este vídeo a otro día.",
+        "Hazme un calendario de publicaciones para enero.",
+        "Programa este reel para el jueves.",
+        "El viernes no puedo publicar, ¿lo cambias?",
+        "Archiva este guion, ya no lo voy a grabar."
+      ],
+      "no_dispara": [
+        "Cuéntame qué subo hoy en mis historias del ciclo",
+        "Enséñame los virales de mi nicho",
+        "Ponle subtítulos a mi reel"
+      ]
+    },
+    "historias-por-dias": {
+      "dispara": [
+        "Escríbeme las historias de hoy de mi ciclo.",
+        "¿Qué cuento hoy en mis historias?",
+        "Hazme las historias del día en que pido mi palabra.",
+        "Escríbeme las historias del día N de mi ciclo.",
+        "¿Qué historias toca subir hoy en mi ciclo?",
+        "Dime qué grabar en las historias de hoy.",
+        "Escríbeme las historias del día de los resultados.",
+        "¿Qué subo hoy a mis historias de venta?",
+        "Hoy me toca pedir la palabra, ¿qué digo en las historias?"
+      ],
+      "no_dispara": [
+        "Reparte mis vídeos por fechas en el calendario",
+        "Edítame el vídeo que acabo de grabar",
+        "Dame cinco ganchos nuevos para mañana"
+      ]
+    },
+    "ayuda-entrevista": {
+      "dispara": [
+        "Ayúdame con la entrevista de mi negocio.",
+        "Rellena mi ficha del negocio con lo que sabes de mí.",
+        "Me he trabado con una pregunta de la entrevista.",
+        "Revisa las respuestas flojas de mi ficha.",
+        "Sigue con mi entrevista donde la dejé.",
+        "Contesta tú la entrevista y yo la corrijo.",
+        "¿Qué preguntas me faltan de la entrevista?"
+      ],
+      "no_dispara": [
+        "Escribe el texto de mi oferta con su precio.",
+        "Cuéntame qué dice mi ficha del nicho de fisioterapia.",
+        "Hazme una entrevista para un pódcast.",
+        "Corrige las faltas de ortografía de mi biografía."
+      ]
+    },
+    "tu-historia": {
+      "dispara": [
+        "Ayúdame a contar mi historia en escenas.",
+        "Busca escenas para mi historia.",
+        "Repasa las escenas de mi historia.",
+        "Quiero sacar las escenas de mi historia.",
+        "¿Qué momentos de mi vida puedo contar como escenas?",
+        "Reescribe una escena de mi historia."
+      ],
+      "no_dispara": [
+        "Escríbeme las historias de hoy para vender.",
+        "Hazme el guion de un vídeo contando mi día.",
+        "Cuenta la historia de la Revolución francesa en diez escenas.",
+        "Escribe mi biografía para la web."
+      ]
+    },
+    "hazlo-todo-por-mi": {
+      "dispara": [
+        "Hazlo todo por mí.",
+        "Haz mi estrategia, mi voz, mi identidad y mi perfil.",
+        "Sigue con la cadena de Hazlo Viral.",
+        "Llévame paso a paso de la estrategia al perfil.",
+        "¿En qué paso de la cadena me quedé?",
+        "Retoma la cadena donde la dejé."
+      ],
+      "no_dispara": [
+        "Edítame el vídeo entero por mí.",
+        "Haz solo mis pilares de contenido.",
+        "Ponle un logo nuevo a mi perfil de Instagram.",
+        "Hazme la compra de esta semana."
+      ]
+    },
+    "ideas-de-comentarios": {
+      "dispara": [
+        "Sácame ideas de mis comentarios.",
+        "¿Qué me preguntan en los comentarios esta semana?",
+        "¿Qué dolores salen en mis comentarios?",
+        "Convierte mis comentarios en ideas de vídeo.",
+        "¿Qué dudas repite la gente en mis vídeos?",
+        "Mira mis comentarios y dime qué grabar."
+      ],
+      "no_dispara": [
+        "Contesta a los comentarios de mi último reel.",
+        "Escribe un comentario para el vídeo de otra cuenta.",
+        "Dame cinco ideas para el vídeo de mañana.",
+        "Borra los comentarios de spam de mi cuenta."
+      ]
+    },
+    "leer-captura": {
+      "dispara": [
+        "Lee esta captura de mis cifras.",
+        "Estas son mis estadísticas de Instagram, guárdalas.",
+        "Pasa a números esta captura de Instagram.",
+        "Te paso una captura de mis estadísticas.",
+        "Guarda las cifras de esta captura.",
+        "Saca los números de esta captura de mis vídeos."
+      ],
+      "no_dispara": [
+        "Traduce el texto de esta captura de pantalla.",
+        "Haz una captura de mi pantalla y guárdala en el escritorio.",
+        "Cuéntame qué significan mis estadísticas del mes.",
+        "Dime a cuántos seguidores llega mi vídeo más visto."
+      ]
+    },
+    "rutinas": {
+      "dispara": [
+        "Prográmame las rutinas de Hazlo Viral.",
+        "Quiero que mi Claude me prepare las ideas cada semana.",
+        "Activa mis rutinas.",
+        "Enciende mis rutinas de Hazlo Viral.",
+        "Quita mis rutinas.",
+        "¿Qué rutinas tengo?",
+        "Cambia la hora de mi rutina.",
+        "Que mi Claude me prepare el radar de mi nicho cada lunes.",
+        "Pon mis rutinas de Hazlo Viral en Cowork.",
+        "Monta mis rutinas con una tarea del sistema."
+      ],
+      "no_dispara": [
+        "Dime qué me toca hoy en mi ruta",
+        "Saca ideas con lo que me han comentado en este vídeo",
+        "Ayúdame a contestar a esta entrevista de mi negocio",
+        "Ponle día a este guion para el jueves"
+      ]
+    },
+    "experto-de-ventas": {
+      "dispara": [
+        "¿Qué le contesto a este cliente que me ha escrito?",
+        "Ensaya conmigo la llamada de venta.",
+        "¿Dónde se me escapan los clientes?",
+        "Quiero mi diagnóstico de ventas.",
+        "Haz de cliente en una conversación de venta conmigo.",
+        "Se lo quiere pensar, ¿qué le digo?",
+        "Me dice que es caro, ¿qué le respondo?",
+        "Prepárame la nota de voz para contestarle.",
+        "Escríbeme el primer mensaje para quien me pide el regalo.",
+        "Ayúdame a responder las objeciones de mis clientes.",
+        "Revisa este mensaje antes de que se lo mande a mi cliente.",
+        "Mejora la bio de mi perfil para vender.",
+        "Dame razones honestas para que me compren ahora."
+      ],
+      "no_dispara": [
+        "Escribe el texto de mi oferta con su precio.",
+        "Ensaya conmigo una llamada de venta con el plugin de Studio.",
+        "Ponme una página para vender mi servicio."
+      ]
+    },
+    "tu-oferta": {
+      "dispara": [
+        "Ayúdame a escribir mi oferta.",
+        "¿A qué precio vendo lo mío?",
+        "Revisa mi oferta.",
+        "No sé cuánto cobrar por mi servicio.",
+        "¿Qué incluyo en lo que vendo?",
+        "Resume mi oferta en una frase.",
+        "Hazme de experto de ventas y vamos con mi oferta de Hazlo Viral, parte a parte.",
+        "Revisa mi oferta de Hazlo Viral como experto de ventas."
+      ],
+      "no_dispara": [
+        "Contéstale a este cliente por mí.",
+        "Móntame una web para lo que vendo.",
+        "Decide conmigo mis pilares."
+      ]
+    },
+    "tu-regalo": {
+      "dispara": [
+        "¿Qué regalo doy a quien comenta mi palabra?",
+        "Ayúdame con mi palabra y mi regalo.",
+        "Ayúdame a crear mi regalo para captar contactos.",
+        "Mejora la guía que mando cuando me comentan.",
+        "No sé qué regalar para que me escriban.",
+        "Prepárame la guía que voy a regalar.",
+        "Hazme el índice de mi regalo.",
+        "Dame ideas de regalo que lleven a lo que vendo.",
+        "¿Qué mando a quien me pone la palabra en los comentarios?"
+      ],
+      "no_dispara": [
+        "Escribe el texto de mi oferta con su precio.",
+        "Ponme las historias de hoy.",
+        "Saca ideas de lo que me comentan."
+      ]
+    },
+    "tu-lanzamiento": {
+      "dispara": [
+        "Prepárame el lanzamiento de mi oferta.",
+        "Organiza mi lanzamiento desde la fecha que te diga.",
+        "¿Qué digo cada día antes de abrir las ventas?",
+        "Voy a abrir plazas, ¿cómo lo cuento?",
+        "Hazme el calendario de mi lanzamiento.",
+        "Quiero sacar mi oferta a la venta en una fecha.",
+        "¿Cómo caliento a mi gente antes de vender?",
+        "Escríbeme lo que publico el día que abro las ventas."
+      ],
+      "no_dispara": [
+        "Quiero un regalo para quien me comente.",
+        "Reparte mis vídeos en el calendario.",
+        "Lanza mis anuncios de pago."
+      ]
+    },
+    "tu-pagina": {
+      "dispara": [
+        "Hazme la página de venta de mi oferta.",
+        "Quiero una página para vender lo mío.",
+        "Hazme mi página con el estilo que he elegido.",
+        "Cambia el estilo de mi página.",
+        "Pon mi oferta en una página.",
+        "Rehaz mi página con otro estilo.",
+        "Ayúdame a subir mi página.",
+        "Quiero mi página de venta en uno de los cinco estilos."
+      ],
+      "no_dispara": [
+        "Hazme una app para mi negocio",
+        "Escríbeme un anuncio",
+        "Reparte mis guiones en el calendario del mes",
+        "Qué pregunta me falta en mi ficha del negocio"
+      ]
+    },
+    "video-de-venta": {
+      "dispara": [
+        "Hazme el vídeo de venta de mi página.",
+        "Escríbeme el guion del vídeo de mi página.",
+        "Prepárame el vídeo de mi oferta.",
+        "Escríbeme el guion del vídeo de venta.",
+        "¿Qué grabo para el vídeo de mi página?",
+        "Hazme el plan de tomas del vídeo de mi oferta."
+      ],
+      "no_dispara": [
+        "Dame el guion del reel que grabo mañana",
+        "Móntame el vídeo que acabo de grabar con subtítulos",
+        "Hazme una app para mi negocio",
+        "Escríbeme un anuncio"
+      ]
+    },
+    "producto-propio": {
+      "dispara": [
+        "Quiero sacar mi producto propio.",
+        "Hazme la escalera de mis productos.",
+        "Prepárame la hoja de ruta de mi producto.",
+        "¿Cómo valido mi producto antes de hacerlo?",
+        "Quiero vender un producto mío.",
+        "Ayúdame a ordenar mis productos de menor a mayor.",
+        "¿Qué producto debería sacar después del que ya vendo?",
+        "Valídame la idea de mi producto."
+      ],
+      "no_dispara": [
+        "Hazme una app para mi negocio",
+        "Escríbeme un anuncio",
+        "Decide de qué hablo en mi cuenta este mes",
+        "Cuéntame cómo suena mi historia en un reel",
+        "Valídame esta idea de vídeo antes de grabarla"
+      ]
+    },
+    "formato-tu-mini": {
+      "dispara": [
+        "Hazme un vídeo con mi mini.",
+        "Formato Tu mini.",
+        "Crea mi mini.",
+        "Hazme mi mini con esta foto.",
+        "Quiero mi personaje.",
+        "Hazme mi muñeco.",
+        "Un reel con mi muñeco de vóxeles.",
+        "Mi mini con la pantalla dividida.",
+        "Mi mini a pantalla entera.",
+        "Cámbiale el pelo a mi mini.",
+        "Cámbiale la ropa a mi mini."
+      ],
+      "no_dispara": [
+        "Hazme un muñeco 3D de otra persona",
+        "Pon un vóxel en mi logo",
+        "Hazme un reel con un mini de mi jefe"
+      ]
+    },
+    "formato-caricatura": {
+      "dispara": [
+        "Hazme un vídeo con mi caricatura.",
+        "Hazme mi caricatura para los vídeos.",
+        "Con mi muñeco dibujado.",
+        "Una rutina por días.",
+        "¿100 kg es normal?",
+        "¿es normal…?",
+        "Los 4 ejercicios para…",
+        "Los pasos para…",
+        "La lección de…",
+        "Un vídeo de mitos de mi oficio con un dato."
+      ],
+      "no_dispara": [
+        "Dibújame la caricatura de mi cuñado",
+        "Hazme una caricatura de un famoso",
+        "Hazme una ilustración para mi web"
+      ]
+    },
+    "formato-pizarra": {
+      "dispara": [
+        "Explícamelo como si tuviera cinco años.",
+        "Hazme el de la pizarra.",
+        "Formato pizarra.",
+        "Que mi IA lo explique en una pizarra.",
+        "Un reel charlando con mi IA.",
+        "Quiero salir yo en 3D con mi IA.",
+        "Explica qué es X como a un niño.",
+        "Hazme mi persona en 3D a partir de esta foto."
+      ],
+      "no_dispara": [
+        "Pon una pizarra blanca de fondo en mi vídeo",
+        "Explícame cómo funciona el motor de un coche",
+        "Hazme una persona en 3D con la foto de mi vecina"
+      ]
+    },
+    "formato-avatar": {
+      "dispara": [
+        "Hazme un reel de avatar y trazo.",
+        "Un reel con mi avatar dibujado.",
+        "Hazme en dibujo.",
+        "Con pantallas de línea roja y negra.",
+        "Explícalo como un esquema con mi avatar.",
+        "Quiero mi avatar.",
+        "Hazme el avatar con esta foto.",
+        "Cámbiale las gafas a mi avatar.",
+        "Como el del cable rojo que conecta las apps.",
+        "Un reel explicando cómo conecto X con Y sin grabarme."
+      ],
+      "no_dispara": [
+        "Hazme un avatar con la foto de un famoso",
+        "Ponme un avatar para mi perfil de Instagram",
+        "Dibuja el logo de mi marca"
+      ]
+    },
+    "formato-siluetas": {
+      "dispara": [
+        "Hazme un reel de curiosidades de mi ciudad.",
+        "Cuéntalo con siluetas.",
+        "Un dato curioso con dibujos al atardecer.",
+        "El estilo de las siluetas.",
+        "¿sabías que…? sin grabarme.",
+        "Explica esta cifra con un dibujo.",
+        "Un reel de datos con el sol poniéndose.",
+        "Con edificios en silueta y el cielo de colores."
+      ],
+      "no_dispara": [
+        "Hazme una foto de mi ciudad al atardecer",
+        "Recorta la silueta de esta persona",
+        "Dame datos curiosos para escribir un guion"
+      ]
+    },
+    "formato-mundo-dibujado": {
+      "dispara": [
+        "Hazme un reel de dibujitos.",
+        "Cuéntalo con muñecos dibujados.",
+        "Una historia con personajes dibujados en 3D.",
+        "El formato mundo dibujado.",
+        "Explícalo con muñequitos dibujados.",
+        "Hazme el reparto.",
+        "Quiero un personaje de línea con moño y delantal.",
+        "Otra historia de mi panadería con dibujos."
+      ],
+      "no_dispara": [
+        "Hazme un personaje con la cara de mi socio",
+        "Dibuja los personajes de una serie famosa",
+        "Hazme un cómic en papel para imprimir"
+      ]
+    },
+    "formato-fichas": {
+      "dispara": [
+        "Hazme un vídeo de fichas sobre…",
+        "Una lista de apps para…",
+        "5 apps que…",
+        "Herramientas para mi negocio, en partes.",
+        "Parte 2 de la serie de apps.",
+        "Como el del monigote y las fichas.",
+        "Ponle la barra de la serie.",
+        "Enséñame la muestra de las fichas."
+      ],
+      "no_dispara": [
+        "Dame una lista de apps para mi guion",
+        "Hazme una tabla comparando precios de herramientas",
+        "Hazme el logo de una app"
+      ]
+    },
+    "formato-carton": {
+      "dispara": [
+        "Hazme un reel en el mundo de cartón y papel.",
+        "Un reel de cartón.",
+        "Como el de la caja de cartón con cara.",
+        "Estilo cartón.",
+        "Con personajes de papel.",
+        "Cuenta mi truco en pasos con muñecos de cartón.",
+        "Que salga mi app en el portátil del reel de cartón.",
+        "Hazme el de la caja con el profesor.",
+        "Cambia el color de la caja.",
+        "Que el protagonista sea un tubo."
+      ],
+      "no_dispara": [
+        "Hazme una caja de cartón para enviar un paquete",
+        "Haz un origami paso a paso",
+        "Dame ideas de embalaje para mi tienda"
+      ]
+    },
+    "formato-por-dentro": {
+      "dispara": [
+        "Explícame qué pasa por dentro de…",
+        "Un vídeo de dibujos que explique…",
+        "Como esos que cortan un diente por la mitad.",
+        "Hazme un explicador sin grabarme.",
+        "Qué le pasa a la masa cuando fermenta.",
+        "Qué pasa en el músculo cuando entreno."
+      ],
+      "no_dispara": [
+        "Hazme un tutorial grabando mi pantalla",
+        "Explícame cómo funciona Instagram",
+        "Dibuja el interior de mi casa"
+      ]
+    },
+    "formato-maniqui": {
+      "dispara": [
+        "Hazme un vídeo del maniquí.",
+        "Formato F-MQ.",
+        "El de los muñecos de arcilla.",
+        "Con figuras sin cara que expliquen.",
+        "Un reel de muñequitos 3D explicando.",
+        "Estilo maniquí sobre…"
+      ],
+      "no_dispara": [
+        "Compra un maniquí para mi tienda de ropa",
+        "Hazme una figura con la cara de mi madre",
+        "Modela una figura de arcilla para imprimirla"
+      ]
+    },
+    "formato-tu-decides": {
+      "dispara": [
+        "Hazme uno de tú decides sobre mi oficio.",
+        "Formato tú decides.",
+        "Un reel de elegir entre A y B.",
+        "Una historia en 3D con un reloj y dos salidas.",
+        "Un dilema de mi trabajo.",
+        "¿Tú qué harías?, pero en vídeo.",
+        "El de los muñecos de noche con la cuenta atrás.",
+        "Ponlos a elegir en los comentarios."
+      ],
+      "no_dispara": [
+        "Ayúdame a decidir si subo mis precios",
+        "Ponme una cuenta atrás en la historia de Instagram",
+        "Haz una encuesta para mis seguidores"
+      ]
+    }
+  }
+}

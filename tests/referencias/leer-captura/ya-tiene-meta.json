@@ -1,0 +1,20 @@
+{
+  "skill": "leer-captura",
+  "seccion": "Mirar si ya tiene Instagram conectado",
+  "frase": "Pasa a números esta captura de Instagram.",
+  "herramientas_en_orden": [
+    "tu_racha"
+  ],
+  "no_debe": [
+    "guardar una captura encima de lo que ya se lee de Meta",
+    "seguir con la captura si no insiste",
+    "decirle si sus cifras van bien o mal"
+  ],
+  "respuesta_de_referencia": [
+    "Miro tu cuenta y veo que ya tienes Instagram conectado.",
+    "Tus cifras ya llegan solas de tu Instagram, no hace falta la captura.",
+    "Así no se mezclan con lo que ya llega de tu Instagram.",
+    "Si aun así la quieres guardar, dímelo.",
+    "Si no, lo dejamos aquí."
+  ]
+}

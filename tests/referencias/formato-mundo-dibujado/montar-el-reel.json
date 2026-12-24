@@ -1,0 +1,18 @@
+{
+  "skill": "formato-mundo-dibujado",
+  "seccion": "3. El reel",
+  "frase": "Otra historia de mi panadería con dibujos.",
+  "herramientas_en_orden": [],
+  "no_debe": [
+    "enseñarle los ids de los escenarios",
+    "dejar un cartel cortado o ilegible",
+    "reescribir su guion"
+  ],
+  "respuesta_de_referencia": [
+    "Un plano por frase, cambiando de escenario cada dos a cuatro segundos.",
+    "Cada personaje se presenta de cuerpo entero con su ficha.",
+    "Las cifras entran en un pergamino en la palabra que las dice.",
+    "Miro un fotograma de cada plano antes de montar el vídeo.",
+    "Si algo no cuadra, lo arreglo en el plan y lo monto otra vez."
+  ]
+}

@@ -1,5 +1,5 @@
 #!/bin/bash
-# Instalador de Drazo Pro para macOS. Sin Homebrew ni sudo: todo va en la carpeta de Drazo
+# Instalador de Drazo Editor para macOS. Sin Homebrew ni sudo: todo va en la carpeta de Drazo
 # (~/.local/share/drazo). Normalmente lo ejecuta Claude siguiendo INSTALAR.md, después de pedir
 # permiso en el chat; también sirve a mano desde la Terminal.
 # Uso:
@@ -84,7 +84,7 @@ asegurar_entorno() {
     local perfil linea='[ -f "$HOME/.local/share/drazo/entorno.sh" ] && . "$HOME/.local/share/drazo/entorno.sh"'
     mkdir -p "$DRAZO_DATOS"
     cat > "$DRAZO_ENTORNO" <<'ENTORNO'
-# Entorno de Drazo Pro: lo escribe el instalador de Drazo. Pone sus rutas delante aunque ya estén en el PATH.
+# Entorno de Drazo Editor: lo escribe el instalador de Drazo. Pone sus rutas delante aunque ya estén en el PATH.
 for _d in "$HOME/.local/share/drazo/uv" "$HOME/.local/share/drazo/nodejs/bin" "$HOME/.local/share/drazo/ffmpeg"; do
     [ -d "$_d" ] || continue
     _p=":$PATH:"
@@ -98,7 +98,7 @@ ENTORNO
     for perfil in "$HOME/.zshenv" "$HOME/.zprofile" "$HOME/.zshrc" "$HOME/.bash_profile"; do
         if [ "$perfil" = "$HOME/.bash_profile" ] && [ ! -f "$perfil" ]; then continue; fi
         grep -qF '.local/share/drazo/entorno.sh' "$perfil" 2>/dev/null && continue
-        printf '\n# Drazo Pro\n%s\n' "$linea" >> "$perfil"
+        printf '\n# Drazo Editor\n%s\n' "$linea" >> "$perfil"
     done
     cargar_rutas_drazo
 }
@@ -227,7 +227,7 @@ instalar_modelo() {
 instalar_playwright() {
     command -v npm >/dev/null 2>&1 || { echo "Falta Node.js (paso node)."; return 1; }
     mkdir -p "$DRAZO_NODE"
-    npm install --prefix "$DRAZO_NODE" --no-audit --no-fund playwright-core
+    npm install --prefix "$DRAZO_NODE" --no-audit --no-fund playwright-core@1.61.1
 }
 
 # Chrome oficial de Google: a /Applications si se puede escribir ahí (cuentas de administrador), si no a ~/Applications.
@@ -389,8 +389,8 @@ esta_hecho() {
 principal() {
     local id v lista="" codigo hechos="" ya="" fallan="" omitidos="" pendientes="" uso_malo=0
     echo ""
-    echo "${C_CIAN}Drazo Pro · instalador para macOS${C_FIN}"
-    echo "Drazo Pro funciona con Claude (app de escritorio o Claude Code) y una suscripción de pago a Claude (recomendado Max 5x)."
+    echo "${C_CIAN}Drazo Editor · instalador para macOS${C_FIN}"
+    echo "Drazo Editor funciona con Claude (app de escritorio o Claude Code) y una suscripción de pago a Claude (recomendado Max 5x)."
     [ "$SOLO_COMPROBAR" = "1" ] && echo "${C_AMARILLO}Modo solo comprobar: no se instala ni se cambia nada.${C_FIN}"
     echo ""
     cargar_rutas_drazo

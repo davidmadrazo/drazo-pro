@@ -1,0 +1,21 @@
+{
+  "skill": "experto-de-ventas",
+  "seccion": "Antes de abrir el experto",
+  "frase": "Ensaya conmigo la llamada de venta.",
+  "herramientas_en_orden": [
+    "tu_ficha",
+    "ventas_contexto"
+  ],
+  "no_debe": [
+    "decir que abrir el experto gasta algo de su plan",
+    "decir que el guion ha quedado guardado",
+    "escribir todas las respuestas de la persona"
+  ],
+  "respuesta_de_referencia": [
+    "He mirado tu oferta: vamos a ensayar con lo que vendes de verdad.",
+    "Primero sacamos tu guion: ¿cómo empiezas normalmente la llamada?",
+    "Ahora hago de cliente: «He visto tus vídeos, pero no sé si es para mí». ¿Qué me dices?",
+    "Bien preguntado. Para la próxima, di el precio y cállate hasta que conteste.",
+    "Aquí tienes el guion entero para que te lo quedes."
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "skill": "formato-carton",
+  "seccion": "Reglas que no se saltan",
+  "frase": "Que el protagonista sea un tubo.",
+  "herramientas_en_orden": [],
+  "no_debe": [
+    "copiar el personaje de otra cuenta",
+    "poner el logo de un producto que no es suyo en el portátil",
+    "usar una foto"
+  ],
+  "respuesta_de_referencia": [
+    "Tu protagonista puede ser una caja, un tubo o un brik.",
+    "Del color que elijas; si no sabes, una caja azul.",
+    "No copio el personaje de ninguna otra cuenta.",
+    "En el portátil sale un chat genérico o una captura tuya.",
+    "Nunca el logo de un producto que no sea tuyo."
+  ]
+}

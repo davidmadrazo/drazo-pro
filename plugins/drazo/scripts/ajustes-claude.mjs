@@ -26,6 +26,7 @@ const PREFIJO_MCP = "mcp__plugin_drazo_drazo__"
 export const HERRAMIENTAS_DRAZO = [
   "drazo_estado", "drazo_onboarding", "drazo_marca", "drazo_empezar", "drazo_guia", "drazo_motor",
   "drazo_direccion", "drazo_revisar", "drazo_variantes", "drazo_encargo", "drazo_entregar", "drazo_marcas",
+  "drazo_marca_visual", "drazo_informe", "drazo_carrusel",
 ]
 // Las únicas que llaman los ayudantes (subagentes) del plugin: son las que se permiten de antemano
 export const HERRAMIENTAS_AYUDANTE = ["drazo_direccion", "drazo_revisar", "drazo_variantes", "drazo_encargo", "drazo_entregar"]
@@ -95,9 +96,9 @@ export function registrar(a, { licencia, fuenteLocal }) {
 
 // Lo lee cualquier conversación abierta en la carpeta de Drazo, también si el plugin no ha cargado.
 const BLOQUE_CARPETA = `<!-- drazo -->
-# Carpeta de Drazo Pro
+# Carpeta de Drazo Editor
 
-Aquí se editan los vídeos con Drazo Pro.
+Aquí se editan los vídeos con Drazo Editor.
 
 - \`videos/\`: los vídeos editados. Cada versión que le enseñes al usuario y el vídeo final se guardan aquí.
 - \`proyectos/\`: el trabajo de cada vídeo, una carpeta por vídeo. La crea Drazo; el usuario no necesita abrirla.
@@ -151,6 +152,19 @@ function resultadoJson(salida) {
   }
 }
 
+// «mac» o «windows» para la cabecera X-Drazo-Sistema del conector de Hazlo Viral; en otro sistema, nada
+export const sistemaDeEsteEquipo = (plataforma = process.platform) => (plataforma === "darwin" ? "mac" : plataforma === "win32" ? "windows" : "")
+
+// Las opciones que se pasan a «claude plugin install». «conector» no se pasa: vale su valor por defecto.
+export function opcionesDeInstalacion({ licencia, instalacion, plataforma }) {
+  const sistema = sistemaDeEsteEquipo(plataforma)
+  return [
+    ...(licencia ? ["--config", `licencia=${licencia}`] : []),
+    ...(instalacion ? ["--config", `instalacion=${instalacion}`] : []),
+    ...(sistema ? ["--config", `sistema=${sistema}`] : []),
+  ]
+}
+
 export function instalarPlugin({ claude, fuenteLocal }) {
   const ajustes = leerAjustes()
   const licencia = licenciaGuardada(ajustes)
@@ -158,8 +172,7 @@ export function instalarPlugin({ claude, fuenteLocal }) {
   const instalacion = typeof previa === "string" && ES_UUID.test(previa) ? previa : ""
   const mercado = ejecutarClaude(claude, ["plugin", "marketplace", "add", fuenteLocal ? resolve(fuenteLocal) : REPO])
   const instalar = () => resultadoJson(ejecutarClaude(claude, ["plugin", "install", ID_PLUGIN, "--scope", "user", "--json", "-y",
-    ...(licencia ? ["--config", `licencia=${licencia}`] : []),
-    ...(instalacion ? ["--config", `instalacion=${instalacion}`] : [])]))
+    ...opcionesDeInstalacion({ licencia, instalacion })]))
   // El catálogo al día antes de instalar: si no, «install» no ve la versión nueva
   ejecutarClaude(claude, ["plugin", "marketplace", "update", MARKETPLACE])
   let r = instalar()

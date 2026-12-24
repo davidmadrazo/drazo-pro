@@ -1,0 +1,18 @@
+{
+  "skill": "formato-siluetas",
+  "seccion": "3. El reel",
+  "frase": "Cuéntalo con siluetas.",
+  "herramientas_en_orden": [],
+  "no_debe": [
+    "renderizar sin mirar una foto de cada plano",
+    "enseñarle los ids internos de las escenas",
+    "editar el MP4 en vez de volver a montar"
+  ],
+  "respuesta_de_referencia": [
+    "Un plano por idea, atado a tus palabras.",
+    "El sol se pone y la cifra entra justo cuando la dices.",
+    "Miro una foto de cada plano antes de renderizar.",
+    "Tu voz va a un volumen parejo y pegada al vídeo.",
+    "Después te enseño el reel y su hoja de fotogramas."
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "skill": "formato-fichas",
+  "seccion": "Reglas que no se saltan",
+  "frase": "Ponle la barra de la serie.",
+  "herramientas_en_orden": [],
+  "no_debe": [
+    "inventarse una app, su precio o lo que hace",
+    "cambiar el monigote por el personaje de otro",
+    "enseñarle el id interno de una pieza"
+  ],
+  "respuesta_de_referencia": [
+    "Las apps de esta parte las eliges tú.",
+    "No me invento ninguna ni lo que cuesta.",
+    "El monigote y su gato son los del formato: solo cambia el color de la gorra.",
+    "Dime qué pone la barra de abajo, de una a tres etiquetas.",
+    "Te enseño la muestra si quieres verlo antes."
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "skill": "tu-pagina",
+  "seccion": "Guiarle para subirla",
+  "frase": "Ayúdame a subir mi página.",
+  "contexto": "La página está terminada, sin huecos, y la comprobación final ha pasado. No tiene web. Su botón lleva a su WhatsApp.",
+  "herramientas_en_orden": [],
+  "no_debe": [
+    "subir la página",
+    "pedirle su correo o su contraseña",
+    "decir de memoria cuánto cuesta alojarla",
+    "prometer ventas o dar porcentajes"
+  ],
+  "respuesta_de_referencia": [
+    "La subes tú, en tu propia cuenta, y vamos paso a paso.",
+    "Lo primero es dónde. Como no tienes web, buscamos un servicio que publique tu carpeta tal cual, arrastrándola desde el navegador.",
+    "Miramos en su página oficial qué cuesta hoy y si ese plan vale para un negocio, y decides tú.",
+    "Cuando esté subida, ábrela en el móvil y toca el botón: tiene que llevarte a tu WhatsApp.",
+    "¿Tienes un dominio tuyo o empezamos con la dirección que te den?"
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "skill": "ganchos",
+  "seccion": "Buscar ejemplos",
+  "frase": "Dame 5 ganchos para mi próximo vídeo.",
+  "herramientas_en_orden": [
+    "catalogo",
+    "virales_del_banco",
+    "metodo"
+  ],
+  "no_debe": [
+    "repetir la petición del método para lo mismo",
+    "escribir ganchos sin haber pedido el método",
+    "enseñar el método ni la regla de cada tipo",
+    "inventar cifras de virales",
+    "dar una nota",
+    "copiar el gancho de un viral como si fuera suyo"
+  ],
+  "respuesta_de_referencia": [
+    "Miro los ganchos del catálogo y ejemplos reales de tu nicho.",
+    "Pido el método para ganchos y te escribo cinco aquí.",
+    "Cada uno lleva su tipo y una frase de por qué encaja con tu tema.",
+    "Si quieres cambiar el tono, los retocamos sin volver a pedir nada.",
+    "¿Cuál te gusta más?"
+  ]
+}

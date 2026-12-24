@@ -68,10 +68,10 @@ export function estadoNode(seguridad, actual, minimo = NODE_MINIMO) {
 export function mensajeAviso({ estado, actual, parche }) {
   const arreglo = "dile a Claude «actualiza el Node.js de Drazo» o vuelve a ejecutar el instalador de Drazo"
   if (estado === "atrasada") {
-    return `Drazo Pro: tu Node.js (v${actual}) no tiene el último parche de seguridad (v${parche}). Puedes seguir usando Drazo; para ponerlo al día, ${arreglo}.`
+    return `Drazo Editor: tu Node.js (v${actual}) no tiene el último parche de seguridad (v${parche}). Puedes seguir usando Drazo; para ponerlo al día, ${arreglo}.`
   }
   if (estado === "sin-soporte") {
-    return `Drazo Pro: tu Node.js (v${actual}) es de una rama que ya no recibe parches de seguridad. Para pasar a Node.js ${RAMA_DRAZO}, ${arreglo}.`
+    return `Drazo Editor: tu Node.js (v${actual}) es de una rama que ya no recibe parches de seguridad. Para pasar a Node.js ${RAMA_DRAZO}, ${arreglo}.`
   }
   return ""
 }

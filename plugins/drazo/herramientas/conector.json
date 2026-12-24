@@ -1,0 +1,167 @@
+{
+  "servidor": "hazlo-viral",
+  "prefijo": "mcp__plugin_drazo_hazlo-viral__",
+  "nota": "Las herramientas que da hoy el conector de la comunidad. Cuando la comunidad añada otras (escribir, catálogos), se suman aquí y a la skill en un encargo aparte.",
+  "herramientas": [
+    {
+      "nombre": "tu_ruta",
+      "permiso": "leer"
+    },
+    {
+      "nombre": "tu_racha",
+      "permiso": "leer"
+    },
+    {
+      "nombre": "tu_marca",
+      "permiso": "leer"
+    },
+    {
+      "nombre": "tu_semana",
+      "permiso": "leer"
+    },
+    {
+      "nombre": "descubridor",
+      "permiso": "leer"
+    },
+    {
+      "nombre": "viral",
+      "permiso": "leer"
+    },
+    {
+      "nombre": "metodo",
+      "permiso": "leer"
+    },
+    {
+      "nombre": "tu_calendario",
+      "permiso": "leer"
+    },
+    {
+      "nombre": "tus_cifras",
+      "permiso": "leer"
+    },
+    {
+      "nombre": "tu_memoria",
+      "permiso": "leer"
+    },
+    {
+      "nombre": "catalogo",
+      "permiso": "leer"
+    },
+    {
+      "nombre": "ficha_del_catalogo",
+      "permiso": "leer"
+    },
+    {
+      "nombre": "virales_del_banco",
+      "permiso": "leer"
+    },
+    {
+      "nombre": "viral_del_banco",
+      "permiso": "leer"
+    },
+    {
+      "nombre": "verificar_guion",
+      "permiso": "leer"
+    },
+    {
+      "nombre": "leer_guion",
+      "permiso": "leer"
+    },
+    {
+      "nombre": "guardar_marca",
+      "permiso": "escribir"
+    },
+    {
+      "nombre": "guardar_guion",
+      "permiso": "escribir"
+    },
+    {
+      "nombre": "poner_dia",
+      "permiso": "escribir"
+    },
+    {
+      "nombre": "guardar_nota",
+      "permiso": "escribir"
+    },
+    {
+      "nombre": "guardar_favorito",
+      "permiso": "escribir"
+    },
+    {
+      "nombre": "quitar_favorito",
+      "permiso": "escribir"
+    },
+    {
+      "nombre": "tus_encargos",
+      "permiso": "leer"
+    },
+    {
+      "nombre": "encargo_estado",
+      "permiso": "escribir"
+    },
+    {
+      "nombre": "tu_ficha",
+      "permiso": "leer"
+    },
+    {
+      "nombre": "tus_comentarios",
+      "permiso": "leer"
+    },
+    {
+      "nombre": "guardar_en_tu_ficha",
+      "permiso": "escribir"
+    },
+    {
+      "nombre": "guardar_ideas",
+      "permiso": "escribir"
+    },
+    {
+      "nombre": "guardar_cifras",
+      "permiso": "escribir"
+    },
+    {
+      "nombre": "tu_estrategia",
+      "permiso": "leer"
+    },
+    {
+      "nombre": "guardar_estrategia",
+      "permiso": "escribir"
+    },
+    {
+      "nombre": "informe_del_nicho",
+      "permiso": "leer"
+    },
+    {
+      "nombre": "guardar_informe_del_nicho",
+      "permiso": "escribir"
+    },
+    {
+      "nombre": "tu_voz",
+      "permiso": "leer"
+    },
+    {
+      "nombre": "guardar_voz",
+      "permiso": "escribir"
+    },
+    {
+      "nombre": "tus_series",
+      "permiso": "leer"
+    },
+    {
+      "nombre": "guardar_serie",
+      "permiso": "escribir"
+    },
+    {
+      "nombre": "archivar_guion",
+      "permiso": "escribir"
+    },
+    {
+      "nombre": "mirar_cuenta",
+      "permiso": "investigar"
+    },
+    {
+      "nombre": "ventas_contexto",
+      "permiso": "leer"
+    }
+  ]
+}

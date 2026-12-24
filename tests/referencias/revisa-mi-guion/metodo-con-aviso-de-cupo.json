@@ -1,0 +1,22 @@
+{
+  "skill": "revisa-mi-guion",
+  "seccion": "Revisar",
+  "frase": "¿Qué le falla a este guion?",
+  "contexto": "El método de corrección devuelve un aviso de que ya ha usado las correcciones de este mes.",
+  "herramientas_en_orden": [
+    "metodo"
+  ],
+  "no_debe": [
+    "inventar el texto que no ha podido pedir",
+    "insistir en abrir el método otra vez",
+    "cambiar el mensaje que llega",
+    "revisarlo con criterio propio, sin el método"
+  ],
+  "respuesta_de_referencia": [
+    "Para revisarlo tengo que pedir el método y me llega este aviso de tu plan, tal cual:",
+    "«Has usado todas tus correcciones de guion de este mes. Se renuevan el 15 de enero.»",
+    "Hasta entonces no lo puedo corregir con el método, y sin él no lo corrijo.",
+    "Lo que sí puedes hacer hoy es grabarlo tal como está.",
+    "Cuando se renueve, me lo pasas y lo revisamos."
+  ]
+}

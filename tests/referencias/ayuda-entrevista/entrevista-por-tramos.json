@@ -1,0 +1,23 @@
+{
+  "skill": "ayuda-entrevista",
+  "seccion": "Empezar",
+  "frase": "Ayúdame con la entrevista de mi negocio.",
+  "herramientas_en_orden": [
+    "tu_ficha",
+    "tu_marca",
+    "tu_memoria"
+  ],
+  "no_debe": [
+    "inventar respuestas que no apoye lo que ya sabe de él",
+    "preguntar todo el tramo de golpe",
+    "dar la entrevista por hecha",
+    "guardar sin enseñarle antes lo que lleva"
+  ],
+  "respuesta_de_referencia": [
+    "Veo cómo va tu entrevista y por qué tramo vamos.",
+    "Con lo que ya sé de ti te propongo la primera respuesta, para que la corrijas.",
+    "Una pregunta cada vez, empezando por el primer tramo.",
+    "Al acabar el tramo te enseño lo que llevas y, con tu sí, lo dejo como propuesta.",
+    "Luego tú la revisas y la aceptas en la comunidad."
+  ]
+}

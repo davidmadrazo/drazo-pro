@@ -1,0 +1,21 @@
+{
+  "skill": "rutinas",
+  "seccion": "Crear las rutinas",
+  "frase": "Prográmame las rutinas de Hazlo Viral.",
+  "herramientas_en_orden": [],
+  "no_debe": [
+    "crear una tarea sin su sí",
+    "programar launchd o cron",
+    "lanzar claude -p",
+    "poner una clave en el texto de la tarea",
+    "crear una tarea que no sea de las tres",
+    "cambiar el texto de una tarea"
+  ],
+  "respuesta_de_referencia": [
+    "Son tres rutinas que tu Claude hace solo a una hora y gastan de tu plan, como una conversación corta; la de tus comentarios gasta además uno de los usos de tu plan en Hazlo Viral.",
+    "No publican ni mandan nada: leen y, como mucho, dejan ideas.",
+    "Te recomiendo dejarlas en la nube, que corren aunque apagues el ordenador; si no, en tu ordenador, con la app abierta.",
+    "Dime cuáles quieres, qué día y a qué hora, y con tu sí las creo una a una.",
+    "Cada una la ejecutamos ahora una vez para que aceptes los permisos, y miramos juntos que deja su resultado."
+  ]
+}

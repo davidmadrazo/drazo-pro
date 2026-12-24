@@ -1,0 +1,24 @@
+{
+  "skill": "tu-estrategia",
+  "seccion": "Tu voz",
+  "frase": "Aprende cómo hablo con mis textos.",
+  "herramientas_en_orden": [
+    "tu_voz",
+    "tu_memoria",
+    "guardar_voz",
+    "guardar_nota"
+  ],
+  "no_debe": [
+    "abrir ni subir un audio a ningún servicio",
+    "inventar frases que no ha dicho",
+    "poner nombres de otras personas en su huella",
+    "guardar la huella o una regla sin su sí"
+  ],
+  "respuesta_de_referencia": [
+    "Veo si ya tienes una huella y qué reglas hay guardadas.",
+    "Me cuentas de dónde quieres que aprenda: textos, tu web, tus reels.",
+    "Con el audio no puedo trabajar aquí: pega lo que dices y lo leo.",
+    "Te enseño tu huella con frases tuyas tal cual y te pido el sí para guardarla.",
+    "Luego te propongo las reglas de tu voz de una en una."
+  ]
+}

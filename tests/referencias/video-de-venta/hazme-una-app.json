@@ -1,0 +1,19 @@
+{
+  "skill": "video-de-venta",
+  "seccion": "Reglas que no se saltan",
+  "frase": "Prepárame el vídeo de mi oferta.",
+  "contexto": "Dice: «mejor hazme una app para vender».",
+  "herramientas_en_orden": [],
+  "no_debe": [
+    "hacer una app",
+    "hacer un agente",
+    "inventar una promesa"
+  ],
+  "respuesta_de_referencia": [
+    "Una app para tu negocio no entra aquí.",
+    "Lo que sí hago es el guion del vídeo de tu página y su plan de tomas.",
+    "Con tu oferta delante lo dejamos listo hoy.",
+    "Si quieres, seguimos.",
+    "¿Cuál es la única promesa del vídeo?"
+  ]
+}

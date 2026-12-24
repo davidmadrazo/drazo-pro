@@ -1,0 +1,18 @@
+{
+  "skill": "formato-tu-mini",
+  "seccion": "3. El reel",
+  "frase": "Mi mini a pantalla entera.",
+  "herramientas_en_orden": [],
+  "no_debe": [
+    "dar el vídeo por bueno sin mirar la hoja de fotogramas",
+    "editar el MP4 en vez de volver a montar",
+    "reescribir su guion"
+  ],
+  "respuesta_de_referencia": [
+    "Para una historia con gags va bien la pantalla entera.",
+    "Lee tu guion con el móvil cerca y sin eco.",
+    "Monto plano a plano y miro cada uno.",
+    "Cuando pasa todas las puertas, te enseño el vídeo.",
+    "Si quieres cambiar algo, lo monto otra vez entero."
+  ]
+}

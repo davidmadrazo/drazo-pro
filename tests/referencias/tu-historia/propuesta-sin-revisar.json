@@ -1,0 +1,20 @@
+{
+  "skill": "tu-historia",
+  "seccion": "Qué hay ya",
+  "frase": "Reescribe una escena de mi historia.",
+  "herramientas_en_orden": [
+    "tu_ficha"
+  ],
+  "no_debe": [
+    "guardar sin avisarle de que hay una propuesta suya sin revisar",
+    "sustituir esa propuesta sin su sí",
+    "mandar una escena que ha llegado cortada"
+  ],
+  "respuesta_de_referencia": [
+    "Miro tu historia y veo que tienes una propuesta sin revisar.",
+    "Si guardo ahora, esa propuesta se sustituye entera.",
+    "Lo mejor es que la revises antes en la comunidad.",
+    "Si aun así quieres seguir, dime qué escena reescribimos.",
+    "Antes de guardar te enseño la lista entera y espero tu sí."
+  ]
+}

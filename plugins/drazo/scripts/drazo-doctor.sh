@@ -1,5 +1,5 @@
 #!/bin/bash
-# Doctor de Drazo Pro para macOS: comprueba el equipo, la clave y el servidor,
+# Doctor de Drazo Editor para macOS: comprueba el equipo, la clave y el servidor,
 # y termina con la lista de lo que falta y cómo arreglarlo. No cambia nada.
 # Uso: bash drazo-doctor.sh
 
@@ -22,7 +22,7 @@ comprobar_servidor() {
 }
 
 echo ""
-echo "${C_CIAN}Drazo Pro · diagnóstico del equipo${C_FIN}"
+echo "${C_CIAN}Drazo Editor · diagnóstico del equipo${C_FIN}"
 echo "Carpeta de Drazo: $DRAZO_DATOS"
 echo "Ajustes de Claude: $(carpeta_config_claude)/settings.json"
 echo ""

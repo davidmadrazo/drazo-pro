@@ -1,8 +1,8 @@
 {
   "name": "drazo",
-  "displayName": "Drazo Pro",
-  "version": "0.7.0",
-  "description": "Editor de vídeo Drazo Pro para Claude Code: la skill que arranca la edición y la conexión con el servidor de Drazo usando tu clave de licencia.",
+  "displayName": "Drazo Editor",
+  "version": "0.40.4",
+  "description": "Drazo Editor, el editor de vídeo para Claude Code: la skill que arranca la edición y la conexión con el servidor de Drazo usando tu clave de licencia.",
   "author": {
     "name": "ProfimaxIA",
     "email": "davidmadrazo@profimaxia.com",
@@ -15,13 +15,26 @@
     "licencia": {
       "type": "string",
       "title": "Clave de licencia de Drazo",
-      "description": "La clave de tu suscripción a Drazo Pro. Empieza por drz_, o por drzc_ si es una cuenta con varias marcas. Te la enviamos al darte de alta.",
+      "description": "La clave de tu suscripción a Drazo Editor. Empieza por drz_, o por drzc_ si es una cuenta con varias marcas. Te la enviamos al darte de alta.",
       "required": true
     },
     "instalacion": {
       "type": "string",
       "title": "Identificador de esta instalación",
       "description": "Identificador de esta instalación de Drazo: lo pone el instalador, no lo cambies.",
+      "required": false
+    },
+    "conector": {
+      "type": "string",
+      "title": "Dirección del conector de Hazlo Viral",
+      "description": "Déjala como está: https://hazloviral.profimaxia.com/claude. No la cambies salvo que te lo pidamos.",
+      "default": "https://hazloviral.profimaxia.com/claude",
+      "required": false
+    },
+    "sistema": {
+      "type": "string",
+      "title": "Sistema de este ordenador",
+      "description": "mac o windows: lo pone el instalador, no lo cambies.",
       "required": false
     }
   }

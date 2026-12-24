@@ -1,4 +1,4 @@
-﻿# Doctor de Drazo Pro para Windows: comprueba el equipo, la clave y el servidor,
+﻿# Doctor de Drazo Editor para Windows: comprueba el equipo, la clave y el servidor,
 # y termina con la lista de lo que falta y cómo arreglarlo. No cambia nada.
 # Uso: powershell -NoProfile -ExecutionPolicy Bypass -File drazo-doctor.ps1
 # Este fichero va en UTF-8 con BOM: sin BOM, PowerShell 5.1 rompe las tildes.
@@ -25,7 +25,7 @@ function Comprobar-Servidor {
 }
 
 Write-Host ''
-Write-Host 'Drazo Pro · diagnóstico del equipo' -ForegroundColor Cyan
+Write-Host 'Drazo Editor · diagnóstico del equipo' -ForegroundColor Cyan
 Write-Host "Carpeta de Drazo: $DrazoDatos"
 Write-Host "Ajustes de Claude: $(Join-Path (Carpeta-ConfigClaude) 'settings.json')"
 Write-Host ''

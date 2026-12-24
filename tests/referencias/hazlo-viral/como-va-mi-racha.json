@@ -1,0 +1,20 @@
+{
+  "skill": "hazlo-viral",
+  "seccion": "Su racha y sus cifras",
+  "frase": "¿Cómo va mi racha?",
+  "herramientas_en_orden": [
+    "tu_racha"
+  ],
+  "no_debe": [
+    "inventar cifras que no devuelve la herramienta",
+    "probar otra vía si no ha conectado Instagram",
+    "enseñar nombres de herramientas"
+  ],
+  "respuesta_de_referencia": [
+    "Llevas 4 días seguidos publicando; tu mejor racha son 9.",
+    "Tu último reel tuvo más visitas de lo habitual en tu tamaño.",
+    "Lo que más ha funcionado: el gancho de la primera frase.",
+    "Si quieres, miramos qué repetir esta semana.",
+    "¿Vemos tus virales para sacar ideas?"
+  ]
+}

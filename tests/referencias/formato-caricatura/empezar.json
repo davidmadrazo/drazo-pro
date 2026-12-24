@@ -1,0 +1,21 @@
+{
+  "skill": "formato-caricatura",
+  "seccion": "1. Empieza",
+  "frase": "Hazme un vídeo con mi caricatura.",
+  "herramientas_en_orden": [
+    "drazo_estado",
+    "drazo_empezar"
+  ],
+  "no_debe": [
+    "empezar sin llamar antes al estado del usuario",
+    "pedirle que grabe vídeo en vez de solo el audio",
+    "gastar su plan de vídeos"
+  ],
+  "respuesta_de_referencia": [
+    "Primero miro que tu Drazo esté listo.",
+    "Abro un reel sin grabarte con tu caricatura.",
+    "Tú solo grabas el audio de tu guion con el móvil.",
+    "Es gratis y no cuenta en tu plan de vídeos.",
+    "Antes de darlo por bueno te enseño el reel."
+  ]
+}

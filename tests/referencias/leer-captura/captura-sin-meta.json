@@ -1,0 +1,21 @@
+{
+  "skill": "leer-captura",
+  "seccion": "Mirar si ya tiene Instagram conectado",
+  "frase": "Lee esta captura de mis cifras.",
+  "herramientas_en_orden": [
+    "tu_racha",
+    "guardar_cifras"
+  ],
+  "no_debe": [
+    "adivinar una cifra que no se lee con claridad",
+    "guardar sin su sí a la tabla",
+    "preguntar por varias cuentas"
+  ],
+  "respuesta_de_referencia": [
+    "Miro primero si tienes Instagram conectado: no lo tienes, así que seguimos con la captura.",
+    "Te saco lo que se ve de cada vídeo y de tu cuenta.",
+    "Te enseño una tabla con lo dudoso marcado.",
+    "Me dices la fecha de la captura y a qué vídeo es cada fila.",
+    "Con tu sí a la tabla, la guardo."
+  ]
+}

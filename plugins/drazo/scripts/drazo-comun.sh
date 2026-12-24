@@ -1,4 +1,4 @@
-# Comprobaciones de Drazo Pro en macOS, compartidas por el instalador y el doctor.
+# Comprobaciones de Drazo Editor en macOS, compartidas por el instalador y el doctor.
 # Se carga con: . "<carpeta>/drazo-comun.sh"
 # Compatible con el bash 3.2 de macOS: sin arrays asociativos ni ${var,,}.
 # Sin Homebrew ni sudo: todo lo que instala Drazo va en su carpeta (~/.local/share/drazo).

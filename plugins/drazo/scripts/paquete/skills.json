@@ -1,0 +1,244 @@
+{
+  "nota": "Única fuente de lo que el miembro ve de cada skill. paquete.json se genera de aquí y del registro de cambios: node scripts/paquete/generar.mjs. Grupos: escribir, editar, investigar, vender.",
+  "skills": {
+    "guion-de-reel": {
+      "nombre": "Guion de reel",
+      "para": "Tu Claude te escribe el guion de un reel con el método de Hazlo Viral y lo guarda en tus vídeos propuestos.",
+      "grupo": "escribir",
+      "prueba": "Escríbeme el guion de mi vídeo de hoy."
+    },
+    "ganchos": {
+      "nombre": "Ganchos",
+      "para": "Ganchos para tu próximo vídeo, con ejemplos reales de tu nicho, y tu Claude te dice qué mejorar en los que ya tienes.",
+      "grupo": "escribir",
+      "prueba": "Dame 5 ganchos para mi próximo vídeo."
+    },
+    "revisa-mi-guion": {
+      "nombre": "Revisa mi guion",
+      "para": "Revisa tu guion, le quita el tono de IA y lo deja en tu voz, con lo que ha cambiado a la vista.",
+      "grupo": "escribir",
+      "prueba": "Revisa mi guion."
+    },
+    "multiplica-tu-guion": {
+      "nombre": "Multiplica tu guion",
+      "para": "Saca de un guion tuyo otros guiones con otro ángulo, un carrusel o unas historias.",
+      "grupo": "escribir",
+      "prueba": "Saca más piezas de este guion."
+    },
+    "drazo": {
+      "nombre": "Drazo",
+      "para": "Edita tus vídeos con el método de Drazo: cortes, subtítulos con tu estilo, sonido y render.",
+      "grupo": "editar",
+      "prueba": "Edítame el reel."
+    },
+    "clon": {
+      "nombre": "Tu clon",
+      "para": "Vídeos contigo hablando a cámara con tu clon, sin grabarte. Usa tu cuenta de HeyGen, que se paga aparte.",
+      "grupo": "editar",
+      "prueba": "Hazlo con mi clon."
+    },
+    "voz-clonada": {
+      "nombre": "Tu voz clonada",
+      "para": "Un audio de tu guion con tu voz clonada, sin tener que grabarlo. Usa tu cuenta de ElevenLabs, que se paga aparte.",
+      "grupo": "editar",
+      "prueba": "Hazme el audio con mi voz clonada.",
+      "tipo_de_opcional": "video",
+      "servicio": "ElevenLabs, con tu propia cuenta",
+      "coste": "Plan Starter de ElevenLabs, 6 $ al mes, con la clonación y 30.000 créditos. Cada audio gasta créditos según sus caracteres.",
+      "coste_revisado_el": "2026-12-22"
+    },
+    "foto-pro": {
+      "nombre": "Tu foto profesional",
+      "para": "Fotos tuyas de estudio a partir de unas del móvil. Usa tu cuenta de Higgsfield, que se paga aparte.",
+      "grupo": "editar",
+      "prueba": "Hazme fotos profesionales para mi perfil.",
+      "tipo_de_opcional": "foto",
+      "servicio": "Higgsfield, con tu propia cuenta",
+      "coste": "Plan Starter de Higgsfield, 19 $ al mes sin impuestos (precio de EE. UU.), con 270 créditos. Cada foto gasta créditos.",
+      "coste_revisado_el": "2026-12-23"
+    },
+    "tu-estrategia": {
+      "nombre": "Tu estrategia",
+      "para": "Decide de qué hablas con tu marca y tus cifras, mira qué funciona en tu nicho y deja escrito cómo hablas.",
+      "grupo": "escribir",
+      "prueba": "Hazme mi estrategia de contenido."
+    },
+    "pon-a-prueba-tu-idea": {
+      "nombre": "Pon a prueba tu idea",
+      "para": "Antes de grabar, tu Claude discute tu idea de vídeo o de serie y te dice si grabarla, cambiarla o dejarla.",
+      "grupo": "escribir",
+      "prueba": "Pon a prueba esta idea antes de grabarla."
+    },
+    "hazlo-viral": {
+      "nombre": "Hazlo Viral",
+      "para": "Tu ruta, tu racha, tu semana y el método para escribir ideas, ganchos y guiones con tu Claude.",
+      "grupo": "investigar",
+      "prueba": "¿Qué me toca hoy en Hazlo Viral?"
+    },
+    "tus-dias": {
+      "nombre": "Tus días",
+      "para": "Pone fecha a tus vídeos propuestos y reparte tu calendario día a día.",
+      "grupo": "escribir",
+      "prueba": "Ponle día a mis guiones."
+    },
+    "historias-por-dias": {
+      "nombre": "Historias por días",
+      "para": "Te escribe las historias del día de tu ciclo, también el día en que pides tu palabra.",
+      "grupo": "escribir",
+      "prueba": "Escríbeme las historias de hoy de mi ciclo."
+    },
+    "ayuda-entrevista": {
+      "nombre": "Ayuda con tu entrevista",
+      "para": "Tu Claude te hace las preguntas de la entrevista de tu negocio por tramos, te propone respuestas y avisa de las flojas.",
+      "grupo": "escribir",
+      "prueba": "Ayúdame con la entrevista de mi negocio."
+    },
+    "tu-historia": {
+      "nombre": "Tu historia en escenas",
+      "para": "Sacas hasta diez escenas verdaderas de tu historia y, con tu sí, se guardan en tu ficha.",
+      "grupo": "escribir",
+      "prueba": "Ayúdame a contar mi historia en escenas."
+    },
+    "hazlo-todo-por-mi": {
+      "nombre": "Hazlo todo por mí",
+      "para": "Tu Claude te lleva paso a paso por tu estrategia, tu voz, tu identidad visual y tu perfil, con tu sí en cada uno.",
+      "grupo": "escribir",
+      "prueba": "Hazlo todo por mí."
+    },
+    "ideas-de-comentarios": {
+      "nombre": "Ideas de tus comentarios",
+      "para": "Lee los comentarios de tus vídeos de los últimos 7 días, saca lo que se repite y lo convierte en ideas para grabar.",
+      "grupo": "investigar",
+      "prueba": "Sácame ideas de mis comentarios."
+    },
+    "leer-captura": {
+      "nombre": "Leer tus cifras de una captura",
+      "para": "Si no conectas Instagram, tu Claude lee la captura de tus estadísticas, te enseña los números y guarda los que confirmas.",
+      "grupo": "investigar",
+      "prueba": "Lee esta captura de mis cifras."
+    },
+    "rutinas": {
+      "nombre": "Rutinas solas",
+      "para": "Que tu Claude trabaje solo: te deja el radar de tu nicho, las ideas de tus comentarios y tus próximos días a la hora que elijas.",
+      "grupo": "investigar",
+      "prueba": "Prográmame las rutinas de Hazlo Viral."
+    },
+    "experto-de-ventas": {
+      "nombre": "Experto de ventas",
+      "para": "Tu Claude te dice qué contestar a un cliente, ensaya contigo la venta y ve dónde se te escapan.",
+      "grupo": "vender",
+      "prueba": "¿Qué le contesto a este cliente que me ha escrito?"
+    },
+    "tu-oferta": {
+      "nombre": "Tu oferta",
+      "para": "Tu Claude escribe contigo qué vendes, a quién y por cuánto, listo para que lo pegues en Tu oferta.",
+      "grupo": "vender",
+      "prueba": "Ayúdame a escribir mi oferta."
+    },
+    "tu-regalo": {
+      "nombre": "Tu regalo",
+      "para": "Tu Claude crea contigo el regalo para quien comenta tu palabra y el mensaje que lo entrega.",
+      "grupo": "vender",
+      "prueba": "¿Qué regalo doy a quien comenta mi palabra?"
+    },
+    "tu-lanzamiento": {
+      "nombre": "Tu lanzamiento",
+      "para": "Tu Claude prepara tu lanzamiento por fechas reales, con los textos de cada día.",
+      "grupo": "vender",
+      "prueba": "Prepárame el lanzamiento de mi oferta."
+    },
+    "tu-pagina": {
+      "nombre": "Tu página de venta",
+      "para": "Tu Claude te escribe la página de venta de tu oferta en el estilo que elijas y la deja en una carpeta de tu ordenador, lista para que la publiques tú.",
+      "grupo": "vender",
+      "prueba": "Hazme la página de venta de mi oferta."
+    },
+    "video-de-venta": {
+      "nombre": "El vídeo de tu página",
+      "para": "Tu Claude te escribe el guion del vídeo de venta de tu página y el plan de tomas; lo grabas tú y Drazo lo monta.",
+      "grupo": "vender",
+      "prueba": "Hazme el vídeo de venta de mi página."
+    },
+    "producto-propio": {
+      "nombre": "Tu producto propio",
+      "para": "Tu Claude te ayuda a ordenar la escalera de tus productos, preparar tu hoja de ruta y validarlo antes de hacerlo.",
+      "grupo": "vender",
+      "prueba": "Quiero sacar mi producto propio."
+    },
+    "formato-tu-mini": {
+      "nombre": "Formato Tu mini",
+      "para": "Un reel sin grabarte con tu mini, un muñeco de vóxeles que se parece a ti y habla con tu voz desde su mesa.",
+      "grupo": "editar",
+      "prueba": "Hazme un vídeo con mi mini."
+    },
+    "formato-caricatura": {
+      "nombre": "Formato caricatura",
+      "para": "Un reel sin grabarte con tu caricatura dibujada desde tu foto: rutinas por días, «¿es normal?» con su dato y pasos con checks.",
+      "grupo": "editar",
+      "prueba": "Hazme un vídeo con mi caricatura."
+    },
+    "formato-pizarra": {
+      "nombre": "Formato pizarra",
+      "para": "Un reel sin grabarte en el que tú, en 3D, charlas con tu IA y ella te lo explica en una pizarra que se rellena sola.",
+      "grupo": "editar",
+      "prueba": "Explícamelo como si tuviera cinco años."
+    },
+    "formato-avatar": {
+      "nombre": "Formato avatar y trazo",
+      "para": "Un reel sin grabarte que explica una herramienta como un esquema de pizarra, con tu avatar dibujado de busto abajo.",
+      "grupo": "editar",
+      "prueba": "Hazme un reel de avatar y trazo."
+    },
+    "formato-siluetas": {
+      "nombre": "Formato siluetas al atardecer",
+      "para": "Un reel sin grabarte que cuenta un dato curioso con siluetas y cielos de atardecer, con solo tu voz.",
+      "grupo": "editar",
+      "prueba": "Cuéntalo con siluetas."
+    },
+    "formato-mundo-dibujado": {
+      "nombre": "Formato mundo dibujado",
+      "para": "Un reel sin grabarte con personajes de línea en escenarios 3D pintados que cuentan una historia de tu nicho.",
+      "grupo": "editar",
+      "prueba": "Hazme un reel de dibujitos."
+    },
+    "formato-fichas": {
+      "nombre": "Formato fichas de apps",
+      "para": "Un reel sin grabarte con una lista de apps o herramientas de tu nicho, una ficha por app y una serie por partes.",
+      "grupo": "editar",
+      "prueba": "Enséñame la muestra de las fichas."
+    },
+    "formato-carton": {
+      "nombre": "Formato mundo de cartón y papel",
+      "para": "Un reel sin grabarte que cuenta un truco en pasos con personajes de cartón y papel en 3D.",
+      "grupo": "editar",
+      "prueba": "Hazme un reel en el mundo de cartón y papel."
+    },
+    "formato-por-dentro": {
+      "nombre": "Formato por dentro",
+      "para": "Un explicador sin grabarte con tu voz: una persona dibujada y, con una lupa, el corte por dentro de lo que explicas.",
+      "grupo": "editar",
+      "prueba": "Hazme un explicador sin grabarme."
+    },
+    "formato-maniqui": {
+      "nombre": "Formato maniquí",
+      "para": "Un reel sin grabarte con figuras de arcilla sin cara que explican tu idea, con planos macro de dentro del cuerpo.",
+      "grupo": "editar",
+      "prueba": "Hazme un vídeo del maniquí."
+    },
+    "formato-tu-decides": {
+      "nombre": "Formato Tú decides",
+      "para": "Un reel sin grabarte con una historia en 3D de tu oficio: un lío, un reloj que cuenta y dos salidas, A o B, para que la gente conteste.",
+      "grupo": "editar",
+      "prueba": "Hazme uno de tú decides sobre mi oficio."
+    }
+  },
+  "usos": [
+    "¿Qué me toca hoy en Hazlo Viral?",
+    "Escríbeme el guion de mi vídeo de hoy.",
+    "Dame 5 ganchos para mi próximo vídeo.",
+    "Busca los virales de esta semana en mi nicho.",
+    "Prepárame la semana que viene.",
+    "¿Cómo va mi racha?",
+    "Hazme un carrusel con mi último vídeo."
+  ]
+}

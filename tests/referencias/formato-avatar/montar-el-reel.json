@@ -1,0 +1,18 @@
+{
+  "skill": "formato-avatar",
+  "seccion": "4. El reel",
+  "frase": "Como el del cable rojo que conecta las apps.",
+  "herramientas_en_orden": [],
+  "no_debe": [
+    "poner el logo de una herramienta que no es suya",
+    "decir una cifra que no sale en el audio",
+    "renderizar sin mirar un fotograma de cada plano"
+  ],
+  "respuesta_de_referencia": [
+    "Un plano por idea, de tres a cinco segundos.",
+    "Cada pieza entra en la palabra que la nombra.",
+    "Las herramientas van escritas, con un icono genérico.",
+    "Miro un fotograma de cada plano antes de renderizar.",
+    "Después te enseño el reel y lo que puedes cambiar."
+  ]
+}

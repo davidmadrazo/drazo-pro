@@ -1,0 +1,18 @@
+{
+  "skill": "hazlo-viral",
+  "seccion": "Actualizar el paquete",
+  "frase": "Actualiza el paquete de Hazlo Viral a la última versión.",
+  "herramientas_en_orden": [],
+  "no_debe": [
+    "pedir su licencia",
+    "borrar nada de su carpeta",
+    "decir que ya está aplicado antes de reabrir la app"
+  ],
+  "respuesta_de_referencia": [
+    "Lo actualizo ahora.",
+    "Ya está descargada la versión nueva.",
+    "Cierra la app de Claude del todo (Cmd+Q en Mac) y vuelve a abrirla.",
+    "Hasta entonces sigue la versión de antes.",
+    "Tu licencia se queda como está."
+  ]
+}
