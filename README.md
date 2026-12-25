@@ -45,7 +45,7 @@ Escríbeselo con tus palabras; estos son ejemplos:
 | «Hazme 3 variantes para reels de prueba» (o «prueba otro gancho», «otra primera frase», «una versión más corta») | Otros arranques del mismo vídeo, en `videos/<vídeo>-prueba-A.mp4`, `-B`… | No |
 | «¿Cuántos vídeos me quedan?» | Lo que llevas del mes y lo que incluye cada vídeo | — |
 
-Si quieres cambiar un vídeo que no es el último, dile cuál.
+Si quieres cambiar un vídeo que no es el último, dile cuál. Cada vídeo admite cambios durante 14 días desde que se empieza; después se sigue como vídeo nuevo.
 
 ### Vídeos con tu clon (opcional)
 

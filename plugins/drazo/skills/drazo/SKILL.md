@@ -42,7 +42,7 @@ Con «hola drazo», «empezar con drazo» o «configura mi marca» (si tienes la
 
 - «Edítame el vídeo», con los brutos en esta carpeta y el guion pegado: un vídeo nuevo.
 - «Edítame esta historia»: una historia de Instagram, gratis y sin contar en su plan.
-- «Cámbiale…» (un texto, un color, quitar o acortar una parte, la música): un cambio del último vídeo.
+- «Cámbiale…» (un texto, un color, quitar o acortar una parte, la música): un cambio del último vídeo, hasta 14 días después de empezarlo.
 - «Hazme 3 variantes para reels de prueba»: otros arranques del mismo vídeo para probar cuál funciona.
 - «¿Cuántos vídeos me quedan?»: lo que lleva del mes y lo que incluye cada vídeo.
 
@@ -160,7 +160,7 @@ Es el mismo vídeo: se trabaja en su proyecto (`proyectos/<video>/`, con su `pro
 | Variantes, otros arranques, «reels de prueba» | Variantes | `drazo_guia` con la fase `variantes` y `drazo_variantes`, una sola llamada para todas; salen como `videos/<video>-prueba-A.mp4`, `-B`… |
 | Un vídeo con brutos nuevos | Vídeo nuevo | `drazo_empezar` con su `formato`: un reel cuenta en su plan del mes; una historia, no |
 
-Ni los cambios ni las variantes cuentan como vídeos nuevos. Cada vídeo incluye dos cambios grandes, cuatro revisiones de Drazo y dos tandas de variantes; los cambios pequeños no tienen límite (los números de su plan, en `drazo_estado`). Si el número de vídeos del mes viene como un texto (modo cliente), enséñalo tal cual. Si Drazo dice que algo se ha agotado, cuéntaselo con esas palabras y ofrécele lo que sí puede: un cambio pequeño, o empezar el vídeo de nuevo (cuenta como otro vídeo de su plan). Si el proyecto ya está cerrado (Drazo lo dice), empieza uno nuevo con `drazo_empezar`.
+Ni los cambios ni las variantes cuentan como vídeos nuevos. Cada vídeo incluye dos cambios grandes, cuatro revisiones de Drazo y dos tandas de variantes; los cambios pequeños no se cuentan (los números de su plan, en `drazo_estado`). Un vídeo admite cambios durante 14 días desde que se empieza; pasados, se sigue como vídeo nuevo, y un reel nuevo cuenta en su plan. Si pide un cambio de uno más antiguo, díselo así antes de empezar nada. Si el número de vídeos del mes viene como un texto (modo cliente), enséñalo tal cual. Si Drazo dice que algo se ha agotado, cuéntaselo con esas palabras y ofrécele lo que sí puede: un cambio pequeño, o empezar el vídeo de nuevo (cuenta como otro vídeo de su plan). Si el proyecto ya está cerrado (Drazo lo dice), empieza uno nuevo con `drazo_empezar`.
 
 Si pregunta cuántos vídeos le quedan o qué incluye su plan, llama a `drazo_estado` (con `marca_slug` si es una cuenta) y díselo en dos líneas.
 
