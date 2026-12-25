@@ -112,7 +112,7 @@ Esta skill usa solo el conector de Hazlo Viral. Si ves además las herramientas 
 
 ## Si no hay conexión
 
-La primera vez, Claude Code pide entrar con la cuenta de Hazlo Viral: es normal, se acepta una vez. Si no ves las herramientas de Hazlo Viral, o responden con un error de conexión, no montes nada por tu cuenta ni inventes datos: dile en una línea que Hazlo Viral no está disponible ahora y que puede probar más tarde, o conectarlo desde `/mcp`. El editor de vídeo sigue funcionando igual. Si el aviso es que la sesión ha caducado, que vuelva a entrar con su cuenta.
+Hay que entrar una vez con la cuenta de Hazlo Viral y eso no pasa solo. Si no ves las herramientas de Hazlo Viral, dile en una línea que le falta entrar: que escriba `/mcp`, elija «plugin:drazo:hazlo-viral» y entre con su cuenta. Si dice que `/mcp` no le abre nada, ejecuta tú `claude mcp login plugin:drazo:hazlo-viral`, que le abre el navegador; después, conversación nueva. Lo mismo si el aviso es que la sesión ha caducado. Si las herramientas están y responden con un error de conexión, dile que Hazlo Viral no está disponible ahora y que pruebe más tarde. En los dos casos no inventes datos; el editor de vídeo sigue funcionando igual.
 
 ## Actualizar el paquete
 
