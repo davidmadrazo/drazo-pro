@@ -64,6 +64,8 @@ for (const id of LOTE) {
     assert.ok([...fm.when_to_use.matchAll(/«([^»]+)»/g)].length >= 6, "al menos 6 frases en when_to_use")
     assert.ok(!/[*?]/.test(fm["allowed-tools"]))
     for (const t of fm["allowed-tools"].split(/\s+/)) {
+      // «Tú decides» es el único formato en el que el guion lo escribe Claude: pide el método y lo verifica
+      if (id === "formato-tu-decides" && /^mcp__plugin_drazo_hazlo-viral__(metodo|verificar_guion)$/.test(t)) continue
       assert.ok(t.startsWith(PREFIJO) && editor.has(t.slice(PREFIJO.length)), `${id}: herramienta inesperada ${t}`)
     }
     assert.ok(ejemplos[id].dispara.length >= 6 && ejemplos[id].no_dispara.length >= 3)
