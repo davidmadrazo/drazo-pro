@@ -42,6 +42,8 @@ SHA256_FFPROBE_X86_64_RESERVA="24a9c968cd4da72d99c7245e914b921815835eb6dff01d998
 LISTA_FUENTES="$DRAZO_SCRIPTS/fuentes.txt"
 CARPETA_FUENTES="$HOME/Library/Fonts"
 VERSION_TESSERACT="0.2.0"
+# La misma que fijan los motores (hf.mjs): el navegador y las skills de HyperFrames se bajan de esta versión.
+VERSION_HYPERFRAMES="0.8.145"
 SHA256_TESSERACT_ARM64="c5a0ab2d7840a3bfee60270d8f9b365f4e5ce8833142bbf9a42beea3d5419ca0"
 SHA256_TESSERACT_X86_64="15d33a41a90d62d5bcaffcab0410c732fbd77ee029a8d31e2541012e27a46a8b"
 TSRCT_RUTA="$HOME/Library/Application Support/Tesseract/bin/tsrct"
@@ -414,14 +416,14 @@ comprobar_chrome() {
 
 comprobar_navegador() {
     local exe; exe="$(ruta_navegador_hf)"
-    if [ -z "$exe" ]; then resultado navegador "Navegador de HyperFrames" falta "no está" "npx hyperframes browser ensure"; return; fi
+    if [ -z "$exe" ]; then resultado navegador "Navegador de HyperFrames" falta "no está" "npx hyperframes@$VERSION_HYPERFRAMES browser ensure"; return; fi
     resultado navegador "Navegador de HyperFrames" ok "chrome-headless-shell $(leer_version "${exe#"$HOME"}")"
 }
 
 comprobar_skills() {
     local nombre="Skills públicas de HyperFrames" dir n
     dir="$(carpeta_config_claude)/skills"
-    if [ ! -f "$dir/hyperframes/SKILL.md" ]; then resultado skills "$nombre" falta "no están en $dir" "npx skills add heygen-com/hyperframes -g -a claude-code"; return; fi
+    if [ ! -f "$dir/hyperframes/SKILL.md" ]; then resultado skills "$nombre" falta "no están en $dir" "npx skills add https://github.com/heygen-com/hyperframes/tree/v$VERSION_HYPERFRAMES/skills -g -a claude-code"; return; fi
     n="$(ls -d "$dir"/hyperframes* 2>/dev/null | wc -l | tr -d ' ')"
     resultado skills "$nombre" ok "$n skills hyperframes* en $dir"
 }

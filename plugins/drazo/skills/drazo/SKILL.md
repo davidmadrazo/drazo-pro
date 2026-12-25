@@ -360,7 +360,7 @@ Cuando el usuario diga que tiene un encargo de la comunidad, o cuando algo te av
 | Tesseract, si está instalado | `%LOCALAPPDATA%\Tesseract\bin\tsrct.cmd` | `~/Library/Application Support/Tesseract/bin/tsrct` |
 | Fuentes Anton, Caveat, Poppins, Inter y JetBrains Mono | `%LOCALAPPDATA%\Microsoft\Windows\Fonts` | `~/Library/Fonts` |
 
-Caveat, Inter y JetBrains Mono son fuentes variables (el grosor se elige con su eje `wght`). HyperFrames se usa con `npx hyperframes` y ya tiene su navegador preparado. En Mac, Node, ffmpeg y uv de Drazo están en `~/.local/share/drazo`. Usa siempre el Python de Drazo para los scripts de Drazo, con las rutas entre comillas.
+Caveat, Inter y JetBrains Mono son fuentes variables (el grosor se elige con su eje `wght`). HyperFrames se usa con `npx hyperframes@0.8.145` (la versión de los motores) y ya tiene su navegador preparado. En Mac, Node, ffmpeg y uv de Drazo están en `~/.local/share/drazo`. Usa siempre el Python de Drazo para los scripts de Drazo, con las rutas entre comillas.
 
 ## Si algo falla
 

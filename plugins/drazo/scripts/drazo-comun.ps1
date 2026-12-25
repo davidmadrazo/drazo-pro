@@ -12,6 +12,8 @@ $AjustesScript    = Join-Path $DrazoScripts 'ajustes-claude.mjs'
 $ListaFuentes     = Join-Path $DrazoScripts 'fuentes.txt'
 $CarpetaFuentes   = Join-Path $env:LOCALAPPDATA 'Microsoft\Windows\Fonts'
 $VersionTesseract = '0.2.0'
+# La misma que fijan los motores (hf.mjs): el navegador y las skills de HyperFrames se bajan de esta version.
+$VersionHyperframes = '0.8.145'
 $Sha256Tesseract  = '35822d306209476d5c80ac3fafed6be6110afd70840f6c7179e5a35caf57b988'
 $TsrctRuta        = Join-Path $env:LOCALAPPDATA 'Tesseract\bin\tsrct.cmd'
 $SkillsTesseract  = @('tesseract-video', 'tesseract-motion')
@@ -372,14 +374,14 @@ function Comprobar-Chrome {
 function Comprobar-NavegadorHF {
     $nombre = 'Navegador de HyperFrames'
     $exe = Ruta-NavegadorHyperFrames
-    if (-not $exe) { return Nuevo-Resultado 'navegador' $nombre 'falta' 'no está' 'npx hyperframes browser ensure' }
+    if (-not $exe) { return Nuevo-Resultado 'navegador' $nombre 'falta' 'no está' "npx hyperframes@$VersionHyperframes browser ensure" }
     Nuevo-Resultado 'navegador' $nombre 'ok' ("chrome-headless-shell " + (Leer-Version $exe))
 }
 
 function Comprobar-SkillsHF {
     $nombre = 'Skills públicas de HyperFrames'
     $dir = Join-Path (Carpeta-ConfigClaude) 'skills'
-    if (-not (Test-Path -LiteralPath (Join-Path $dir 'hyperframes\SKILL.md'))) { return Nuevo-Resultado 'skills' $nombre 'falta' "no están en $dir" 'npx skills add heygen-com/hyperframes -g -a claude-code' }
+    if (-not (Test-Path -LiteralPath (Join-Path $dir 'hyperframes\SKILL.md'))) { return Nuevo-Resultado 'skills' $nombre 'falta' "no están en $dir" "npx skills add https://github.com/heygen-com/hyperframes/tree/v$VersionHyperframes/skills -g -a claude-code" }
     $n = @(Get-ChildItem -LiteralPath $dir -Directory -Filter 'hyperframes*').Count
     Nuevo-Resultado 'skills' $nombre 'ok' "$n skills hyperframes* en $dir"
 }
