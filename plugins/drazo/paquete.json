@@ -1,11 +1,13 @@
 {
   "esquema": 1,
   "nombre": "Drazo Editor",
-  "version": "0.40.4",
-  "publicado_el": "2026-12-23",
+  "version": "0.41.0",
+  "publicado_el": "2026-12-25",
   "novedades": [
-    "Más música con ritmo para tus vídeos: enérgica, con groove, electrónica y de humor.",
-    "Si eliges una hecha con IA, tu Claude te dice qué etiqueta marcar al publicar."
+    "Si te falta entrar en Hazlo Viral, tu Claude te lo dice y te explica cómo.",
+    "Quien revisa tu vídeo ahora lo mira: los fotogramas, los golpes y los detalles.",
+    "Los carruseles y «Tú decides» se escriben con el método y se comprueban antes de enseñártelos.",
+    "Un vídeo admite cambios durante 14 días; después se empieza como vídeo nuevo."
   ],
   "skills": [
     {

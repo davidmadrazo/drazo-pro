@@ -2,6 +2,15 @@
 
 Una entrada por versión, la última arriba. Las líneas con `- ` son para el miembro: español llano, de 100 caracteres como mucho, sin nombres de herramientas ni de ficheros. Lo interno va después de `Equipo:`. Lo lee `scripts/paquete/generar.mjs` y lo exige el revisor.
 
+## 0.41.0 · 2026-12-25
+
+- Si te falta entrar en Hazlo Viral, tu Claude te lo dice y te explica cómo.
+- Quien revisa tu vídeo ahora lo mira: los fotogramas, los golpes y los detalles.
+- Los carruseles y «Tú decides» se escriben con el método y se comprueban antes de enseñártelos.
+- Un vídeo admite cambios durante 14 días; después se empieza como vídeo nuevo.
+
+Equipo: sale del repaso del 24-dic. El conector va dentro del plugin, pero cada miembro entra con /mcp y el aviso de arranque mandaba callarse: ahora se dice una vez (marca aviso-entrar-hazlo-viral en la carpeta de Drazo). El revisor recibe en la petición el apartado imagenes y las abre él; no van a Drazo. El instalador y el doctor bajan el navegador y las skills de HyperFrames de la 0.8.145, la de los motores. Los 14 días ya eran el plazo del servidor: la skill decía «sin límite».
+
 ## 0.40.4 · 2026-12-23
 
 - Más música con ritmo para tus vídeos: enérgica, con groove, electrónica y de humor.
