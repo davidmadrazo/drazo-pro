@@ -25,6 +25,13 @@ apartado 6.2, «Su caricatura».
 
 ## 1. Empieza
 
+Si no hay `marca/personajes/`, mira antes de nada si su ordenador puede dibujar la caricatura: pide un Mac con chip M
+y 24 GB de memoria (con 16 GB va, pero muy lento) o una tarjeta NVIDIA de 12 GB, y unos 16 GB de disco. Míralo tú (en
+Mac, `sysctl -n machdep.cpu.brand_string hw.memsize` y `df -h ~`; en Windows, `nvidia-smi` y el espacio libre del
+disco). Si no llega, díselo antes de pedirle el guion o la voz: la trae él dibujada con su propia herramienta de
+imagen (un PNG por pose), o elige su avatar (`formato-avatar`) o su mini (`formato-tu-mini`), que también se le
+parecen. Si lo descubre con la voz ya grabada, habrá perdido el rato.
+
 1. Llama a `drazo_estado` (licencia, onboarding y marca). Si trae `antes_de_nada`, eso primero.
 2. Llama a `drazo_empezar` con `formato` «sin_grabar» y sigue su plan para la voz y las reglas. El plano a plano de este
    formato es `plan.json`, no `reel.json`, y su caricatura no sale del motor `personaje`.
@@ -56,5 +63,5 @@ apartado 6.2, «Su caricatura».
 
 ## 4. Entrega
 
-Enséñale el vídeo y la portada, copia el vídeo a `videos/` y llama a `drazo_informe` con los pasos aplicados. Los
-cambios se hacen en `plan.json` y se vuelve a montar.
+Enséñale el vídeo con su portada y su pie de foto, deja los tres en `videos/` como dice su plan y llama a
+`drazo_informe` con los pasos aplicados. Los cambios se hacen en `plan.json` y se vuelve a montar.
