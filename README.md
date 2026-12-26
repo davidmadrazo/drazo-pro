@@ -24,7 +24,7 @@ Drazo Editor edita tus vídeos dentro de Claude, en tu propio ordenador. Le dice
 
 1. Abre una conversación nueva en la pestaña **Code**, en la misma carpeta donde instalaste Drazo.
 2. Entra en Hazlo Viral, una sola vez: escribe **/mcp**, elige **plugin:drazo:hazlo-viral** y entra con tu cuenta. No salta solo. Si /mcp no te abre nada, díselo a Claude.
-3. Escribe **«Hola Drazo»**. La primera vez te pedirá tu @ de Instagram y te hará unas preguntas, una a una, para aprender tu estilo (letra, colores, subtítulos, ritmo). Solo se hace una vez.
+3. Escribe **«Hola Drazo»**. Si vienes de Drazo Studio, ya tiene tu marca y te ofrece elegir tu estilo al empezar tu primer reel; si no, la primera vez te pedirá tu @ de Instagram y te hará unas preguntas, una a una, para aprenderlo (letra, colores, subtítulos, ritmo). Solo se hace una vez.
 4. Después, dile **«edítame el vídeo»** y si es para un **reel** o para una **historia** (si no lo dices, te lo pregunta). En los reels, **pega siempre el guion del vídeo: sale mejor.**
 5. Tus vídeos editados aparecen en la carpeta **videos** de esa carpeta.
 
@@ -74,7 +74,7 @@ No viene activada: pide a Claude «activa Tu foto profesional». Necesitas tu cu
 
 Con Hazlo Viral editas hasta tres vídeos nuevos al día y, aparte, hasta siete reels sin grabarte. Si tu plan es uno de los de antes, solo del editor, sigues con tus vídeos al mes. Cada vídeo incluye:
 
-- cambios pequeños sin límite;
+- cambios pequeños, los que quieras durante los 14 días siguientes a empezar cada vídeo;
 - dos cambios grandes;
 - cuatro revisiones de Drazo;
 - dos tandas de variantes para reels de prueba, de hasta 6 cada una.

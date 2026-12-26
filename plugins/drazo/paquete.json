@@ -2,12 +2,14 @@
   "esquema": 1,
   "nombre": "Drazo Editor",
   "version": "0.41.0",
-  "publicado_el": "2026-12-25",
+  "publicado_el": "2026-12-26",
   "novedades": [
     "Si te falta entrar en Hazlo Viral, tu Claude te lo dice y te explica cómo.",
     "Quien revisa tu vídeo ahora lo mira: los fotogramas, los golpes y los detalles.",
+    "Cada reel te llega con su portada y su pie de foto, listos para publicar.",
+    "Si vienes de Drazo Studio sin estilo elegido, se te ofrece elegirlo al empezar un reel.",
     "Los carruseles y «Tú decides» se escriben con el método y se comprueban antes de enseñártelos.",
-    "Un vídeo admite cambios durante 14 días; después se empieza como vídeo nuevo."
+    "Cambios pequeños, los que quieras durante los 14 días siguientes a empezar cada vídeo."
   ],
   "skills": [
     {

@@ -2,14 +2,16 @@
 
 Una entrada por versión, la última arriba. Las líneas con `- ` son para el miembro: español llano, de 100 caracteres como mucho, sin nombres de herramientas ni de ficheros. Lo interno va después de `Equipo:`. Lo lee `scripts/paquete/generar.mjs` y lo exige el revisor.
 
-## 0.41.0 · 2026-12-25
+## 0.41.0 · 2026-12-26
 
 - Si te falta entrar en Hazlo Viral, tu Claude te lo dice y te explica cómo.
 - Quien revisa tu vídeo ahora lo mira: los fotogramas, los golpes y los detalles.
+- Cada reel te llega con su portada y su pie de foto, listos para publicar.
+- Si vienes de Drazo Studio sin estilo elegido, se te ofrece elegirlo al empezar un reel.
 - Los carruseles y «Tú decides» se escriben con el método y se comprueban antes de enseñártelos.
-- Un vídeo admite cambios durante 14 días; después se empieza como vídeo nuevo.
+- Cambios pequeños, los que quieras durante los 14 días siguientes a empezar cada vídeo.
 
-Equipo: sale del repaso del 24-dic. El conector va dentro del plugin, pero cada miembro entra con /mcp y el aviso de arranque mandaba callarse: ahora se dice una vez (marca aviso-entrar-hazlo-viral en la carpeta de Drazo). El revisor recibe en la petición el apartado imagenes y las abre él; no van a Drazo. El instalador y el doctor bajan el navegador y las skills de HyperFrames de la 0.8.145, la de los motores. Los 14 días ya eran el plazo del servidor: la skill decía «sin límite».
+Equipo: sale del repaso del 24-dic. El conector va dentro del plugin, pero cada miembro entra con /mcp y el aviso de arranque mandaba callarse: ahora se dice una vez (marca aviso-entrar-hazlo-viral en la carpeta de Drazo). El revisor recibe en la petición el apartado imagenes y las abre él; no van a Drazo. El instalador y el doctor bajan el navegador y las skills de HyperFrames de la 0.8.145, la de los motores. Los 14 días ya eran el plazo del servidor: la skill decía «sin límite». El 26-dic se pone al día con el servidor: la skill pasa las puertas (comprobar.py) antes de enseñar un corte y el revisor puede abrir su resultado; drazo_empezar trae antes_de_seguir (elegir estilo) y cambios_hasta; con el vídeo cerrado se explica y se pregunta, también para los efectos; la caricatura mira primero si el ordenador puede; el doctor avisa, sin fallar, si el ffmpeg no trae drawtext. La portada y el pie los entrega el servidor.
 
 ## 0.40.4 · 2026-12-23
 
