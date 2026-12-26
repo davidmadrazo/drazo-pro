@@ -124,12 +124,12 @@ function Instalar-Playwright {
 function Instalar-NavegadorHF {
     if (-not (Buscar-Comando 'npx.cmd')) { throw 'falta Node.js (paso node)' }
     $env:HYPERFRAMES_NO_TELEMETRY = '1'
-    & npx.cmd --yes hyperframes browser ensure
+    & npx.cmd --yes "hyperframes@$VersionHyperframes" browser ensure
 }
 
 function Instalar-SkillsHF {
     if (-not (Buscar-Comando 'npx.cmd')) { throw 'falta Node.js (paso node)' }
-    & npx.cmd --yes skills add heygen-com/hyperframes -g -a claude-code --skill '*' -y --copy
+    & npx.cmd --yes skills add "https://github.com/heygen-com/hyperframes/tree/v$VersionHyperframes/skills" -g -a claude-code --skill '*' -y --copy
 }
 
 # Fuentes para tu usuario (sin permisos de administrador): fichero en la carpeta de fuentes

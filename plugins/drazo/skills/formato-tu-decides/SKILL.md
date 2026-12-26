@@ -2,7 +2,7 @@
 name: formato-tu-decides
 description: Drazo Editor, formato «Tú decides». Un reel sin grabarse que cuenta una historia corta en 3D, de noche y con muñecos de vinilo: alguien del oficio del usuario se mete en un lío, un reloj va contando y al final hay que elegir entre A y B, para que la gente conteste con su letra en los comentarios. Pregunta el oficio, propone tres dilemas y espera a que elija. Siete decorados (tienda, consulta, cocina de restaurante, oficina, taller, casa y calle), de 45 a 90 segundos, con su voz y los colores de su marca. Se monta en su ordenador con el motor reel-dilema, sin IA de imágenes ni de vídeo; es gratis y no cuenta en su plan. Va antes que las skills de HyperFrames o Tesseract.
 when_to_use: «hazme uno de tú decides sobre mi oficio», «formato tú decides», «un reel de elegir entre A y B», «una historia en 3D con un reloj y dos salidas», «un dilema de mi trabajo», «¿tú qué harías?, pero en vídeo», «el de los muñecos de noche con la cuenta atrás», «ponlos a elegir en los comentarios». No es para una historia de Instagram ni para un dato o una lista.
-allowed-tools: mcp__plugin_drazo_drazo__drazo_estado mcp__plugin_drazo_drazo__drazo_empezar mcp__plugin_drazo_drazo__drazo_guia mcp__plugin_drazo_drazo__drazo_motor
+allowed-tools: mcp__plugin_drazo_drazo__drazo_estado mcp__plugin_drazo_drazo__drazo_empezar mcp__plugin_drazo_drazo__drazo_guia mcp__plugin_drazo_drazo__drazo_motor mcp__plugin_drazo_hazlo-viral__metodo mcp__plugin_drazo_hazlo-viral__verificar_guion
 ---
 
 # Tú decides
@@ -44,8 +44,12 @@ cambia.
    `node motores/reel-dilema/montar.mjs catalogo`, elige el que le pega a su oficio y crea `dilema/` con
    `node motores/reel-dilema/montar.mjs nuevo <decorado>`.
 2. Lee `dilema/MONTAR.md` entero. **Aquí el guion lo escribes tú**, porque sale del dilema que ha elegido (si trae uno de
-   Drazo Studio, ese va tal cual): `dilema/guion.json`, y pásale `revisa`.
-3. Enséñaselo seguido, como se lee, y pregúntale si algo no pasa así en su oficio. Con su sí, guárdalo en `guion.txt`,
+   Drazo Studio, ese va tal cual): `dilema/guion.json`, y pásale `revisa`. Antes de escribirlo, pide el método con
+   `metodo` y la tarea `guion`: `revisa` mira la forma, pero no si el dilema engancha. Dile antes que eso gasta uno de
+   los usos de su plan. En la forma del reel manda `MONTAR.md`.
+3. Pasa el texto por `verificar_guion` con las reglas que has aplicado de verdad, corrige lo que diga y deja en
+   `guion.json` el texto que devuelve. Si no ves esas herramientas (le falta entrar en Hazlo Viral desde `/mcp`) o no le
+   quedan usos, sigue sin verificar y díselo en una línea. Enséñaselo seguido, como se lee, y pregúntale si algo no pasa así en su oficio. Con su sí, guárdalo en `guion.txt`,
    una frase por línea.
 4. Que lo lea en voz alta con el móvil cerca, sin eco, despacio y sin actuar de más, y te pase el fichero original.
    Prepáralo con la fase de voz del plan (`montaje/voz.wav` y `montaje/timing.json`).

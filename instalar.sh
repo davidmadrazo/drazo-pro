@@ -245,12 +245,12 @@ instalar_chrome() {
 
 instalar_navegador() {
     command -v npx >/dev/null 2>&1 || { echo "Falta Node.js (paso node)."; return 1; }
-    HYPERFRAMES_NO_TELEMETRY=1 npx --yes hyperframes browser ensure
+    HYPERFRAMES_NO_TELEMETRY=1 npx --yes hyperframes@$VERSION_HYPERFRAMES browser ensure
 }
 
 instalar_skills() {
     command -v npx >/dev/null 2>&1 || { echo "Falta Node.js (paso node)."; return 1; }
-    npx --yes skills add heygen-com/hyperframes -g -a claude-code --skill '*' -y
+    npx --yes skills add "https://github.com/heygen-com/hyperframes/tree/v$VERSION_HYPERFRAMES/skills" -g -a claude-code --skill '*' -y
 }
 
 # Fuentes en ~/Library/Fonts (solo para tu usuario), con su huella SHA-256 comprobada.

@@ -12,6 +12,8 @@ $AjustesScript    = Join-Path $DrazoScripts 'ajustes-claude.mjs'
 $ListaFuentes     = Join-Path $DrazoScripts 'fuentes.txt'
 $CarpetaFuentes   = Join-Path $env:LOCALAPPDATA 'Microsoft\Windows\Fonts'
 $VersionTesseract = '0.2.0'
+# La misma que fijan los motores (hf.mjs): el navegador y las skills de HyperFrames se bajan de esta version.
+$VersionHyperframes = '0.8.145'
 $Sha256Tesseract  = '35822d306209476d5c80ac3fafed6be6110afd70840f6c7179e5a35caf57b988'
 $TsrctRuta        = Join-Path $env:LOCALAPPDATA 'Tesseract\bin\tsrct.cmd'
 $SkillsTesseract  = @('tesseract-video', 'tesseract-motion')
@@ -306,6 +308,7 @@ function Comprobar-Cuenta {
     }
 }
 
+# Sin drawtext solo se pierde el rótulo de las hojas de fotogramas: es un aviso, no una falta.
 function Comprobar-Ffmpeg {
     $nombre = 'ffmpeg con libx264 y zscale'
     $exe = Buscar-Comando 'ffmpeg'
@@ -314,9 +317,11 @@ function Comprobar-Ffmpeg {
     $primera = (($ver.Lineas | Select-Object -First 1) -replace '^ffmpeg version\s+', '') -replace '\s+Copyright.*$', ''
     $faltan = @()
     if ($ver.Texto -notmatch '--enable-libx264') { $faltan += 'libx264' }
-    if ((Ejecutar $exe @('-hide_banner', '-filters')).Texto -notmatch '\szscale\s') { $faltan += 'zscale' }
+    $filtros = (Ejecutar $exe @('-hide_banner', '-filters')).Texto
+    if ($filtros -notmatch '\szscale\s') { $faltan += 'zscale' }
     if (-not (Buscar-Comando 'ffprobe')) { $faltan += 'ffprobe' }
     if ($faltan.Count) { return Nuevo-Resultado 'ffmpeg' $nombre 'falta' "$primera sin $($faltan -join ', ') ($exe)" 'Instala la versión completa (winget install --id Gyan.FFmpeg -e) y quita del PATH el ffmpeg anterior.' }
+    if ($filtros -notmatch '\sdrawtext\s') { return Nuevo-Resultado 'ffmpeg' $nombre 'aviso' "$primera sin drawtext: las hojas de fotogramas saldrán sin rótulo" 'No impide usar Drazo: todo lo demás funciona igual.' }
     Nuevo-Resultado 'ffmpeg' $nombre 'ok' $primera
 }
 
@@ -372,14 +377,14 @@ function Comprobar-Chrome {
 function Comprobar-NavegadorHF {
     $nombre = 'Navegador de HyperFrames'
     $exe = Ruta-NavegadorHyperFrames
-    if (-not $exe) { return Nuevo-Resultado 'navegador' $nombre 'falta' 'no está' 'npx hyperframes browser ensure' }
+    if (-not $exe) { return Nuevo-Resultado 'navegador' $nombre 'falta' 'no está' "npx hyperframes@$VersionHyperframes browser ensure" }
     Nuevo-Resultado 'navegador' $nombre 'ok' ("chrome-headless-shell " + (Leer-Version $exe))
 }
 
 function Comprobar-SkillsHF {
     $nombre = 'Skills públicas de HyperFrames'
     $dir = Join-Path (Carpeta-ConfigClaude) 'skills'
-    if (-not (Test-Path -LiteralPath (Join-Path $dir 'hyperframes\SKILL.md'))) { return Nuevo-Resultado 'skills' $nombre 'falta' "no están en $dir" 'npx skills add heygen-com/hyperframes -g -a claude-code' }
+    if (-not (Test-Path -LiteralPath (Join-Path $dir 'hyperframes\SKILL.md'))) { return Nuevo-Resultado 'skills' $nombre 'falta' "no están en $dir" "npx skills add https://github.com/heygen-com/hyperframes/tree/v$VersionHyperframes/skills -g -a claude-code" }
     $n = @(Get-ChildItem -LiteralPath $dir -Directory -Filter 'hyperframes*').Count
     Nuevo-Resultado 'skills' $nombre 'ok' "$n skills hyperframes* en $dir"
 }

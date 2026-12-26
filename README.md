@@ -23,9 +23,10 @@ Drazo Editor edita tus vídeos dentro de Claude, en tu propio ordenador. Le dice
 ## Tu primer vídeo
 
 1. Abre una conversación nueva en la pestaña **Code**, en la misma carpeta donde instalaste Drazo.
-2. Escribe **«Hola Drazo»**. La primera vez te pedirá tu @ de Instagram y te hará unas preguntas, una a una, para aprender tu estilo (letra, colores, subtítulos, ritmo). Solo se hace una vez.
-3. Después, dile **«edítame el vídeo»** y si es para un **reel** o para una **historia** (si no lo dices, te lo pregunta). En los reels, **pega siempre el guion del vídeo: sale mejor.**
-4. Tus vídeos editados aparecen en la carpeta **videos** de esa carpeta.
+2. Entra en Hazlo Viral, una sola vez: escribe **/mcp**, elige **plugin:drazo:hazlo-viral** y entra con tu cuenta. No salta solo. Si /mcp no te abre nada, díselo a Claude.
+3. Escribe **«Hola Drazo»**. Si vienes de Drazo Studio, ya tiene tu marca y te ofrece elegir tu estilo al empezar tu primer reel; si no, la primera vez te pedirá tu @ de Instagram y te hará unas preguntas, una a una, para aprenderlo (letra, colores, subtítulos, ritmo). Solo se hace una vez.
+4. Después, dile **«edítame el vídeo»** y si es para un **reel** o para una **historia** (si no lo dices, te lo pregunta). En los reels, **pega siempre el guion del vídeo: sale mejor.**
+5. Tus vídeos editados aparecen en la carpeta **videos** de esa carpeta.
 
 ¿Quieres probar antes de las preguntas? Di **«edítamelo viral»**: Drazo edita con un estilo de prueba y, al entregarte el vídeo, te ofrece hacer el onboarding.
 
@@ -44,7 +45,7 @@ Escríbeselo con tus palabras; estos son ejemplos:
 | «Hazme 3 variantes para reels de prueba» (o «prueba otro gancho», «otra primera frase», «una versión más corta») | Otros arranques del mismo vídeo, en `videos/<vídeo>-prueba-A.mp4`, `-B`… | No |
 | «¿Cuántos vídeos me quedan?» | Lo que llevas del mes y lo que incluye cada vídeo | — |
 
-Si quieres cambiar un vídeo que no es el último, dile cuál.
+Si quieres cambiar un vídeo que no es el último, dile cuál. Cada vídeo admite cambios durante 14 días desde que se empieza; después se sigue como vídeo nuevo.
 
 ### Vídeos con tu clon (opcional)
 
@@ -73,7 +74,7 @@ No viene activada: pide a Claude «activa Tu foto profesional». Necesitas tu cu
 
 Con Hazlo Viral editas hasta tres vídeos nuevos al día y, aparte, hasta siete reels sin grabarte. Si tu plan es uno de los de antes, solo del editor, sigues con tus vídeos al mes. Cada vídeo incluye:
 
-- cambios pequeños sin límite;
+- cambios pequeños, los que quieras durante los 14 días siguientes a empezar cada vídeo;
 - dos cambios grandes;
 - cuatro revisiones de Drazo;
 - dos tandas de variantes para reels de prueba, de hasta 6 cada una.
@@ -96,8 +97,8 @@ La transcripción, el montaje y el render se hacen en tu equipo. Los reels que n
 - HyperFrames, el motor con el que se montan los vídeos (su navegador y sus guías).
 - Las fuentes libres de las plantillas: Anton, Caveat, Poppins, Inter y JetBrains Mono (de Google Fonts, licencia OFL).
 - Opcional: Tesseract, de Mirage. Si lo instalas, aceptas sus condiciones de uso.
-- El plugin de Drazo para Claude (versión 0.40.4), conectado con tu clave. Incluye dos ayudantes internos, `drazo-director` y `drazo-revisor`, que Claude lanza solo cuando hace falta; el instalador también deja permitidas en tu configuración de Claude las herramientas de Drazo. Con esta versión, el paquete lleva ahora también la ayuda de la entrevista, tu historia, las ideas de tus comentarios y la lectura de capturas. Lleva también tu página de venta, su vídeo y tu producto propio: tu Claude los escribe en tu ordenador y los publicas tú, en tu propia cuenta.
-- El paquete lleva ahora también Hazlo Viral: tu ruta, tu racha, tu semana y el método; la primera vez, Claude Code te pide entrar con tu cuenta de Hazlo Viral. Es un solo paquete con un solo registro de cambios (`plugins/drazo/CHANGELOG.md`). Las licencias de lo que instala están en [`plugins/drazo/LICENCIAS.md`](plugins/drazo/LICENCIAS.md).
+- El plugin de Drazo para Claude (versión 0.41.0), conectado con tu clave. Incluye dos ayudantes internos, `drazo-director` y `drazo-revisor`, que Claude lanza solo cuando hace falta; el instalador también deja permitidas en tu configuración de Claude las herramientas de Drazo. Con esta versión, el paquete lleva ahora también la ayuda de la entrevista, tu historia, las ideas de tus comentarios y la lectura de capturas. Lleva también tu página de venta, su vídeo y tu producto propio: tu Claude los escribe en tu ordenador y los publicas tú, en tu propia cuenta.
+- El paquete lleva ahora también Hazlo Viral: tu ruta, tu racha, tu semana y el método; para usarlo entras una vez con tu cuenta de Hazlo Viral (paso 2 de «Tu primer vídeo»). Es un solo paquete con un solo registro de cambios (`plugins/drazo/CHANGELOG.md`). Las licencias de lo que instala están en [`plugins/drazo/LICENCIAS.md`](plugins/drazo/LICENCIAS.md).
 
 Lo de Drazo se guarda en su propia carpeta: `%LOCALAPPDATA%\Drazo` en Windows y `~/.local/share/drazo` en Mac.
 
