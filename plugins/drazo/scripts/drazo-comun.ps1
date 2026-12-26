@@ -308,6 +308,7 @@ function Comprobar-Cuenta {
     }
 }
 
+# Sin drawtext solo se pierde el rótulo de las hojas de fotogramas: es un aviso, no una falta.
 function Comprobar-Ffmpeg {
     $nombre = 'ffmpeg con libx264 y zscale'
     $exe = Buscar-Comando 'ffmpeg'
@@ -316,9 +317,11 @@ function Comprobar-Ffmpeg {
     $primera = (($ver.Lineas | Select-Object -First 1) -replace '^ffmpeg version\s+', '') -replace '\s+Copyright.*$', ''
     $faltan = @()
     if ($ver.Texto -notmatch '--enable-libx264') { $faltan += 'libx264' }
-    if ((Ejecutar $exe @('-hide_banner', '-filters')).Texto -notmatch '\szscale\s') { $faltan += 'zscale' }
+    $filtros = (Ejecutar $exe @('-hide_banner', '-filters')).Texto
+    if ($filtros -notmatch '\szscale\s') { $faltan += 'zscale' }
     if (-not (Buscar-Comando 'ffprobe')) { $faltan += 'ffprobe' }
     if ($faltan.Count) { return Nuevo-Resultado 'ffmpeg' $nombre 'falta' "$primera sin $($faltan -join ', ') ($exe)" 'Instala la versión completa (winget install --id Gyan.FFmpeg -e) y quita del PATH el ffmpeg anterior.' }
+    if ($filtros -notmatch '\sdrawtext\s') { return Nuevo-Resultado 'ffmpeg' $nombre 'aviso' "$primera sin drawtext: las hojas de fotogramas saldrán sin rótulo" 'No impide usar Drazo: todo lo demás funciona igual.' }
     Nuevo-Resultado 'ffmpeg' $nombre 'ok' $primera
 }
 

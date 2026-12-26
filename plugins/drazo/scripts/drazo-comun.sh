@@ -351,15 +351,18 @@ comprobar_cuenta() {
 }
 
 # El ffmpeg de Drazo va en su carpeta y entra el primero en el PATH (cargar_rutas_drazo y entorno.sh).
+# Sin drawtext solo se pierde el rótulo de las hojas de fotogramas (el de Homebrew viene sin él): es un aviso.
 comprobar_ffmpeg() {
-    local nombre="ffmpeg con libx264 y zscale" f primera faltan=""
+    local nombre="ffmpeg con libx264 y zscale" f primera filtros faltan=""
     f="$(command -v ffmpeg 2>/dev/null)"
     if [ -z "$f" ]; then resultado ffmpeg "$nombre" falta "no está" "Lo instala el instalador de Drazo (ffmpeg estático con zscale en la carpeta de Drazo)."; return; fi
     primera="$("$f" -hide_banner -version 2>/dev/null | head -n 1 | sed 's/^ffmpeg version //; s/ Copyright.*//')"
     "$f" -hide_banner -version 2>/dev/null | grep -q -- '--enable-libx264' || faltan="libx264"
-    "$f" -hide_banner -filters 2>/dev/null | grep -q ' zscale ' || faltan="${faltan:+$faltan, }zscale"
+    filtros="$("$f" -hide_banner -filters 2>/dev/null)"
+    grep -q ' zscale ' <<<"$filtros" || faltan="${faltan:+$faltan, }zscale"
     command -v ffprobe >/dev/null 2>&1 || faltan="${faltan:+$faltan, }ffprobe"
     if [ -n "$faltan" ]; then resultado ffmpeg "$nombre" falta "$primera sin $faltan ($f)" "El instalador de Drazo pone un ffmpeg completo en su carpeta, delante del actual."; return; fi
+    if ! grep -q ' drawtext ' <<<"$filtros"; then resultado ffmpeg "$nombre" aviso "$primera sin drawtext: las hojas de fotogramas saldrán sin rótulo ($f)" "No impide usar Drazo: todo lo demás funciona igual."; return; fi
     resultado ffmpeg "$nombre" ok "$primera ($f)"
 }
 
